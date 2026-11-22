@@ -1,0 +1,30 @@
+{
+  "evidence": "Commenters liked watching the cell divide, including the detail of showing stages of mitosis.",
+  "evidence_sources": [
+    {
+      "author": "illini1",
+      "comment_id": "50590053",
+      "comment_url": "https://news.ycombinator.com/item?id=50590053",
+      "excerpt": "I like the extra detail of displaying some phases of mitosis in the cell division animation.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "eduardoagarcia",
+      "comment_id": "50541497",
+      "comment_url": "https://news.ycombinator.com/item?id=50541497",
+      "excerpt": "Watching the cell divide in the example was cool",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50541047",
+  "id": "2026-11-22:cells:50541047",
+  "is_repeat": false,
+  "issue_id": "2026-11-22",
+  "item_id": "cells",
+  "rank": 6,
+  "seen_at": "2026-11-22T05:17:12+01:00",
+  "source_story_id": "50541047",
+  "source_story_title": "Show HN: An ASCII cell aquarium for your terminal"
+}

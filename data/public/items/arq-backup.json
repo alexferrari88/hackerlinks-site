@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-22T05:17:12+01:00",
+  "id": "arq-backup",
+  "last_seen_at": "2026-11-22T05:17:12+01:00",
+  "latest_mention_id": "2026-11-22:arq-backup:50585593",
+  "mention_ids": [
+    "2026-11-22:arq-backup:50585593"
+  ],
+  "name": "Arq Backup",
+  "slug": "arq-backup",
+  "summary": "Mac and Windows backup app that sends encrypted, versioned backups to storage you choose.",
+  "thing_url": "https://www.arqbackup.com/",
+  "times_seen": 1,
+  "why_included": "Useful if you want desktop backup software without committing to its storage provider."
+}

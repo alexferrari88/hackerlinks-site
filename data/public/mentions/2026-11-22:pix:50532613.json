@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter bought fruit and an electric car with Pix on the same day and called the experience futuristic.",
+  "evidence_sources": [
+    {
+      "author": "evandrofisico",
+      "comment_id": "50592739",
+      "comment_url": "https://news.ycombinator.com/item?id=50592739",
+      "context": "first_hand_use",
+      "excerpt": "Yep, one day this year I bought fruits on the supermarket with nfc pix and later the same day I bought an electric car with pix. It's like living in the future with no fees being transferred to the USA.",
+      "kind": "recommendation",
+      "parent_comment_id": "50591151"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50532613",
+  "id": "2026-11-22:pix:50532613",
+  "is_repeat": false,
+  "issue_id": "2026-11-22",
+  "item_id": "pix",
+  "rank": 7,
+  "seen_at": "2026-11-22T05:17:12+01:00",
+  "source_story_id": "50532613",
+  "source_story_title": "Brazil's tax authority open-sources its tax calculator on GitHub under MIT"
+}

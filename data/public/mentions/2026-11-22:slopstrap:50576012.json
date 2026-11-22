@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter loved the demo and said they planned to link to it.",
+  "evidence_sources": [
+    {
+      "author": "bryanhogan",
+      "comment_id": "50589539",
+      "comment_url": "https://news.ycombinator.com/item?id=50589539",
+      "excerpt": "Wow I love this! It's gorgeous! Will definitely be linking to it in the future.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50576012",
+  "id": "2026-11-22:slopstrap:50576012",
+  "is_repeat": false,
+  "issue_id": "2026-11-22",
+  "item_id": "slopstrap",
+  "rank": 5,
+  "seen_at": "2026-11-22T05:17:12+01:00",
+  "source_story_id": "50576012",
+  "source_story_title": "Slopstrap \u2013 Make your site look hastily vibecoded"
+}

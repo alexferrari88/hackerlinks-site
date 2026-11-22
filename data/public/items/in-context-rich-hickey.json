@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-22T05:17:12+01:00",
+  "id": "in-context-rich-hickey",
+  "last_seen_at": "2026-11-22T05:17:12+01:00",
+  "latest_mention_id": "2026-11-22:in-context-rich-hickey:50585376",
+  "mention_ids": [
+    "2026-11-22:in-context-rich-hickey:50585376"
+  ],
+  "name": "In Context (Rich Hickey)",
+  "slug": "in-context-rich-hickey",
+  "summary": "Clojure talk on checking the shape of data where it\u2019s used instead of imposing one global type.",
+  "thing_url": "https://www.youtube.com/watch?v=P5eO7BNyJao",
+  "times_seen": 1,
+  "why_included": "It gives a concrete alternative to making half the fields optional in a shared type."
+}

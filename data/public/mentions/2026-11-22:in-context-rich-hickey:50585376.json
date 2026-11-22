@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended the talk for showing how to reuse contextual checks through destructuring.",
+  "evidence_sources": [
+    {
+      "author": "slifin",
+      "comment_id": "50592936",
+      "comment_url": "https://news.ycombinator.com/item?id=50592936",
+      "excerpt": "anyway my point is that Rich showed that we can just do the checks in context using deconstructing and in a reusable way rather than trying to declare a type once centrally and then cram that into everything else I haven't explained it very well \u2014 I wanted to do a blog on it but just watch the video its one of the few things I got excited about",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50585376",
+  "id": "2026-11-22:in-context-rich-hickey:50585376",
+  "is_repeat": false,
+  "issue_id": "2026-11-22",
+  "item_id": "in-context-rich-hickey",
+  "rank": 8,
+  "seen_at": "2026-11-22T05:17:12+01:00",
+  "source_story_id": "50585376",
+  "source_story_title": "Clojure will affect the way you think about programming (2017)"
+}

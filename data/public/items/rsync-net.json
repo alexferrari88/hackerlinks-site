@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-22T05:17:12+01:00",
+  "id": "rsync-net",
+  "last_seen_at": "2026-11-22T05:17:12+01:00",
+  "latest_mention_id": "2026-11-22:rsync-net:50585593",
+  "mention_ids": [
+    "2026-11-22:rsync-net:50585593"
+  ],
+  "name": "rsync.net",
+  "slug": "rsync-net",
+  "summary": "Offsite backup storage you can mount with SSHFS or reach with ordinary SSH tools.",
+  "thing_url": "https://rsync.net/",
+  "times_seen": 1,
+  "why_included": "It lets you keep the backup tools you already use."
+}

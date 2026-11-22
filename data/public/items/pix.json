@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-22T05:17:12+01:00",
+  "id": "pix",
+  "last_seen_at": "2026-11-22T05:17:12+01:00",
+  "latest_mention_id": "2026-11-22:pix:50532613",
+  "mention_ids": [
+    "2026-11-22:pix:50532613"
+  ],
+  "name": "Pix",
+  "slug": "pix",
+  "summary": "Brazil\u2019s instant payment system, used by one commenter for groceries and an electric car on the same day.",
+  "thing_url": "https://www.bcb.gov.br/en/financialstability/pixfaqen",
+  "times_seen": 1,
+  "why_included": "The grocery-to-car anecdote shows how broadly a single payment system can be used."
+}

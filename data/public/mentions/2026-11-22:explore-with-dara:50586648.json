@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter pointed readers to the photographer\u2019s site for more of the photos they liked.",
+  "evidence_sources": [
+    {
+      "author": "phil-pickering",
+      "comment_id": "50594606",
+      "comment_url": "https://news.ycombinator.com/item?id=50594606",
+      "excerpt": "Lots more wonderful photos on the photographer's website:",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50586648",
+  "id": "2026-11-22:explore-with-dara:50586648",
+  "is_repeat": false,
+  "issue_id": "2026-11-22",
+  "item_id": "explore-with-dara",
+  "rank": 9,
+  "seen_at": "2026-11-22T05:17:12+01:00",
+  "source_story_id": "50586648",
+  "source_story_title": "Surprisingly Adorable Insect Portraits"
+}

@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter singled out the OWL stereoscope for praise and was surprised to learn May designed it.",
+  "evidence_sources": [
+    {
+      "author": "ingvay7",
+      "comment_id": "50585886",
+      "comment_url": "https://news.ycombinator.com/item?id=50585886",
+      "excerpt": "Had no idea he had designed that cool OWL stereoscope",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50583768",
+  "id": "2026-11-22:owl-stereoscopic-viewer:50583768",
+  "is_repeat": false,
+  "issue_id": "2026-11-22",
+  "item_id": "owl-stereoscopic-viewer",
+  "rank": 10,
+  "seen_at": "2026-11-22T05:17:12+01:00",
+  "source_story_id": "50583768",
+  "source_story_title": "Sir Brian May adds new dimension to Hera asteroid"
+}

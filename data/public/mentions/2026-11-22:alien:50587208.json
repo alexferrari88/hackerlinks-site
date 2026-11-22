@@ -1,0 +1,23 @@
+{
+  "evidence": "A Fedora user reported some success running software that was only packaged for Ubuntu.",
+  "evidence_sources": [
+    {
+      "author": "johnsonjo",
+      "comment_id": "50591632",
+      "comment_url": "https://news.ycombinator.com/item?id=50591632",
+      "context": "first_hand_use",
+      "excerpt": "I have used alien in the past to some success in this regard to get software running on Fedora that was only built for Ubuntu.",
+      "kind": "recommendation",
+      "parent_comment_id": "50591309"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50587208",
+  "id": "2026-11-22:alien:50587208",
+  "is_repeat": false,
+  "issue_id": "2026-11-22",
+  "item_id": "alien",
+  "rank": 4,
+  "seen_at": "2026-11-22T05:17:12+01:00",
+  "source_story_id": "50587208",
+  "source_story_title": "RCE in Gnupg"
+}

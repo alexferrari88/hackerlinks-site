@@ -1,0 +1,113 @@
+{
+  "version": 2,
+  "run_date": "2026-11-22",
+  "generated_at": "2026-11-22T05:17:12+01:00",
+  "summary": "HN recommends SSH-friendly backups, a satirical CSS framework, and a stereoscope designed by Brian May.",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {
+    "frontpage_url": "https://news.ycombinator.com/front",
+    "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-11-22.json",
+    "sha256": "072a2a6d1f8c7d3411f4901c9463c146874e70714d1340c0de188abf0f915ff3",
+    "bytes": 2764761,
+    "crawl_complete": true,
+    "story_count": 30,
+    "comment_count": 4538,
+    "fetched_item_count": 4568,
+    "fetch_error_count": 0
+  },
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "10 items surfaced | 30/30 stories processed; 4,538 comments | history + run artifact updated",
+  "items": [
+    {
+      "name": "rsync.net", "category": "Dev Tools & Infrastructure",
+      "thing_url": "https://rsync.net/", "hn_url": "https://news.ycombinator.com/item?id=50585593",
+      "source_story_title": "Backblaze Notice at Collection and Privacy Policy",
+      "summary": "Offsite backup storage you can mount with SSHFS or reach with ordinary SSH tools.",
+      "why_included": "It lets you keep the backup tools you already use.",
+      "evidence": "A customer liked being able to mount the storage with SSHFS or copy files with SCP, though they found it somewhat expensive.",
+      "evidence_sources": [{"comment_id":"50588214","comment_url":"https://news.ycombinator.com/item?id=50588214","author":"GCUMstlyHarmls","excerpt":"I do think its a bit expensive compared some other solutions, I do like that it's very unixy and I can \"just mount it\" via sshfs, or \"just scp to it\" etc.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50586510"}]
+    },
+    {
+      "name": "Arq Backup", "category": "Dev Tools & Infrastructure",
+      "thing_url": "https://www.arqbackup.com/", "hn_url": "https://news.ycombinator.com/item?id=50585593",
+      "source_story_title": "Backblaze Notice at Collection and Privacy Policy",
+      "summary": "Mac and Windows backup app that sends encrypted, versioned backups to storage you choose.",
+      "why_included": "Useful if you want desktop backup software without committing to its storage provider.",
+      "evidence": "A commenter who runs restic on servers said they were happy using Arq on their desktops.",
+      "evidence_sources": [{"comment_id":"50586506","comment_url":"https://news.ycombinator.com/item?id=50586506","author":"unsnap_biceps","excerpt":"I use restic on my servers via a systemd timer. I use Arq on my desktops. Really happy with Arq.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50586374"}]
+    },
+    {
+      "name": "bunny.net", "category": "Dev Tools & Infrastructure",
+      "thing_url": "https://bunny.net/", "hn_url": "https://news.ycombinator.com/item?id=50577991",
+      "source_story_title": "I'm quite pleased by the tech architecture of my art website",
+      "summary": "CDN and edge platform with image resizing; one small-site user reported spending $0.22 a month.",
+      "why_included": "The first-hand cost example is more useful than a pricing calculator for a small site.",
+      "evidence": "A commenter praised the speed, image resizing, and CLI automation, and reported spending an average of $0.22 per month.",
+      "evidence_sources": [{"comment_id":"50591898","comment_url":"https://news.ycombinator.com/item?id=50591898","author":"ricardobeat","excerpt":"I've been using bunny.net for similar purposes, it's great and faster than everything else. It has a CDN, image resizing, edge functions, and a CLI that can do most of the setup automatically for you, including CI. It's also nearly free for hosting small scale sites, my average spend is currently $0.22/month.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "alien", "category": "Dev Tools & Infrastructure",
+      "thing_url": "https://wiki.debian.org/Alien", "hn_url": "https://news.ycombinator.com/item?id=50587208",
+      "source_story_title": "RCE in Gnupg",
+      "summary": "Linux package converter for RPM, DEB, and other formats when a vendor skips your distro.",
+      "why_included": "It is a practical fallback for software packaged for the wrong distribution.",
+      "evidence": "A Fedora user reported some success running software that was only packaged for Ubuntu.",
+      "evidence_sources": [{"comment_id":"50591632","comment_url":"https://news.ycombinator.com/item?id=50591632","author":"johnsonjo","excerpt":"I have used alien in the past to some success in this regard to get software running on Fedora that was only built for Ubuntu.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50591309"}]
+    },
+    {
+      "name": "Slopstrap", "category": "Apps & Side Projects",
+      "thing_url": "https://slopstrap.mikelacher.com/", "hn_url": "https://news.ycombinator.com/item?id=50576012",
+      "source_story_title": "Slopstrap – Make your site look hastily vibecoded",
+      "summary": "Satirical CSS framework for that hastily AI-generated look: glowing orbs, bento grids, and pill buttons.",
+      "why_included": "The joke doubles as a catalog of overused web design patterns.",
+      "evidence": "A commenter loved the demo and said they planned to link to it.",
+      "evidence_sources": [{"comment_id":"50589539","comment_url":"https://news.ycombinator.com/item?id=50589539","author":"bryanhogan","excerpt":"Wow I love this! It's gorgeous! Will definitely be linking to it in the future.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Cells", "category": "Apps & Side Projects",
+      "thing_url": "https://github.com/kborer/cells", "hn_url": "https://news.ycombinator.com/item?id=50541047",
+      "source_story_title": "Show HN: An ASCII cell aquarium for your terminal",
+      "summary": "An ASCII microscope slide for your terminal, complete with animated stages of cell division.",
+      "why_included": "Showing stages of mitosis makes the terminal aquarium more than a screensaver.",
+      "evidence": "Commenters liked watching the cell divide, including the detail of showing stages of mitosis.",
+      "evidence_sources": [{"comment_id":"50590053","comment_url":"https://news.ycombinator.com/item?id=50590053","author":"illini1","excerpt":"I like the extra detail of displaying some phases of mitosis in the cell division animation.","kind":"recommendation","parent_comment_id":null},{"comment_id":"50541497","comment_url":"https://news.ycombinator.com/item?id=50541497","author":"eduardoagarcia","excerpt":"Watching the cell divide in the example was cool","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Pix", "category": "Apps & Side Projects",
+      "thing_url": "https://www.bcb.gov.br/en/financialstability/pixfaqen", "hn_url": "https://news.ycombinator.com/item?id=50532613",
+      "source_story_title": "Brazil's tax authority open-sources its tax calculator on GitHub under MIT",
+      "summary": "Brazil’s instant payment system, used by one commenter for groceries and an electric car on the same day.",
+      "why_included": "The grocery-to-car anecdote shows how broadly a single payment system can be used.",
+      "evidence": "A commenter bought fruit and an electric car with Pix on the same day and called the experience futuristic.",
+      "evidence_sources": [{"comment_id":"50592739","comment_url":"https://news.ycombinator.com/item?id=50592739","author":"evandrofisico","excerpt":"Yep, one day this year I bought fruits on the supermarket with nfc pix and later the same day I bought an electric car with pix. It's like living in the future with no fees being transferred to the USA.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50591151"}]
+    },
+    {
+      "name": "In Context (Rich Hickey)", "category": "Watch & Learn",
+      "thing_url": "https://www.youtube.com/watch?v=P5eO7BNyJao", "hn_url": "https://news.ycombinator.com/item?id=50585376",
+      "source_story_title": "Clojure will affect the way you think about programming (2017)",
+      "summary": "Clojure talk on checking the shape of data where it’s used instead of imposing one global type.",
+      "why_included": "It gives a concrete alternative to making half the fields optional in a shared type.",
+      "evidence": "A commenter recommended the talk for showing how to reuse contextual checks through destructuring.",
+      "evidence_sources": [{"comment_id":"50592936","comment_url":"https://news.ycombinator.com/item?id=50592936","author":"slifin","excerpt":"anyway my point is that Rich showed that we can just do the checks in context using deconstructing and in a reusable way rather than trying to declare a type once centrally and then cram that into everything else I haven't explained it very well — I wanted to do a blog on it but just watch the video its one of the few things I got excited about","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Explore with Dara", "category": "Watch & Learn",
+      "thing_url": "https://explorewithdara.com/gallery/", "hn_url": "https://news.ycombinator.com/item?id=50586648",
+      "source_story_title": "Surprisingly Adorable Insect Portraits",
+      "summary": "Macro photography gallery for a closer look at insects you’d normally walk past.",
+      "why_included": "The photographer’s own gallery goes beyond the few portraits in the submitted article.",
+      "evidence": "A commenter pointed readers to the photographer’s site for more of the photos they liked.",
+      "evidence_sources": [{"comment_id":"50594606","comment_url":"https://news.ycombinator.com/item?id=50594606","author":"phil-pickering","excerpt":"Lots more wonderful photos on the photographer's website:","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "OWL Stereoscopic Viewer", "category": "Hardware & Mobile",
+      "thing_url": "https://shop.londonstereo.com/OWL-B-ENV.html", "hn_url": "https://news.ycombinator.com/item?id=50583768",
+      "source_story_title": "Sir Brian May adds new dimension to Hera asteroid",
+      "summary": "Brian May’s flat-packing viewer for turning paired photographs into a single 3D image.",
+      "why_included": "It’s a tangible way to see depth in stereo photos without electronics.",
+      "evidence": "A commenter singled out the OWL stereoscope for praise and was surprised to learn May designed it.",
+      "evidence_sources": [{"comment_id":"50585886","comment_url":"https://news.ycombinator.com/item?id=50585886","author":"ingvay7","excerpt":"Had no idea he had designed that cool OWL stereoscope","kind":"recommendation","parent_comment_id":null}]
+    }
+  ]
+}

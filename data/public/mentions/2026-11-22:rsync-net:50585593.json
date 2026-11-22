@@ -1,0 +1,23 @@
+{
+  "evidence": "A customer liked being able to mount the storage with SSHFS or copy files with SCP, though they found it somewhat expensive.",
+  "evidence_sources": [
+    {
+      "author": "GCUMstlyHarmls",
+      "comment_id": "50588214",
+      "comment_url": "https://news.ycombinator.com/item?id=50588214",
+      "context": "first_hand_use",
+      "excerpt": "I do think its a bit expensive compared some other solutions, I do like that it's very unixy and I can \"just mount it\" via sshfs, or \"just scp to it\" etc.",
+      "kind": "recommendation",
+      "parent_comment_id": "50586510"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50585593",
+  "id": "2026-11-22:rsync-net:50585593",
+  "is_repeat": false,
+  "issue_id": "2026-11-22",
+  "item_id": "rsync-net",
+  "rank": 1,
+  "seen_at": "2026-11-22T05:17:12+01:00",
+  "source_story_id": "50585593",
+  "source_story_title": "Backblaze Notice at Collection and Privacy Policy"
+}

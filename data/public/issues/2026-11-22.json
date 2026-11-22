@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-22",
+  "generated_at": "2026-11-22T05:17:12+01:00",
+  "headline": "10 interesting things surfaced from HN on 2026-11-22",
+  "id": "2026-11-22",
+  "mention_ids": [
+    "2026-11-22:rsync-net:50585593",
+    "2026-11-22:arq-backup:50585593",
+    "2026-11-22:bunny-net:50577991",
+    "2026-11-22:alien:50587208",
+    "2026-11-22:slopstrap:50576012",
+    "2026-11-22:cells:50541047",
+    "2026-11-22:pix:50532613",
+    "2026-11-22:in-context-rich-hickey:50585376",
+    "2026-11-22:explore-with-dara:50586648",
+    "2026-11-22:owl-stereoscopic-viewer:50583768"
+  ],
+  "summary": {
+    "items_surfaced": 10,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

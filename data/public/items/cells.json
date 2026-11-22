@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-22T05:17:12+01:00",
+  "id": "cells",
+  "last_seen_at": "2026-11-22T05:17:12+01:00",
+  "latest_mention_id": "2026-11-22:cells:50541047",
+  "mention_ids": [
+    "2026-11-22:cells:50541047"
+  ],
+  "name": "Cells",
+  "slug": "cells",
+  "summary": "An ASCII microscope slide for your terminal, complete with animated stages of cell division.",
+  "thing_url": "https://github.com/kborer/cells",
+  "times_seen": 1,
+  "why_included": "Showing stages of mitosis makes the terminal aquarium more than a screensaver."
+}

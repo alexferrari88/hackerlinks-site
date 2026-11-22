@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-22T05:17:12+01:00",
+  "id": "slopstrap",
+  "last_seen_at": "2026-11-22T05:17:12+01:00",
+  "latest_mention_id": "2026-11-22:slopstrap:50576012",
+  "mention_ids": [
+    "2026-11-22:slopstrap:50576012"
+  ],
+  "name": "Slopstrap",
+  "slug": "slopstrap",
+  "summary": "Satirical CSS framework for that hastily AI-generated look: glowing orbs, bento grids, and pill buttons.",
+  "thing_url": "https://slopstrap.mikelacher.com/",
+  "times_seen": 1,
+  "why_included": "The joke doubles as a catalog of overused web design patterns."
+}

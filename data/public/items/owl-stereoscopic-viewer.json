@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-22T05:17:12+01:00",
+  "id": "owl-stereoscopic-viewer",
+  "last_seen_at": "2026-11-22T05:17:12+01:00",
+  "latest_mention_id": "2026-11-22:owl-stereoscopic-viewer:50583768",
+  "mention_ids": [
+    "2026-11-22:owl-stereoscopic-viewer:50583768"
+  ],
+  "name": "OWL Stereoscopic Viewer",
+  "slug": "owl-stereoscopic-viewer",
+  "summary": "Brian May\u2019s flat-packing viewer for turning paired photographs into a single 3D image.",
+  "thing_url": "https://shop.londonstereo.com/OWL-B-ENV.html",
+  "times_seen": 1,
+  "why_included": "It\u2019s a tangible way to see depth in stereo photos without electronics."
+}

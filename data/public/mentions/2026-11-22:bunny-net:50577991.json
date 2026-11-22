@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter praised the speed, image resizing, and CLI automation, and reported spending an average of $0.22 per month.",
+  "evidence_sources": [
+    {
+      "author": "ricardobeat",
+      "comment_id": "50591898",
+      "comment_url": "https://news.ycombinator.com/item?id=50591898",
+      "context": "first_hand_use",
+      "excerpt": "I've been using bunny.net for similar purposes, it's great and faster than everything else. It has a CDN, image resizing, edge functions, and a CLI that can do most of the setup automatically for you, including CI. It's also nearly free for hosting small scale sites, my average spend is currently $0.22/month.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50577991",
+  "id": "2026-11-22:bunny-net:50577991",
+  "is_repeat": false,
+  "issue_id": "2026-11-22",
+  "item_id": "bunny-net",
+  "rank": 3,
+  "seen_at": "2026-11-22T05:17:12+01:00",
+  "source_story_id": "50577991",
+  "source_story_title": "I'm quite pleased by the tech architecture of my art website"
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter who runs restic on servers said they were happy using Arq on their desktops.",
+  "evidence_sources": [
+    {
+      "author": "unsnap_biceps",
+      "comment_id": "50586506",
+      "comment_url": "https://news.ycombinator.com/item?id=50586506",
+      "context": "first_hand_use",
+      "excerpt": "I use restic on my servers via a systemd timer. I use Arq on my desktops. Really happy with Arq.",
+      "kind": "recommendation",
+      "parent_comment_id": "50586374"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50585593",
+  "id": "2026-11-22:arq-backup:50585593",
+  "is_repeat": false,
+  "issue_id": "2026-11-22",
+  "item_id": "arq-backup",
+  "rank": 2,
+  "seen_at": "2026-11-22T05:17:12+01:00",
+  "source_story_id": "50585593",
+  "source_story_title": "Backblaze Notice at Collection and Privacy Policy"
+}

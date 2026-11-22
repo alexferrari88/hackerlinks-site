@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-22T05:17:12+01:00",
+  "id": "bunny-net",
+  "last_seen_at": "2026-11-22T05:17:12+01:00",
+  "latest_mention_id": "2026-11-22:bunny-net:50577991",
+  "mention_ids": [
+    "2026-11-22:bunny-net:50577991"
+  ],
+  "name": "bunny.net",
+  "slug": "bunny-net",
+  "summary": "CDN and edge platform with image resizing; one small-site user reported spending $0.22 a month.",
+  "thing_url": "https://bunny.net/",
+  "times_seen": 1,
+  "why_included": "The first-hand cost example is more useful than a pricing calculator for a small site."
+}

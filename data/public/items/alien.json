@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-22T05:17:12+01:00",
+  "id": "alien",
+  "last_seen_at": "2026-11-22T05:17:12+01:00",
+  "latest_mention_id": "2026-11-22:alien:50587208",
+  "mention_ids": [
+    "2026-11-22:alien:50587208"
+  ],
+  "name": "alien",
+  "slug": "alien",
+  "summary": "Linux package converter for RPM, DEB, and other formats when a vendor skips your distro.",
+  "thing_url": "https://wiki.debian.org/Alien",
+  "times_seen": 1,
+  "why_included": "It is a practical fallback for software packaged for the wrong distribution."
+}
