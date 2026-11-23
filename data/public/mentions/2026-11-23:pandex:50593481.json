@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter praised Pandex and saw potential for spotting inconsistencies between national implementations.",
+  "evidence_sources": [
+    {
+      "author": "gumby",
+      "comment_id": "50595005",
+      "comment_url": "https://news.ycombinator.com/item?id=50595005",
+      "excerpt": "This is great! I can see good ways to find inconsistencies In national implementations.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50593481",
+  "id": "2026-11-23:pandex:50593481",
+  "is_repeat": false,
+  "issue_id": "2026-11-23",
+  "item_id": "pandex",
+  "rank": 2,
+  "seen_at": "2026-11-23T05:17:21+01:00",
+  "source_story_id": "50593481",
+  "source_story_title": "Pandex \u2013 Official European Law for AI Agents, over MCP"
+}

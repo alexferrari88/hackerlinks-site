@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-23T05:17:21+01:00",
+  "id": "bay-model-visitor-center",
+  "last_seen_at": "2026-11-23T05:17:21+01:00",
+  "latest_mention_id": "2026-11-23:bay-model-visitor-center:50603589",
+  "mention_ids": [
+    "2026-11-23:bay-model-visitor-center:50603589"
+  ],
+  "name": "Bay Model Visitor Center",
+  "slug": "bay-model-visitor-center",
+  "summary": "Sausalito visitor center housing a working hydraulic model of San Francisco Bay and its delta.",
+  "thing_url": "https://www.spn.usace.army.mil/missions/Recreation/Bay-Model-Visitor-Center",
+  "times_seen": 1,
+  "why_included": "It\u2019s a physical counterpart to the miniature city maps, using real moving water."
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-23T05:17:21+01:00",
+  "id": "calibre-web",
+  "last_seen_at": "2026-11-23T05:17:21+01:00",
+  "latest_mention_id": "2026-11-23:calibre-web:50566495",
+  "mention_ids": [
+    "2026-11-23:calibre-web:50566495"
+  ],
+  "name": "Calibre-Web",
+  "slug": "calibre-web",
+  "summary": "Self-hosted web app for browsing, reading, and downloading books from a Calibre library.",
+  "thing_url": "https://github.com/janeczku/calibre-web",
+  "times_seen": 1,
+  "why_included": "It brings an existing Calibre library to the browser without a central account."
+}

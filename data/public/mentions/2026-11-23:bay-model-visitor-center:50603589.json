@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended taking the ferry to Sausalito to see the model in person.",
+  "evidence_sources": [
+    {
+      "author": "bmc7505",
+      "comment_id": "50606640",
+      "comment_url": "https://news.ycombinator.com/item?id=50606640",
+      "excerpt": "If you enjoy this kind of thing and are in SF, hop on the ferry to Sausalito and check out the Bay Model Visitor Center one day:",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50603589",
+  "id": "2026-11-23:bay-model-visitor-center:50603589",
+  "is_repeat": false,
+  "issue_id": "2026-11-23",
+  "item_id": "bay-model-visitor-center",
+  "rank": 9,
+  "seen_at": "2026-11-23T05:17:21+01:00",
+  "source_story_id": "50603589",
+  "source_story_title": "A miniature San Francisco with live buses, planes and boats"
+}

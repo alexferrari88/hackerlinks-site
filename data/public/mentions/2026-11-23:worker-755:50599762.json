@@ -1,0 +1,23 @@
+{
+  "evidence": "A player found it fun, though their AI manager gave away the exact commands.",
+  "evidence_sources": [
+    {
+      "author": "Seb0927",
+      "comment_id": "50601985",
+      "comment_url": "https://news.ycombinator.com/item?id=50601985",
+      "context": "first_hand_use",
+      "excerpt": "Looks pretty good and is quite fun to play, but for some reason the manager always told me the exact commands to achieve the tasks instead of just letting me do them by myself.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50599762",
+  "id": "2026-11-23:worker-755:50599762",
+  "is_repeat": false,
+  "issue_id": "2026-11-23",
+  "item_id": "worker-755",
+  "rank": 5,
+  "seen_at": "2026-11-23T05:17:21+01:00",
+  "source_story_id": "50599762",
+  "source_story_title": "Show HN: I built a game where you are an LLM's subagent"
+}

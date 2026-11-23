@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-23T05:17:21+01:00",
+  "id": "fourier-cube",
+  "last_seen_at": "2026-11-23T05:17:21+01:00",
+  "latest_mention_id": "2026-11-23:fourier-cube:50596960",
+  "mention_ids": [
+    "2026-11-23:fourier-cube:50596960"
+  ],
+  "name": "Fourier Cube",
+  "slug": "fourier-cube",
+  "summary": "Visual explainer that maps four Fourier transforms onto a single cube.",
+  "thing_url": "https://mu.krj.st/dft/#big-picture",
+  "times_seen": 1,
+  "why_included": "The diagram makes it easier to see how the transforms relate before digging into the math."
+}

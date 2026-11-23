@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-23T05:17:21+01:00",
+  "id": "gocryptfs",
+  "last_seen_at": "2026-11-23T05:17:21+01:00",
+  "latest_mention_id": "2026-11-23:gocryptfs:50600435",
+  "mention_ids": [
+    "2026-11-23:gocryptfs:50600435"
+  ],
+  "name": "gocryptfs",
+  "slug": "gocryptfs",
+  "summary": "Encrypted filesystem that syncs individual files instead of one giant vault.",
+  "thing_url": "https://github.com/rfjakob/gocryptfs",
+  "times_seen": 1,
+  "why_included": "Per-file encryption makes it easier to use ordinary sync tools."
+}

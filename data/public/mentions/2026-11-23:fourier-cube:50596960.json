@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter called the cube their favorite way to understand the four transforms and praised its simplicity.",
+  "evidence_sources": [
+    {
+      "author": "krjt",
+      "comment_id": "50603982",
+      "comment_url": "https://news.ycombinator.com/item?id=50603982",
+      "excerpt": "My favorite way to understand these four fourier transforms is to visualize them on a cube: https://mu.krj.st/dft/#big-picture Not as generalized as the character theory or distributions, but incredibly elegant and simple:",
+      "kind": "recommendation",
+      "parent_comment_id": "50602605"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50596960",
+  "id": "2026-11-23:fourier-cube:50596960",
+  "is_repeat": false,
+  "issue_id": "2026-11-23",
+  "item_id": "fourier-cube",
+  "rank": 6,
+  "seen_at": "2026-11-23T05:17:21+01:00",
+  "source_story_id": "50596960",
+  "source_story_title": "Notes on the discrete Fourier transform (DFT)"
+}

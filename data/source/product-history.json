@@ -12973,6 +12973,60 @@
       "first_reported_at": "2026-11-22T05:17:12+01:00",
       "last_reported_at": "2026-11-22T05:17:12+01:00",
       "times_reported": 1
+    },
+    {
+      "name": "gocryptfs",
+      "first_reported_at": "2026-11-23T05:17:21+01:00",
+      "last_reported_at": "2026-11-23T05:17:21+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Pandex",
+      "first_reported_at": "2026-11-23T05:17:21+01:00",
+      "last_reported_at": "2026-11-23T05:17:21+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Calibre-Web",
+      "first_reported_at": "2026-11-23T05:17:21+01:00",
+      "last_reported_at": "2026-11-23T05:17:21+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Mini World",
+      "first_reported_at": "2026-11-23T05:17:21+01:00",
+      "last_reported_at": "2026-11-23T05:17:21+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Worker 755",
+      "first_reported_at": "2026-11-23T05:17:21+01:00",
+      "last_reported_at": "2026-11-23T05:17:21+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Fourier Cube",
+      "first_reported_at": "2026-11-23T05:17:21+01:00",
+      "last_reported_at": "2026-11-23T05:17:21+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "The Engine of Path of Exile",
+      "first_reported_at": "2026-11-23T05:17:21+01:00",
+      "last_reported_at": "2026-11-23T05:17:21+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "A Better Vocabulary for Testing",
+      "first_reported_at": "2026-11-23T05:17:21+01:00",
+      "last_reported_at": "2026-11-23T05:17:21+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Bay Model Visitor Center",
+      "first_reported_at": "2026-11-23T05:17:21+01:00",
+      "last_reported_at": "2026-11-23T05:17:21+01:00",
+      "times_reported": 1
     }
   ]
 }

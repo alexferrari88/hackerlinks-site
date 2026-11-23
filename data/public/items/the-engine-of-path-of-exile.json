@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-23T05:17:21+01:00",
+  "id": "the-engine-of-path-of-exile",
+  "last_seen_at": "2026-11-23T05:17:21+01:00",
+  "latest_mention_id": "2026-11-23:the-engine-of-path-of-exile:50560314",
+  "mention_ids": [
+    "2026-11-23:the-engine-of-path-of-exile:50560314"
+  ],
+  "name": "The Engine of Path of Exile",
+  "slug": "the-engine-of-path-of-exile",
+  "summary": "ExileCon talk on the Path of Exile engine, timestamped to its lighting discussion.",
+  "thing_url": "https://youtu.be/Qxn7p2Hdqy0?t=27m50s",
+  "times_seen": 1,
+  "why_included": "The talk puts radiance cascades in the context of a shipped game engine."
+}

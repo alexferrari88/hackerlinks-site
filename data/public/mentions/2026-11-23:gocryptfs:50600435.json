@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter who switched from VeraCrypt found syncing easier because files and filenames are encrypted individually.",
+  "evidence_sources": [
+    {
+      "author": "jonny2811",
+      "comment_id": "50602678",
+      "comment_url": "https://news.ycombinator.com/item?id=50602678",
+      "context": "first_hand_use",
+      "excerpt": "the encrypted vault is just one gigantic blob, which makes incremental backups hard, i recently switched to https://github.com/rfjakob/gocryptfs which encrypts the files and the filenames, as a results it's way easier to sync with any tool, even something like Dropbox.",
+      "kind": "recommendation",
+      "parent_comment_id": "50601569"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50600435",
+  "id": "2026-11-23:gocryptfs:50600435",
+  "is_repeat": false,
+  "issue_id": "2026-11-23",
+  "item_id": "gocryptfs",
+  "rank": 1,
+  "seen_at": "2026-11-23T05:17:21+01:00",
+  "source_story_id": "50600435",
+  "source_story_title": "Backblaze customers worried of personal data sale/sharing after policy update"
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-23T05:17:21+01:00",
+  "id": "a-better-vocabulary-for-testing",
+  "last_seen_at": "2026-11-23T05:17:21+01:00",
+  "latest_mention_id": "2026-11-23:a-better-vocabulary-for-testing:50594182",
+  "mention_ids": [
+    "2026-11-23:a-better-vocabulary-for-testing:50594182"
+  ],
+  "name": "A Better Vocabulary for Testing",
+  "slug": "a-better-vocabulary-for-testing",
+  "summary": "Essay on naming software tests by what they check and how they check it.",
+  "thing_url": "https://alperenkeles.com/posts/vocab-for-testing/",
+  "times_seen": 1,
+  "why_included": "It gives teams a more precise way to talk about coverage than unit versus integration alone."
+}

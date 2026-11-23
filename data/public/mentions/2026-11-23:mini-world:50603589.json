@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter found the project fascinating and said its Los Angeles map sent them down a rabbit hole.",
+  "evidence_sources": [
+    {
+      "author": "Brajeshwar",
+      "comment_id": "50607283",
+      "comment_url": "https://news.ycombinator.com/item?id=50607283",
+      "excerpt": "I\u2019m fascinated by the work of https://miniworld.marceloeduardo.com which I stumbled on as I was tinkering with a few of my ideas. His Los Angeles map[1] popped up and I have a soft corner for that city and it led me into a rabbit hole.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50603589",
+  "id": "2026-11-23:mini-world:50603589",
+  "is_repeat": false,
+  "issue_id": "2026-11-23",
+  "item_id": "mini-world",
+  "rank": 4,
+  "seen_at": "2026-11-23T05:17:21+01:00",
+  "source_story_id": "50603589",
+  "source_story_title": "A miniature San Francisco with live buses, planes and boats"
+}

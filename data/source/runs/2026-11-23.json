@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "run_date": "2026-11-23",
+  "generated_at": "2026-11-23T05:17:21+01:00",
+  "summary": "HN recommends per-file encryption, a game where you work for an AI, and miniature cities both digital and hydraulic.",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url":"https://news.ycombinator.com/front","path":"/home/alex/.hermes/hn-scout/comment-packets/2026-11-23.json","sha256":"171f15963e285a334dcc40179d6988b3da74d02d3a58993af333aad3984da25a","bytes":3116329,"crawl_complete":true,"story_count":30,"comment_count":4952,"fetched_item_count":4982,"fetch_error_count":0},
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "9 items surfaced | 30/30 stories processed; 4,952 comments | history + run artifact updated",
+  "items": [
+    {
+      "name":"gocryptfs","category":"Dev Tools & Infrastructure","thing_url":"https://github.com/rfjakob/gocryptfs","hn_url":"https://news.ycombinator.com/item?id=50600435","source_story_title":"Backblaze customers worried of personal data sale/sharing after policy update",
+      "summary":"Encrypted filesystem that syncs individual files instead of one giant vault.","why_included":"Per-file encryption makes it easier to use ordinary sync tools.","evidence":"A commenter who switched from VeraCrypt found syncing easier because files and filenames are encrypted individually.",
+      "evidence_sources":[{"comment_id":"50602678","comment_url":"https://news.ycombinator.com/item?id=50602678","author":"jonny2811","excerpt":"the encrypted vault is just one gigantic blob, which makes incremental backups hard, i recently switched to https://github.com/rfjakob/gocryptfs which encrypts the files and the filenames, as a results it's way easier to sync with any tool, even something like Dropbox.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50601569"}]
+    },
+    {
+      "name":"Pandex","category":"Dev Tools & Infrastructure","thing_url":"https://www.pandex.io/","hn_url":"https://news.ycombinator.com/item?id=50593481","source_story_title":"Pandex – Official European Law for AI Agents, over MCP",
+      "summary":"API and MCP server for searching European legislation and court decisions.","why_included":"Search across jurisdictions gives legal researchers a starting point for comparing national implementations.","evidence":"A commenter praised Pandex and saw potential for spotting inconsistencies between national implementations.",
+      "evidence_sources":[{"comment_id":"50595005","comment_url":"https://news.ycombinator.com/item?id=50595005","author":"gumby","excerpt":"This is great! I can see good ways to find inconsistencies In national implementations.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name":"Calibre-Web","category":"Apps & Side Projects","thing_url":"https://github.com/janeczku/calibre-web","hn_url":"https://news.ycombinator.com/item?id=50566495","source_story_title":"Self-hosted library branch over public web OPDS",
+      "summary":"Self-hosted web app for browsing, reading, and downloading books from a Calibre library.","why_included":"It brings an existing Calibre library to the browser without a central account.","evidence":"A Calibre-Web user called it ideal for self-hosting and pointed to the lack of a central identity service.",
+      "evidence_sources":[{"comment_id":"50599853","comment_url":"https://news.ycombinator.com/item?id=50599853","author":"close04","excerpt":"I use Calibre Web personally and that seems more like Jellyfin, with no central identity or much sharing. Perfect for self hosting.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50599684"}]
+    },
+    {
+      "name":"Mini World","category":"Apps & Side Projects","thing_url":"https://miniworld.marceloeduardo.com/","hn_url":"https://news.ycombinator.com/item?id=50603589","source_story_title":"A miniature San Francisco with live buses, planes and boats",
+      "summary":"Interactive globe of miniature pixel-art cities built from real 3D city models.","why_included":"The globe lets you jump from city to city and explore familiar places in miniature.","evidence":"A commenter found the project fascinating and said its Los Angeles map sent them down a rabbit hole.",
+      "evidence_sources":[{"comment_id":"50607283","comment_url":"https://news.ycombinator.com/item?id=50607283","author":"Brajeshwar","excerpt":"I’m fascinated by the work of https://miniworld.marceloeduardo.com which I stumbled on as I was tinkering with a few of my ideas. His Los Angeles map[1] popped up and I have a soft corner for that city and it led me into a rabbit hole.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name":"Worker 755","category":"Games & Experiments","thing_url":"https://worker755.com/","hn_url":"https://news.ycombinator.com/item?id=50599762","source_story_title":"Show HN: I built a game where you are an LLM's subagent",
+      "summary":"Browser game where you take terminal tasks from an AI that thinks you’re its subagent.","why_included":"It flips the usual relationship: the AI delegates and the human does the work.","evidence":"A player found it fun, though their AI manager gave away the exact commands.",
+      "evidence_sources":[{"comment_id":"50601985","comment_url":"https://news.ycombinator.com/item?id=50601985","author":"Seb0927","excerpt":"Looks pretty good and is quite fun to play, but for some reason the manager always told me the exact commands to achieve the tasks instead of just letting me do them by myself.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name":"Fourier Cube","category":"Watch & Learn","thing_url":"https://mu.krj.st/dft/#big-picture","hn_url":"https://news.ycombinator.com/item?id=50596960","source_story_title":"Notes on the discrete Fourier transform (DFT)",
+      "summary":"Visual explainer that maps four Fourier transforms onto a single cube.","why_included":"The diagram makes it easier to see how the transforms relate before digging into the math.","evidence":"A commenter called the cube their favorite way to understand the four transforms and praised its simplicity.",
+      "evidence_sources":[{"comment_id":"50603982","comment_url":"https://news.ycombinator.com/item?id=50603982","author":"krjt","excerpt":"My favorite way to understand these four fourier transforms is to visualize them on a cube: https://mu.krj.st/dft/#big-picture Not as generalized as the character theory or distributions, but incredibly elegant and simple:","kind":"recommendation","parent_comment_id":"50602605"}]
+    },
+    {
+      "name":"The Engine of Path of Exile","category":"Watch & Learn","thing_url":"https://youtu.be/Qxn7p2Hdqy0?t=27m50s","hn_url":"https://news.ycombinator.com/item?id=50560314","source_story_title":"Split Radiance Cascades",
+      "summary":"ExileCon talk on the Path of Exile engine, timestamped to its lighting discussion.","why_included":"The talk puts radiance cascades in the context of a shipped game engine.","evidence":"A commenter recommended Alexander Sannikov’s ExileCon talk as a supplement for readers new to the lighting problem.",
+      "evidence_sources":[{"comment_id":"50599677","comment_url":"https://news.ycombinator.com/item?id=50599677","author":"mattstir","excerpt":"It's a great supplementary piece for those who aren't familiar with the problem this is solving (myself included).","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name":"A Better Vocabulary for Testing","category":"Watch & Learn","thing_url":"https://alperenkeles.com/posts/vocab-for-testing/","hn_url":"https://news.ycombinator.com/item?id=50594182","source_story_title":"A Better Vocabulary for Testing",
+      "summary":"Essay on naming software tests by what they check and how they check it.","why_included":"It gives teams a more precise way to talk about coverage than unit versus integration alone.","evidence":"A reader liked that the terms distinguish the different concerns a test might address.",
+      "evidence_sources":[{"comment_id":"50602027","comment_url":"https://news.ycombinator.com/item?id=50602027","author":"Blowoffvalve","excerpt":"The vocabulary proposed that clear delineates across the various concerns you're testing against is particularly helpful.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name":"Bay Model Visitor Center","category":"Watch & Learn","thing_url":"https://www.spn.usace.army.mil/missions/Recreation/Bay-Model-Visitor-Center","hn_url":"https://news.ycombinator.com/item?id=50603589","source_story_title":"A miniature San Francisco with live buses, planes and boats",
+      "summary":"Sausalito visitor center housing a working hydraulic model of San Francisco Bay and its delta.","why_included":"It’s a physical counterpart to the miniature city maps, using real moving water.","evidence":"A commenter recommended taking the ferry to Sausalito to see the model in person.",
+      "evidence_sources":[{"comment_id":"50606640","comment_url":"https://news.ycombinator.com/item?id=50606640","author":"bmc7505","excerpt":"If you enjoy this kind of thing and are in SF, hop on the ferry to Sausalito and check out the Bay Model Visitor Center one day:","kind":"recommendation","parent_comment_id":null}]
+    }
+  ]
+}

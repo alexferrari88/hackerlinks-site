@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-23T05:17:21+01:00",
+  "id": "mini-world",
+  "last_seen_at": "2026-11-23T05:17:21+01:00",
+  "latest_mention_id": "2026-11-23:mini-world:50603589",
+  "mention_ids": [
+    "2026-11-23:mini-world:50603589"
+  ],
+  "name": "Mini World",
+  "slug": "mini-world",
+  "summary": "Interactive globe of miniature pixel-art cities built from real 3D city models.",
+  "thing_url": "https://miniworld.marceloeduardo.com/",
+  "times_seen": 1,
+  "why_included": "The globe lets you jump from city to city and explore familiar places in miniature."
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "A Calibre-Web user called it ideal for self-hosting and pointed to the lack of a central identity service.",
+  "evidence_sources": [
+    {
+      "author": "close04",
+      "comment_id": "50599853",
+      "comment_url": "https://news.ycombinator.com/item?id=50599853",
+      "context": "first_hand_use",
+      "excerpt": "I use Calibre Web personally and that seems more like Jellyfin, with no central identity or much sharing. Perfect for self hosting.",
+      "kind": "recommendation",
+      "parent_comment_id": "50599684"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50566495",
+  "id": "2026-11-23:calibre-web:50566495",
+  "is_repeat": false,
+  "issue_id": "2026-11-23",
+  "item_id": "calibre-web",
+  "rank": 3,
+  "seen_at": "2026-11-23T05:17:21+01:00",
+  "source_story_id": "50566495",
+  "source_story_title": "Self-hosted library branch over public web OPDS"
+}

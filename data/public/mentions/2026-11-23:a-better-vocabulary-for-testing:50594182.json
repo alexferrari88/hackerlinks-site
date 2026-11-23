@@ -1,0 +1,22 @@
+{
+  "evidence": "A reader liked that the terms distinguish the different concerns a test might address.",
+  "evidence_sources": [
+    {
+      "author": "Blowoffvalve",
+      "comment_id": "50602027",
+      "comment_url": "https://news.ycombinator.com/item?id=50602027",
+      "excerpt": "The vocabulary proposed that clear delineates across the various concerns you're testing against is particularly helpful.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50594182",
+  "id": "2026-11-23:a-better-vocabulary-for-testing:50594182",
+  "is_repeat": false,
+  "issue_id": "2026-11-23",
+  "item_id": "a-better-vocabulary-for-testing",
+  "rank": 8,
+  "seen_at": "2026-11-23T05:17:21+01:00",
+  "source_story_id": "50594182",
+  "source_story_title": "A Better Vocabulary for Testing"
+}

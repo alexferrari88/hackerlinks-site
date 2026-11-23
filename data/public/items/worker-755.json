@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-23T05:17:21+01:00",
+  "id": "worker-755",
+  "last_seen_at": "2026-11-23T05:17:21+01:00",
+  "latest_mention_id": "2026-11-23:worker-755:50599762",
+  "mention_ids": [
+    "2026-11-23:worker-755:50599762"
+  ],
+  "name": "Worker 755",
+  "slug": "worker-755",
+  "summary": "Browser game where you take terminal tasks from an AI that thinks you\u2019re its subagent.",
+  "thing_url": "https://worker755.com/",
+  "times_seen": 1,
+  "why_included": "It flips the usual relationship: the AI delegates and the human does the work."
+}

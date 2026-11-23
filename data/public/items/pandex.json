@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-23T05:17:21+01:00",
+  "id": "pandex",
+  "last_seen_at": "2026-11-23T05:17:21+01:00",
+  "latest_mention_id": "2026-11-23:pandex:50593481",
+  "mention_ids": [
+    "2026-11-23:pandex:50593481"
+  ],
+  "name": "Pandex",
+  "slug": "pandex",
+  "summary": "API and MCP server for searching European legislation and court decisions.",
+  "thing_url": "https://www.pandex.io/",
+  "times_seen": 1,
+  "why_included": "Search across jurisdictions gives legal researchers a starting point for comparing national implementations."
+}

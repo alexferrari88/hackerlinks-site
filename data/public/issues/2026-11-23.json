@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-23",
+  "generated_at": "2026-11-23T05:17:21+01:00",
+  "headline": "9 interesting things surfaced from HN on 2026-11-23",
+  "id": "2026-11-23",
+  "mention_ids": [
+    "2026-11-23:gocryptfs:50600435",
+    "2026-11-23:pandex:50593481",
+    "2026-11-23:calibre-web:50566495",
+    "2026-11-23:mini-world:50603589",
+    "2026-11-23:worker-755:50599762",
+    "2026-11-23:fourier-cube:50596960",
+    "2026-11-23:the-engine-of-path-of-exile:50560314",
+    "2026-11-23:a-better-vocabulary-for-testing:50594182",
+    "2026-11-23:bay-model-visitor-center:50603589"
+  ],
+  "summary": {
+    "items_surfaced": 9,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}
