@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-24T05:18:00+01:00",
+  "id": "xfce-winxp-tc",
+  "last_seen_at": "2026-11-24T05:18:00+01:00",
+  "latest_mention_id": "2026-11-24:xfce-winxp-tc:50610743",
+  "mention_ids": [
+    "2026-11-24:xfce-winxp-tc:50610743"
+  ],
+  "name": "xfce-winxp-tc",
+  "slug": "xfce-winxp-tc",
+  "summary": "Windows XP recreation for Xfce, complete with a Start menu, icons, and sounds.",
+  "thing_url": "https://github.com/rozniak/xfce-winxp-tc",
+  "times_seen": 1,
+  "why_included": "It recreates the desktop itself rather than stopping at a wallpaper and theme."
+}

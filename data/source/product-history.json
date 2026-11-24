@@ -9077,8 +9077,8 @@
     {
       "name": "Stalwart",
       "first_reported_at": "2026-05-12T21:14:38Z",
-      "last_reported_at": "2026-05-12T21:14:38Z",
-      "times_reported": 1
+      "last_reported_at": "2026-11-24T05:18:00+01:00",
+      "times_reported": 2
     },
     {
       "name": "Standard Ebooks",
@@ -13026,6 +13026,54 @@
       "name": "Bay Model Visitor Center",
       "first_reported_at": "2026-11-23T05:17:21+01:00",
       "last_reported_at": "2026-11-23T05:17:21+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "BeamNG.Earth",
+      "first_reported_at": "2026-11-24T05:18:00+01:00",
+      "last_reported_at": "2026-11-24T05:18:00+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Light Touch",
+      "first_reported_at": "2026-11-24T05:18:00+01:00",
+      "last_reported_at": "2026-11-24T05:18:00+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "xfce-winxp-tc",
+      "first_reported_at": "2026-11-24T05:18:00+01:00",
+      "last_reported_at": "2026-11-24T05:18:00+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Super 3-D Noah’s Ark",
+      "first_reported_at": "2026-11-24T05:18:00+01:00",
+      "last_reported_at": "2026-11-24T05:18:00+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Ninja Luxe Café Premier Series",
+      "first_reported_at": "2026-11-24T05:18:00+01:00",
+      "last_reported_at": "2026-11-24T05:18:00+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Relisten",
+      "first_reported_at": "2026-11-24T05:18:00+01:00",
+      "last_reported_at": "2026-11-24T05:18:00+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Faras Gallery",
+      "first_reported_at": "2026-11-24T05:18:00+01:00",
+      "last_reported_at": "2026-11-24T05:18:00+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Riemann Hypothesis Lean Treemap",
+      "first_reported_at": "2026-11-24T05:18:00+01:00",
+      "last_reported_at": "2026-11-24T05:18:00+01:00",
       "times_reported": 1
     }
   ]

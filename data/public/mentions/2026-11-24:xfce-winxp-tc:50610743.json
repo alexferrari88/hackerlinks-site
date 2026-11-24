@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter who had used the project called it great and wished for a Windows 7 equivalent.",
+  "evidence_sources": [
+    {
+      "author": "OsrsNeedsf2P",
+      "comment_id": "50614291",
+      "comment_url": "https://news.ycombinator.com/item?id=50614291",
+      "context": "first_hand_use",
+      "excerpt": "I've used winxp-tc before and it's a great project. I wish there was one for Windows 7",
+      "kind": "recommendation",
+      "parent_comment_id": "50613650"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50610743",
+  "id": "2026-11-24:xfce-winxp-tc:50610743",
+  "is_repeat": false,
+  "issue_id": "2026-11-24",
+  "item_id": "xfce-winxp-tc",
+  "rank": 4,
+  "seen_at": "2026-11-24T05:18:00+01:00",
+  "source_story_id": "50610743",
+  "source_story_title": "Win4wine \u2013 Run Windows Shell as the Linux Desktop on Wine"
+}

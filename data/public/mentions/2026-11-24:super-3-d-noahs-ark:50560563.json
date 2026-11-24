@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter explicitly recommended it as a Wisdom Tree game worth trying today.",
+  "evidence_sources": [
+    {
+      "author": "bentley",
+      "comment_id": "50607769",
+      "comment_url": "https://news.ycombinator.com/item?id=50607769",
+      "excerpt": "If you\u2019re curious enough to play a Wisdom Tree game today, I recommend Super 3D Noah\u2019s Ark, a first\u2010person shooter using the Wolfenstein engine, even compatible with open source engines like ECWolf.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50560563",
+  "id": "2026-11-24:super-3-d-noahs-ark:50560563",
+  "is_repeat": false,
+  "issue_id": "2026-11-24",
+  "item_id": "super-3-d-noahs-ark",
+  "rank": 5,
+  "seen_at": "2026-11-24T05:18:00+01:00",
+  "source_story_id": "50560563",
+  "source_story_title": "The Unlicensed Gospel: Wisdom Tree's Bible Games on the Game Boy"
+}

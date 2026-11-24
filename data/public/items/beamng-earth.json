@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-24T05:18:00+01:00",
+  "id": "beamng-earth",
+  "last_seen_at": "2026-11-24T05:18:00+01:00",
+  "latest_mention_id": "2026-11-24:beamng-earth:50574412",
+  "mention_ids": [
+    "2026-11-24:beamng-earth:50574412"
+  ],
+  "name": "BeamNG.Earth",
+  "slug": "beamng-earth",
+  "summary": "Driving sim mod that streams real terrain at full scale, including your hometown.",
+  "thing_url": "https://github.com/TecnaGamer/BeamNG.Earth",
+  "times_seen": 1,
+  "why_included": "A whole-Earth map gives a familiar driving sim a genuinely different use."
+}

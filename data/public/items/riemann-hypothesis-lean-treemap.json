@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-24T05:18:00+01:00",
+  "id": "riemann-hypothesis-lean-treemap",
+  "last_seen_at": "2026-11-24T05:18:00+01:00",
+  "latest_mention_id": "2026-11-24:riemann-hypothesis-lean-treemap:50606499",
+  "mention_ids": [
+    "2026-11-24:riemann-hypothesis-lean-treemap:50606499"
+  ],
+  "name": "Riemann Hypothesis Lean Treemap",
+  "slug": "riemann-hypothesis-lean-treemap",
+  "summary": "Interactive map of a claimed Lean proof, with clickable modules and source code.",
+  "thing_url": "https://pengowray.github.io/riemann-zeta-proof-visualizer/",
+  "times_seen": 1,
+  "why_included": "The visualization gives readers a way to inspect what the huge line count actually represents."
+}

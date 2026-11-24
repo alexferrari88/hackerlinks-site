@@ -1,0 +1,23 @@
+{
+  "evidence": "A mail-client developer found Stalwart reliable in their test harness.",
+  "evidence_sources": [
+    {
+      "author": "hedgehog",
+      "comment_id": "50622274",
+      "comment_url": "https://news.ycombinator.com/item?id=50622274",
+      "context": "first_hand_use",
+      "excerpt": "I've been using Stalwart as part of the test harness for a mail client I'm cooking for myself, it's been totally reliable while some of the other third party components have had various crashing issues.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50620349",
+  "id": "2026-11-24:stalwart:50620349",
+  "is_repeat": true,
+  "issue_id": "2026-11-24",
+  "item_id": "stalwart",
+  "rank": 1,
+  "seen_at": "2026-11-24T05:18:00+01:00",
+  "source_story_id": "50620349",
+  "source_story_title": "Stalwart is now a drop-in replacement for Microsoft Exchange"
+}

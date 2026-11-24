@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter thanked Relisten for getting them into Grateful Dead concert recordings and said they had listened to hundreds of shows.",
+  "evidence_sources": [
+    {
+      "author": "itintheory",
+      "comment_id": "50615423",
+      "comment_url": "https://news.ycombinator.com/item?id=50615423",
+      "context": "first_hand_use",
+      "excerpt": "Thank you for relisten.net! I stumbled onto it some years ago and decided to see what all the fuss was about with the Grateful Dead. I'd heard them, enjoyed some songs, and even owned a few albums but I was born too late to see them live. Since then I've listened to hundreds of shows",
+      "kind": "recommendation",
+      "parent_comment_id": "50606915"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50606192",
+  "id": "2026-11-24:relisten:50606192",
+  "is_repeat": false,
+  "issue_id": "2026-11-24",
+  "item_id": "relisten",
+  "rank": 7,
+  "seen_at": "2026-11-24T05:18:00+01:00",
+  "source_story_id": "50606192",
+  "source_story_title": "Free alternative TV network built from the Internet Archive's forgotten videos"
+}

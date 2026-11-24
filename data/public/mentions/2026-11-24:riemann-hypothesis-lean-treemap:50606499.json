@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter praised how clearly the treemap showed that formalizations of long-established results contributed to the headline line count.",
+  "evidence_sources": [
+    {
+      "author": "nl",
+      "comment_id": "50607764",
+      "comment_url": "https://news.ycombinator.com/item?id=50607764",
+      "excerpt": "This is great, because it graphically makes the point that the headline \"17 million lines\" is huge mostly because it contains formalizations of many long-proven theorems.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50606499",
+  "id": "2026-11-24:riemann-hypothesis-lean-treemap:50606499",
+  "is_repeat": false,
+  "issue_id": "2026-11-24",
+  "item_id": "riemann-hypothesis-lean-treemap",
+  "rank": 9,
+  "seen_at": "2026-11-24T05:18:00+01:00",
+  "source_story_id": "50606499",
+  "source_story_title": "Treemap of the Riemann Hypothesis Lean Proof"
+}

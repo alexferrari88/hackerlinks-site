@@ -1,0 +1,94 @@
+{
+  "version": 2,
+  "run_date": "2026-11-24",
+  "generated_at": "2026-11-24T05:18:00+01:00",
+  "summary": "HN recommends an Earth-scale driving mod, an emulator for early iPhones, and a Warsaw gallery of medieval Nubian art.",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-11-24.json", "sha256": "b97059b2af28e62c71c3ea1305dca37a5d441bf0fcbed486d950e3f6cec90c10", "bytes": 5296465, "crawl_complete": true, "story_count": 30, "comment_count": 9230, "fetched_item_count": 9260, "fetch_error_count": 0},
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "9 items surfaced | 30/30 stories processed; 9,230 comments | history + run artifact updated",
+  "items": [
+    {
+      "name": "Stalwart", "category": "Dev Tools & Infrastructure",
+      "thing_url": "https://stalw.art/", "hn_url": "https://news.ycombinator.com/item?id=50620349",
+      "source_story_title": "Stalwart is now a drop-in replacement for Microsoft Exchange",
+      "summary": "Self-hosted mail, calendar, and contacts server that now speaks Exchange protocols.",
+      "why_included": "Exchange compatibility makes this a timely revisit, and the thread includes concrete experience running it.",
+      "evidence": "A mail-client developer found Stalwart reliable in their test harness.",
+      "evidence_sources": [{"comment_id": "50622274", "comment_url": "https://news.ycombinator.com/item?id=50622274", "author": "hedgehog", "excerpt": "I've been using Stalwart as part of the test harness for a mail client I'm cooking for myself, it's been totally reliable while some of the other third party components have had various crashing issues.", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": null}]
+    },
+    {
+      "name": "BeamNG.Earth", "category": "Games & Systems",
+      "thing_url": "https://github.com/TecnaGamer/BeamNG.Earth", "hn_url": "https://news.ycombinator.com/item?id=50574412",
+      "source_story_title": "Show HN: Drive around my village in 3D",
+      "summary": "Driving sim mod that streams real terrain at full scale, including your hometown.",
+      "why_included": "A whole-Earth map gives a familiar driving sim a genuinely different use.",
+      "evidence": "A commenter testing the mod in VR called it their best budget sim-racing free-roam experience.",
+      "evidence_sources": [{"comment_id": "50617194", "comment_url": "https://news.ycombinator.com/item?id=50617194", "author": "kucakun", "excerpt": "I'm testing it currently playing in VR and it is the best free roam experience ive had in budget simracing.", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": null}]
+    },
+    {
+      "name": "Light Touch", "category": "Games & Systems",
+      "thing_url": "https://samhenri.gold/lighttouch", "hn_url": "https://news.ycombinator.com/item?id=50607261",
+      "source_story_title": "XNU Linux: Full OS X GUI Userspace on Linux",
+      "summary": "Mac emulator for early iPhones and iPod touches that runs classic iOS apps.",
+      "why_included": "It makes early iOS software explorable without original hardware.",
+      "evidence": "A commenter praised being able to emulate iOS and install IPA apps on their computer.",
+      "evidence_sources": [{"comment_id": "50607902", "comment_url": "https://news.ycombinator.com/item?id=50607902", "author": "pmkary", "excerpt": "I have an amazing app sitting on my computer called \"Light Touch\" that allows me to install and emulate any version of iOS on my computer, proxity its network, install whatever IPA app I wish on it", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": "50607693"}]
+    },
+    {
+      "name": "xfce-winxp-tc", "category": "Games & Systems",
+      "thing_url": "https://github.com/rozniak/xfce-winxp-tc", "hn_url": "https://news.ycombinator.com/item?id=50610743",
+      "source_story_title": "Win4wine – Run Windows Shell as the Linux Desktop on Wine",
+      "summary": "Windows XP recreation for Xfce, complete with a Start menu, icons, and sounds.",
+      "why_included": "It recreates the desktop itself rather than stopping at a wallpaper and theme.",
+      "evidence": "A commenter who had used the project called it great and wished for a Windows 7 equivalent.",
+      "evidence_sources": [{"comment_id": "50614291", "comment_url": "https://news.ycombinator.com/item?id=50614291", "author": "OsrsNeedsf2P", "excerpt": "I've used winxp-tc before and it's a great project. I wish there was one for Windows 7", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": "50613650"}]
+    },
+    {
+      "name": "Super 3-D Noah’s Ark", "category": "Games & Systems",
+      "thing_url": "https://wisdomtree.itch.io/s3dna", "hn_url": "https://news.ycombinator.com/item?id=50560563",
+      "source_story_title": "The Unlicensed Gospel: Wisdom Tree's Bible Games on the Game Boy",
+      "summary": "Wolfenstein-engine oddity where Noah feeds restless animals instead of fighting Nazis.",
+      "why_included": "It is a playable piece of shareware-era history, with a modern release from the original publisher.",
+      "evidence": "A commenter explicitly recommended it as a Wisdom Tree game worth trying today.",
+      "evidence_sources": [{"comment_id": "50607769", "comment_url": "https://news.ycombinator.com/item?id=50607769", "author": "bentley", "excerpt": "If you’re curious enough to play a Wisdom Tree game today, I recommend Super 3D Noah’s Ark, a first‐person shooter using the Wolfenstein engine, even compatible with open source engines like ECWolf.", "kind": "recommendation", "parent_comment_id": null}]
+    },
+    {
+      "name": "Ninja Luxe Café Premier Series", "category": "Hardware & Mobile",
+      "thing_url": "https://www.ninjakitchen.com/products/ninja-luxe-cafe-premier-3-in-1-espresso-drip-coffee-cold-brew-maker-midnight-black-zidES601BK", "hn_url": "https://news.ycombinator.com/item?id=50605479",
+      "source_story_title": "Nespresso's project to reduce grams of coffee per capsule",
+      "summary": "Espresso, drip, and cold-brew machine with a built-in grinder and scale.",
+      "why_included": "The thread surfaced a specific capsule alternative endorsed for its grind-and-brew routine.",
+      "evidence": "A commenter recommended it after trying other machines, praising how easily they could grind and brew fresh coffee.",
+      "evidence_sources": [{"comment_id": "50606782", "comment_url": "https://news.ycombinator.com/item?id=50606782", "author": "sergiotapia", "excerpt": "I've bought everything and more searching for the right balance. I landed on a Ninja machine. I put in roasted beans from a bag into the reservoir. One button press I get freshly ground coffee, then one button press and get fresh coffee. (I don't use the milk frother at all too lazy lol) It's the perfect balance, try it.", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": "50605976"}]
+    },
+    {
+      "name": "Relisten", "category": "Watch & Learn",
+      "thing_url": "https://relisten.net/", "hn_url": "https://news.ycombinator.com/item?id=50606192",
+      "source_story_title": "Free alternative TV network built from the Internet Archive's forgotten videos",
+      "summary": "Live concert recording archive for the Grateful Dead, Phish, and hundreds of other artists.",
+      "why_included": "It offers a practical way to explore how a band sounded from night to night.",
+      "evidence": "A commenter thanked Relisten for getting them into Grateful Dead concert recordings and said they had listened to hundreds of shows.",
+      "evidence_sources": [{"comment_id": "50615423", "comment_url": "https://news.ycombinator.com/item?id=50615423", "author": "itintheory", "excerpt": "Thank you for relisten.net! I stumbled onto it some years ago and decided to see what all the fuss was about with the Grateful Dead. I'd heard them, enjoyed some songs, and even owned a few albums but I was born too late to see them live. Since then I've listened to hundreds of shows", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": "50606915"}]
+    },
+    {
+      "name": "Faras Gallery", "category": "Watch & Learn",
+      "thing_url": "https://mnw.pl/en/collections/permanent-galleries/faras-gallery", "hn_url": "https://news.ycombinator.com/item?id=50547698",
+      "source_story_title": "Cathedral floor emerges in Sudan, revealing one of the biggest medieval churches",
+      "summary": "Warsaw museum gallery displaying medieval Nubian wall paintings rescued from Faras Cathedral.",
+      "why_included": "It turns a story about Sudanese archaeology into a specific museum visit.",
+      "evidence": "A commenter recommended the gallery to anyone visiting Warsaw and singled out its medieval Christian Nubian collection.",
+      "evidence_sources": [{"comment_id": "50606334", "comment_url": "https://news.ycombinator.com/item?id=50606334", "author": "lo_zamoyski", "excerpt": "If you’re ever in Warsaw, you can check out the Faras Gallery, the finest Medieval Christian Nubia collection outside Sudan, at the Warsaw branch of the National Museum.", "kind": "recommendation", "parent_comment_id": null}]
+    },
+    {
+      "name": "Riemann Hypothesis Lean Treemap", "category": "Watch & Learn",
+      "thing_url": "https://pengowray.github.io/riemann-zeta-proof-visualizer/", "hn_url": "https://news.ycombinator.com/item?id=50606499",
+      "source_story_title": "Treemap of the Riemann Hypothesis Lean Proof",
+      "summary": "Interactive map of a claimed Lean proof, with clickable modules and source code.",
+      "why_included": "The visualization gives readers a way to inspect what the huge line count actually represents.",
+      "evidence": "A commenter praised how clearly the treemap showed that formalizations of long-established results contributed to the headline line count.",
+      "evidence_sources": [{"comment_id": "50607764", "comment_url": "https://news.ycombinator.com/item?id=50607764", "author": "nl", "excerpt": "This is great, because it graphically makes the point that the headline \"17 million lines\" is huge mostly because it contains formalizations of many long-proven theorems.", "kind": "recommendation", "parent_comment_id": null}]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-24T05:18:00+01:00",
+  "id": "light-touch",
+  "last_seen_at": "2026-11-24T05:18:00+01:00",
+  "latest_mention_id": "2026-11-24:light-touch:50607261",
+  "mention_ids": [
+    "2026-11-24:light-touch:50607261"
+  ],
+  "name": "Light Touch",
+  "slug": "light-touch",
+  "summary": "Mac emulator for early iPhones and iPod touches that runs classic iOS apps.",
+  "thing_url": "https://samhenri.gold/lighttouch",
+  "times_seen": 1,
+  "why_included": "It makes early iOS software explorable without original hardware."
+}

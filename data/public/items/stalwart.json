@@ -1,15 +1,16 @@
 {
   "first_seen_at": "2026-05-12T21:14:38Z",
   "id": "stalwart",
-  "last_seen_at": "2026-05-12T21:14:38Z",
-  "latest_mention_id": "2026-05-12:stalwart:48111748",
+  "last_seen_at": "2026-11-24T05:18:00+01:00",
+  "latest_mention_id": "2026-11-24:stalwart:50620349",
   "mention_ids": [
-    "2026-05-12:stalwart:48111748"
+    "2026-05-12:stalwart:48111748",
+    "2026-11-24:stalwart:50620349"
   ],
   "name": "Stalwart",
   "slug": "stalwart",
-  "summary": "Mail and collaboration server suggested as an Exim replacement.",
+  "summary": "Self-hosted mail, calendar, and contacts server that now speaks Exchange protocols.",
   "thing_url": "https://stalw.art/",
-  "times_seen": 1,
-  "why_included": "It was the strongest mail-infra alternative mentioned in the Exim security thread."
+  "times_seen": 2,
+  "why_included": "Exchange compatibility makes this a timely revisit, and the thread includes concrete experience running it."
 }

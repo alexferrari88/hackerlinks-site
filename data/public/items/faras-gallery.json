@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-24T05:18:00+01:00",
+  "id": "faras-gallery",
+  "last_seen_at": "2026-11-24T05:18:00+01:00",
+  "latest_mention_id": "2026-11-24:faras-gallery:50547698",
+  "mention_ids": [
+    "2026-11-24:faras-gallery:50547698"
+  ],
+  "name": "Faras Gallery",
+  "slug": "faras-gallery",
+  "summary": "Warsaw museum gallery displaying medieval Nubian wall paintings rescued from Faras Cathedral.",
+  "thing_url": "https://mnw.pl/en/collections/permanent-galleries/faras-gallery",
+  "times_seen": 1,
+  "why_included": "It turns a story about Sudanese archaeology into a specific museum visit."
+}
