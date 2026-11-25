@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-25T05:17:41+01:00",
+  "id": "dnscrypt-proxy",
+  "last_seen_at": "2026-11-25T05:17:41+01:00",
+  "latest_mention_id": "2026-11-25:dnscrypt-proxy:50625384",
+  "mention_ids": [
+    "2026-11-25:dnscrypt-proxy:50625384"
+  ],
+  "name": "dnscrypt-proxy",
+  "slug": "dnscrypt-proxy",
+  "summary": "Local DNS proxy with encrypted upstream queries, caching, and domain filtering.",
+  "thing_url": "https://github.com/DNSCrypt/dnscrypt-proxy",
+  "times_seen": 1,
+  "why_included": "It's a practical option for running encrypted DNS locally without tying the setup to one resolver."
+}

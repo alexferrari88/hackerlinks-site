@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-25T05:17:41+01:00",
+  "id": "all-my-favorite-tracing-tools",
+  "last_seen_at": "2026-11-25T05:17:41+01:00",
+  "latest_mention_id": "2026-11-25:all-my-favorite-tracing-tools:50626413",
+  "mention_ids": [
+    "2026-11-25:all-my-favorite-tracing-tools:50626413"
+  ],
+  "name": "All My Favorite Tracing Tools",
+  "slug": "all-my-favorite-tracing-tools",
+  "summary": "Hands-on guide to collecting and visualizing system traces with Perfetto, eBPF, and QEMU.",
+  "thing_url": "https://thume.ca/2023/12/02/tracing-methods/",
+  "times_seen": 1,
+  "why_included": "The guide gives engineers concrete ways to see what happened across threads and when."
+}

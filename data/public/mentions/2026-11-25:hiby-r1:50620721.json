@@ -1,0 +1,22 @@
+{
+  "evidence": "An iPod Nano owner suggested trying the R1 as a modern alternative, while noting that it's bigger.",
+  "evidence_sources": [
+    {
+      "author": "sandreas",
+      "comment_id": "50624173",
+      "comment_url": "https://news.ycombinator.com/item?id=50624173",
+      "excerpt": "However, if anyone is looking for a more modern alternative, you could give the HiBy R1 a try. Unfortunately it is a bit bigger in size, but it can be purchased new, has decent audio quality, has a full Linux",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50620721",
+  "id": "2026-11-25:hiby-r1:50620721",
+  "is_repeat": false,
+  "issue_id": "2026-11-25",
+  "item_id": "hiby-r1",
+  "rank": 7,
+  "seen_at": "2026-11-25T05:17:41+01:00",
+  "source_story_id": "50620721",
+  "source_story_title": "Freeing the iPod Nano 5G"
+}

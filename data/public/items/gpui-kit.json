@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-25T05:17:41+01:00",
+  "id": "gpui-kit",
+  "last_seen_at": "2026-11-25T05:17:41+01:00",
+  "latest_mention_id": "2026-11-25:gpui-kit:50619103",
+  "mention_ids": [
+    "2026-11-25:gpui-kit:50619103"
+  ],
+  "name": "GPUI Kit",
+  "slug": "gpui-kit",
+  "summary": "Rust desktop UI toolkit with ready-made components for tables, docking, and code editing.",
+  "thing_url": "https://github.com/longbridge/gpui-kit",
+  "times_seen": 1,
+  "why_included": "The Cassava developer reported positive results building an actual desktop application with it."
+}

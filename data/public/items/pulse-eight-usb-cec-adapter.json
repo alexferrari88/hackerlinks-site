@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-25T05:17:41+01:00",
+  "id": "pulse-eight-usb-cec-adapter",
+  "last_seen_at": "2026-11-25T05:17:41+01:00",
+  "latest_mention_id": "2026-11-25:pulse-eight-usb-cec-adapter:50622934",
+  "mention_ids": [
+    "2026-11-25:pulse-eight-usb-cec-adapter:50622934"
+  ],
+  "name": "Pulse-Eight USB-CEC Adapter",
+  "slug": "pulse-eight-usb-cec-adapter",
+  "summary": "Adapter that lets a regular TV remote control Kodi over HDMI-CEC.",
+  "thing_url": "https://www.pulse-eight.com/p/104/usb-hdmi-cec-adapter",
+  "times_seen": 1,
+  "why_included": "It's a small hardware fix backed by two-plus years of daily use."
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter uses the sprayer with premixed dish soap and recommends it for its build quality and ability to work upside down.",
+  "evidence_sources": [
+    {
+      "author": "clan",
+      "comment_id": "50636170",
+      "comment_url": "https://news.ycombinator.com/item?id=50636170",
+      "context": "first_hand_use",
+      "excerpt": "I have a \"Gardena Pump Sprayer 0.75 L\". We use it with premixed soap for dishwashing (for stuff I do not want to kill in the machine). It even works upside down. This one I know is of good quality and can recommend.",
+      "kind": "recommendation",
+      "parent_comment_id": "50635982"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50598555",
+  "id": "2026-11-25:gardena-pump-sprayer-0-75-l:50598555",
+  "is_repeat": false,
+  "issue_id": "2026-11-25",
+  "item_id": "gardena-pump-sprayer-0-75-l",
+  "rank": 6,
+  "seen_at": "2026-11-25T05:17:41+01:00",
+  "source_story_id": "50598555",
+  "source_story_title": "The Spray Bottle"
+}

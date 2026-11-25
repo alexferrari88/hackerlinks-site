@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-25",
+  "generated_at": "2026-11-25T05:17:41+01:00",
+  "headline": "9 interesting things surfaced from HN on 2026-11-25",
+  "id": "2026-11-25",
+  "mention_ids": [
+    "2026-11-25:koffi:50624497",
+    "2026-11-25:gpui-kit:50619103",
+    "2026-11-25:dnscrypt-proxy:50625384",
+    "2026-11-25:all-my-favorite-tracing-tools:50626413",
+    "2026-11-25:pulse-eight-usb-cec-adapter:50622934",
+    "2026-11-25:gardena-pump-sprayer-0-75-l:50598555",
+    "2026-11-25:hiby-r1:50620721",
+    "2026-11-25:how-a-watch-works-1949:50599458",
+    "2026-11-25:die-sendung-mit-der-maus:50598555"
+  ],
+  "summary": {
+    "items_surfaced": 9,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

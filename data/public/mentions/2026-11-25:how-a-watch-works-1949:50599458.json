@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended the 1949 film as a great explanation of how a watch works.",
+  "evidence_sources": [
+    {
+      "author": "o4c",
+      "comment_id": "50629490",
+      "comment_url": "https://news.ycombinator.com/item?id=50629490",
+      "excerpt": "I would like to share, a great old video that explain how watch works. How a mechanical watch works (1949) [19 minutes]",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50599458",
+  "id": "2026-11-25:how-a-watch-works-1949:50599458",
+  "is_repeat": false,
+  "issue_id": "2026-11-25",
+  "item_id": "how-a-watch-works-1949",
+  "rank": 8,
+  "seen_at": "2026-11-25T05:17:41+01:00",
+  "source_story_id": "50599458",
+  "source_story_title": "How a Mechanical Watch Keeps Time"
+}

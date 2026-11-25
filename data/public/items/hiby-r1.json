@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-25T05:17:41+01:00",
+  "id": "hiby-r1",
+  "last_seen_at": "2026-11-25T05:17:41+01:00",
+  "latest_mention_id": "2026-11-25:hiby-r1:50620721",
+  "mention_ids": [
+    "2026-11-25:hiby-r1:50620721"
+  ],
+  "name": "HiBy R1",
+  "slug": "hiby-r1",
+  "summary": "Pocket-sized Linux-based music player with microSD storage and a headphone jack.",
+  "thing_url": "https://store.hiby.com/products/hiby-r1",
+  "times_seen": 1,
+  "why_included": "It's a dedicated music player you can buy new rather than hunting for an old iPod."
+}

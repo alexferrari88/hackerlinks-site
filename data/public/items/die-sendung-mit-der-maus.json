@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-25T05:17:41+01:00",
+  "id": "die-sendung-mit-der-maus",
+  "last_seen_at": "2026-11-25T05:17:41+01:00",
+  "latest_mention_id": "2026-11-25:die-sendung-mit-der-maus:50598555",
+  "mention_ids": [
+    "2026-11-25:die-sendung-mit-der-maus:50598555"
+  ],
+  "name": "Die Sendung mit der Maus",
+  "slug": "die-sendung-mit-der-maus",
+  "summary": "German kids' show that explains everyday engineering, starting with a soap dispenser teardown.",
+  "thing_url": "https://www.wdrmaus.de/filme/sachgeschichten/seifenspender.php5",
+  "times_seen": 1,
+  "why_included": "The soap-dispenser segment is a concrete entry point for kids who want to know how things work."
+}

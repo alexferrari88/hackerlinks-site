@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter recommended dnscrypt-proxy as one of the first things they install on Linux.",
+  "evidence_sources": [
+    {
+      "author": "mrinf1nity",
+      "comment_id": "50629447",
+      "comment_url": "https://news.ycombinator.com/item?id=50629447",
+      "context": "first_hand_use",
+      "excerpt": "Always use dnscrypt / dnscrypt-proxy - one of the first things I'll install when slapping Linux on something.",
+      "kind": "recommendation",
+      "parent_comment_id": "50629209"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50625384",
+  "id": "2026-11-25:dnscrypt-proxy:50625384",
+  "is_repeat": false,
+  "issue_id": "2026-11-25",
+  "item_id": "dnscrypt-proxy",
+  "rank": 3,
+  "seen_at": "2026-11-25T05:17:41+01:00",
+  "source_story_id": "50625384",
+  "source_story_title": "Quad9 pulled their DNS service from France"
+}

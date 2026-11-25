@@ -1,0 +1,23 @@
+{
+  "evidence": "A TypeScript desktop and CLI developer said the foreign-function interface worked well with Koffi.",
+  "evidence_sources": [
+    {
+      "author": "budro",
+      "comment_id": "50632106",
+      "comment_url": "https://news.ycombinator.com/item?id=50632106",
+      "context": "first_hand_use",
+      "excerpt": "To give credit where it's due, I think the FFI works well with Koffi [1].",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50624497",
+  "id": "2026-11-25:koffi:50624497",
+  "is_repeat": false,
+  "issue_id": "2026-11-25",
+  "item_id": "koffi",
+  "rank": 1,
+  "seen_at": "2026-11-25T05:17:41+01:00",
+  "source_story_id": "50624497",
+  "source_story_title": "2035 came early"
+}

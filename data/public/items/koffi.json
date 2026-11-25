@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-25T05:17:41+01:00",
+  "id": "koffi",
+  "last_seen_at": "2026-11-25T05:17:41+01:00",
+  "latest_mention_id": "2026-11-25:koffi:50624497",
+  "mention_ids": [
+    "2026-11-25:koffi:50624497"
+  ],
+  "name": "Koffi",
+  "slug": "koffi",
+  "summary": "Node.js library for calling native C code from JavaScript.",
+  "thing_url": "https://koffi.dev/",
+  "times_seen": 1,
+  "why_included": "It stood out as a part of the JavaScript toolchain that worked well for a developer building hardware-facing apps."
+}

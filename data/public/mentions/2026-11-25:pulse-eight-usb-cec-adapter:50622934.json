@@ -1,0 +1,23 @@
+{
+  "evidence": "A Kodi user reported that the adapter worked reliably in daily use for more than two years.",
+  "evidence_sources": [
+    {
+      "author": "ibizaman",
+      "comment_id": "50624607",
+      "comment_url": "https://news.ycombinator.com/item?id=50624607",
+      "context": "first_hand_use",
+      "excerpt": "I can attest, I have the pulse eight one and it works like a charm since 2+ years of daily usage. I use it to drive Kodi through the TV remote.",
+      "kind": "recommendation",
+      "parent_comment_id": "50624213"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50622934",
+  "id": "2026-11-25:pulse-eight-usb-cec-adapter:50622934",
+  "is_repeat": false,
+  "issue_id": "2026-11-25",
+  "item_id": "pulse-eight-usb-cec-adapter",
+  "rank": 5,
+  "seen_at": "2026-11-25T05:17:41+01:00",
+  "source_story_id": "50622934",
+  "source_story_title": "Making a dumb TV just smart enough"
+}

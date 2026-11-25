@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter who found cross-thread dependencies hard to infer from flame graphs recommended the guide to readers interested in performance analysis.",
+  "evidence_sources": [
+    {
+      "author": "aidanhs",
+      "comment_id": "50628206",
+      "comment_url": "https://news.ycombinator.com/item?id=50628206",
+      "excerpt": "Personally I've really cooled on flamegraphs for the purpose of doing multithreaded performance analysis - it's so hard to infer cross-thread dependencies. I'd encourage people interested in performance analysis to read https://thume.ca/2023/12/02/tracing-methods/",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50626413",
+  "id": "2026-11-25:all-my-favorite-tracing-tools:50626413",
+  "is_repeat": false,
+  "issue_id": "2026-11-25",
+  "item_id": "all-my-favorite-tracing-tools",
+  "rank": 4,
+  "seen_at": "2026-11-25T05:17:41+01:00",
+  "source_story_id": "50626413",
+  "source_story_title": "Worshipping at the altar of Brendan Gregg"
+}

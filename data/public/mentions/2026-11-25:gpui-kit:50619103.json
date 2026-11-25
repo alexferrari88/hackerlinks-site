@@ -1,0 +1,23 @@
+{
+  "evidence": "The Cassava developer praised the toolkit's performance and found that LLMs could build fairly robust interfaces with it.",
+  "evidence_sources": [
+    {
+      "author": "wkirby",
+      "comment_id": "50629914",
+      "comment_url": "https://news.ycombinator.com/item?id=50629914",
+      "context": "first_hand_use",
+      "excerpt": "I've been thrilled with both its performance, but also the ease with which LLMs are able to develop fairly robust UIs.",
+      "kind": "recommendation",
+      "parent_comment_id": "50622846"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50619103",
+  "id": "2026-11-25:gpui-kit:50619103",
+  "is_repeat": false,
+  "issue_id": "2026-11-25",
+  "item_id": "gpui-kit",
+  "rank": 2,
+  "seen_at": "2026-11-25T05:17:41+01:00",
+  "source_story_id": "50619103",
+  "source_story_title": "GPUI is getting its own repository"
+}

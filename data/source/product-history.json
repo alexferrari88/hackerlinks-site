@@ -13075,6 +13075,60 @@
       "first_reported_at": "2026-11-24T05:18:00+01:00",
       "last_reported_at": "2026-11-24T05:18:00+01:00",
       "times_reported": 1
+    },
+    {
+      "name": "Koffi",
+      "first_reported_at": "2026-11-25T05:17:41+01:00",
+      "last_reported_at": "2026-11-25T05:17:41+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "GPUI Kit",
+      "first_reported_at": "2026-11-25T05:17:41+01:00",
+      "last_reported_at": "2026-11-25T05:17:41+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "dnscrypt-proxy",
+      "first_reported_at": "2026-11-25T05:17:41+01:00",
+      "last_reported_at": "2026-11-25T05:17:41+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "All My Favorite Tracing Tools",
+      "first_reported_at": "2026-11-25T05:17:41+01:00",
+      "last_reported_at": "2026-11-25T05:17:41+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Pulse-Eight USB-CEC Adapter",
+      "first_reported_at": "2026-11-25T05:17:41+01:00",
+      "last_reported_at": "2026-11-25T05:17:41+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Gardena Pump Sprayer 0.75 L",
+      "first_reported_at": "2026-11-25T05:17:41+01:00",
+      "last_reported_at": "2026-11-25T05:17:41+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "HiBy R1",
+      "first_reported_at": "2026-11-25T05:17:41+01:00",
+      "last_reported_at": "2026-11-25T05:17:41+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "How a Watch Works (1949)",
+      "first_reported_at": "2026-11-25T05:17:41+01:00",
+      "last_reported_at": "2026-11-25T05:17:41+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Die Sendung mit der Maus",
+      "first_reported_at": "2026-11-25T05:17:41+01:00",
+      "last_reported_at": "2026-11-25T05:17:41+01:00",
+      "times_reported": 1
     }
   ]
 }

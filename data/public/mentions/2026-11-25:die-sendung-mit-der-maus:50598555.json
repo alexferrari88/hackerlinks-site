@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended the show for German-speaking kids interested in engineering and highlighted its how-it-works segments.",
+  "evidence_sources": [
+    {
+      "author": "deisner",
+      "comment_id": "50631320",
+      "comment_url": "https://news.ycombinator.com/item?id=50631320",
+      "excerpt": "Just one of many brilliant how-it-works breakdown segments. If your kid has any interest in engineering (and speaks German), I can't think of a better show.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50598555",
+  "id": "2026-11-25:die-sendung-mit-der-maus:50598555",
+  "is_repeat": false,
+  "issue_id": "2026-11-25",
+  "item_id": "die-sendung-mit-der-maus",
+  "rank": 9,
+  "seen_at": "2026-11-25T05:17:41+01:00",
+  "source_story_id": "50598555",
+  "source_story_title": "The Spray Bottle"
+}

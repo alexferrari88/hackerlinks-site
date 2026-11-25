@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "run_date": "2026-11-25",
+  "generated_at": "2026-11-25T05:17:41+01:00",
+  "summary": "HN recommends a way to call C from Node.js, a TV remote adapter for Kodi, and a 1949 film shot with an oversized working watch.",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {
+    "frontpage_url": "https://news.ycombinator.com/front",
+    "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-11-25.json",
+    "sha256": "8cbdbddc93572ed0e0f8f46abc032cde7aa1d09c074287eb176c3742c7fe7938",
+    "bytes": 3931862,
+    "crawl_complete": true,
+    "story_count": 30,
+    "comment_count": 6265,
+    "fetched_item_count": 6295,
+    "fetch_error_count": 0
+  },
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "9 items surfaced | 30/30 HN front-page stories processed | history + run artifact updated",
+  "items": [
+    {
+      "name": "Koffi",
+      "category": "Dev Tools & Infrastructure",
+      "thing_url": "https://koffi.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=50624497",
+      "source_story_title": "2035 came early",
+      "summary": "Node.js library for calling native C code from JavaScript.",
+      "why_included": "It stood out as a part of the JavaScript toolchain that worked well for a developer building hardware-facing apps.",
+      "evidence": "A TypeScript desktop and CLI developer said the foreign-function interface worked well with Koffi.",
+      "evidence_sources": [{"comment_id":"50632106","comment_url":"https://news.ycombinator.com/item?id=50632106","author":"budro","excerpt":"To give credit where it's due, I think the FFI works well with Koffi [1].","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "GPUI Kit",
+      "category": "Dev Tools & Infrastructure",
+      "thing_url": "https://github.com/longbridge/gpui-kit",
+      "hn_url": "https://news.ycombinator.com/item?id=50619103",
+      "source_story_title": "GPUI is getting its own repository",
+      "summary": "Rust desktop UI toolkit with ready-made components for tables, docking, and code editing.",
+      "why_included": "The Cassava developer reported positive results building an actual desktop application with it.",
+      "evidence": "The Cassava developer praised the toolkit's performance and found that LLMs could build fairly robust interfaces with it.",
+      "evidence_sources": [{"comment_id":"50629914","comment_url":"https://news.ycombinator.com/item?id=50629914","author":"wkirby","excerpt":"I've been thrilled with both its performance, but also the ease with which LLMs are able to develop fairly robust UIs.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50622846"}]
+    },
+    {
+      "name": "dnscrypt-proxy",
+      "category": "Dev Tools & Infrastructure",
+      "thing_url": "https://github.com/DNSCrypt/dnscrypt-proxy",
+      "hn_url": "https://news.ycombinator.com/item?id=50625384",
+      "source_story_title": "Quad9 pulled their DNS service from France",
+      "summary": "Local DNS proxy with encrypted upstream queries, caching, and domain filtering.",
+      "why_included": "It's a practical option for running encrypted DNS locally without tying the setup to one resolver.",
+      "evidence": "A commenter recommended dnscrypt-proxy as one of the first things they install on Linux.",
+      "evidence_sources": [{"comment_id":"50629447","comment_url":"https://news.ycombinator.com/item?id=50629447","author":"mrinf1nity","excerpt":"Always use dnscrypt / dnscrypt-proxy - one of the first things I'll install when slapping Linux on something.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50629209"}]
+    },
+    {
+      "name": "All My Favorite Tracing Tools",
+      "category": "Dev Tools & Infrastructure",
+      "thing_url": "https://thume.ca/2023/12/02/tracing-methods/",
+      "hn_url": "https://news.ycombinator.com/item?id=50626413",
+      "source_story_title": "Worshipping at the altar of Brendan Gregg",
+      "summary": "Hands-on guide to collecting and visualizing system traces with Perfetto, eBPF, and QEMU.",
+      "why_included": "The guide gives engineers concrete ways to see what happened across threads and when.",
+      "evidence": "A commenter who found cross-thread dependencies hard to infer from flame graphs recommended the guide to readers interested in performance analysis.",
+      "evidence_sources": [{"comment_id":"50628206","comment_url":"https://news.ycombinator.com/item?id=50628206","author":"aidanhs","excerpt":"Personally I've really cooled on flamegraphs for the purpose of doing multithreaded performance analysis - it's so hard to infer cross-thread dependencies. I'd encourage people interested in performance analysis to read https://thume.ca/2023/12/02/tracing-methods/","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Pulse-Eight USB-CEC Adapter",
+      "category": "Hardware & Mobile",
+      "thing_url": "https://www.pulse-eight.com/p/104/usb-hdmi-cec-adapter",
+      "hn_url": "https://news.ycombinator.com/item?id=50622934",
+      "source_story_title": "Making a dumb TV just smart enough",
+      "summary": "Adapter that lets a regular TV remote control Kodi over HDMI-CEC.",
+      "why_included": "It's a small hardware fix backed by two-plus years of daily use.",
+      "evidence": "A Kodi user reported that the adapter worked reliably in daily use for more than two years.",
+      "evidence_sources": [{"comment_id":"50624607","comment_url":"https://news.ycombinator.com/item?id=50624607","author":"ibizaman","excerpt":"I can attest, I have the pulse eight one and it works like a charm since 2+ years of daily usage. I use it to drive Kodi through the TV remote.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50624213"}]
+    },
+    {
+      "name": "Gardena Pump Sprayer 0.75 L",
+      "category": "Hardware & Mobile",
+      "thing_url": "https://www.gardena.com/int/products/tree-shrub-care/pressure-sprayers/pump-sprayer-0.75-l/970476901.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50598555",
+      "source_story_title": "The Spray Bottle",
+      "summary": "Handheld garden sprayer with an adjustable brass nozzle that works upside down.",
+      "why_included": "A firsthand recommendation identified a specific fix for the spray-bottle problem: it still sprays upside down.",
+      "evidence": "A commenter uses the sprayer with premixed dish soap and recommends it for its build quality and ability to work upside down.",
+      "evidence_sources": [{"comment_id":"50636170","comment_url":"https://news.ycombinator.com/item?id=50636170","author":"clan","excerpt":"I have a \"Gardena Pump Sprayer 0.75 L\". We use it with premixed soap for dishwashing (for stuff I do not want to kill in the machine). It even works upside down. This one I know is of good quality and can recommend.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50635982"}]
+    },
+    {
+      "name": "HiBy R1",
+      "category": "Hardware & Mobile",
+      "thing_url": "https://store.hiby.com/products/hiby-r1",
+      "hn_url": "https://news.ycombinator.com/item?id=50620721",
+      "source_story_title": "Freeing the iPod Nano 5G",
+      "summary": "Pocket-sized Linux-based music player with microSD storage and a headphone jack.",
+      "why_included": "It's a dedicated music player you can buy new rather than hunting for an old iPod.",
+      "evidence": "An iPod Nano owner suggested trying the R1 as a modern alternative, while noting that it's bigger.",
+      "evidence_sources": [{"comment_id":"50624173","comment_url":"https://news.ycombinator.com/item?id=50624173","author":"sandreas","excerpt":"However, if anyone is looking for a more modern alternative, you could give the HiBy R1 a try. Unfortunately it is a bit bigger in size, but it can be purchased new, has decent audio quality, has a full Linux","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "How a Watch Works (1949)",
+      "category": "Watch & Learn",
+      "thing_url": "https://www.youtube.com/watch?v=rL0_vOw6eCc",
+      "hn_url": "https://news.ycombinator.com/item?id=50599458",
+      "source_story_title": "How a Mechanical Watch Keeps Time",
+      "summary": "Vintage Hamilton film that explains mechanical timekeeping with a giant working watch movement.",
+      "why_included": "The oversized working model makes miniature watch parts and their interactions easy to see.",
+      "evidence": "A commenter recommended the 1949 film as a great explanation of how a watch works.",
+      "evidence_sources": [{"comment_id":"50629490","comment_url":"https://news.ycombinator.com/item?id=50629490","author":"o4c","excerpt":"I would like to share, a great old video that explain how watch works. How a mechanical watch works (1949) [19 minutes]","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Die Sendung mit der Maus",
+      "category": "Watch & Learn",
+      "thing_url": "https://www.wdrmaus.de/filme/sachgeschichten/seifenspender.php5",
+      "hn_url": "https://news.ycombinator.com/item?id=50598555",
+      "source_story_title": "The Spray Bottle",
+      "summary": "German kids' show that explains everyday engineering, starting with a soap dispenser teardown.",
+      "why_included": "The soap-dispenser segment is a concrete entry point for kids who want to know how things work.",
+      "evidence": "A commenter recommended the show for German-speaking kids interested in engineering and highlighted its how-it-works segments.",
+      "evidence_sources": [{"comment_id":"50631320","comment_url":"https://news.ycombinator.com/item?id=50631320","author":"deisner","excerpt":"Just one of many brilliant how-it-works breakdown segments. If your kid has any interest in engineering (and speaks German), I can't think of a better show.","kind":"recommendation","parent_comment_id":null}]
+    }
+  ]
+}
