@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-26T05:17:28+01:00",
+  "id": "cure",
+  "last_seen_at": "2026-11-26T05:17:28+01:00",
+  "latest_mention_id": "2026-11-26:cure:50623866",
+  "mention_ids": [
+    "2026-11-26:cure:50623866"
+  ],
+  "name": "Cure",
+  "slug": "cure",
+  "summary": "Programming language that brings dependent types to the Erlang VM.",
+  "thing_url": "https://cure-lang.org/",
+  "times_seen": 1,
+  "why_included": "It gives Erlang and Elixir developers a concrete way to explore stronger compile-time guarantees."
+}

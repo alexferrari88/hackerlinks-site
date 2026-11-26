@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-26T05:17:28+01:00",
+  "id": "scribe-generating-realistic-handwriting-with-tensorflow",
+  "last_seen_at": "2026-11-26T05:17:28+01:00",
+  "latest_mention_id": "2026-11-26:scribe-generating-realistic-handwriting-with-tensorflow:50637056",
+  "mention_ids": [
+    "2026-11-26:scribe-generating-realistic-handwriting-with-tensorflow:50637056"
+  ],
+  "name": "Scribe: Generating Realistic Handwriting with TensorFlow",
+  "slug": "scribe-generating-realistic-handwriting-with-tensorflow",
+  "summary": "TensorFlow walkthrough with code and a notebook for generating handwritten strokes.",
+  "thing_url": "https://greydanus.github.io/2016/08/21/handwriting/",
+  "times_seen": 1,
+  "why_included": "The older walkthrough offers an implementation to explore alongside modern handwriting generators."
+}

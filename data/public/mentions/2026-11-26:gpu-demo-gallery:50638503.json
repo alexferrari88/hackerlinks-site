@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter welcomed having the old demos easily accessible in a browser again.",
+  "evidence_sources": [
+    {
+      "author": "layoric",
+      "comment_id": "50647897",
+      "comment_url": "https://news.ycombinator.com/item?id=50647897",
+      "excerpt": "Any way, great to have these easily accessible again, and love to have the reminder of what can be done with hardware that is a LOT older, and now through the browser!",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50638503",
+  "id": "2026-11-26:gpu-demo-gallery:50638503",
+  "is_repeat": false,
+  "issue_id": "2026-11-26",
+  "item_id": "gpu-demo-gallery",
+  "rank": 6,
+  "seen_at": "2026-11-26T05:17:28+01:00",
+  "source_story_id": "50638503",
+  "source_story_title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser"
+}

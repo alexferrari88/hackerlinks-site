@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-26T05:17:28+01:00",
+  "id": "the-proof-in-the-code",
+  "last_seen_at": "2026-11-26T05:17:28+01:00",
+  "latest_mention_id": "2026-11-26:the-proof-in-the-code:50642939",
+  "mention_ids": [
+    "2026-11-26:the-proof-in-the-code:50642939"
+  ],
+  "name": "The Proof in the Code",
+  "slug": "the-proof-in-the-code",
+  "summary": "Kevin Hartnett\u2019s book on Lean\u2019s path from verifying programs to checking mathematical proofs.",
+  "thing_url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+  "times_seen": 1,
+  "why_included": "It gives non-specialists a route into the history behind the verification discussion."
+}

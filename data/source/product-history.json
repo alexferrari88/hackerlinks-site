@@ -13129,6 +13129,72 @@
       "first_reported_at": "2026-11-25T05:17:41+01:00",
       "last_reported_at": "2026-11-25T05:17:41+01:00",
       "times_reported": 1
+    },
+    {
+      "name": "Cure",
+      "first_reported_at": "2026-11-26T05:17:28+01:00",
+      "last_reported_at": "2026-11-26T05:17:28+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "LoudMax",
+      "first_reported_at": "2026-11-26T05:17:28+01:00",
+      "last_reported_at": "2026-11-26T05:17:28+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Scribe: Generating Realistic Handwriting with TensorFlow",
+      "first_reported_at": "2026-11-26T05:17:28+01:00",
+      "last_reported_at": "2026-11-26T05:17:28+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "LEOBOG Hi75",
+      "first_reported_at": "2026-11-26T05:17:28+01:00",
+      "last_reported_at": "2026-11-26T05:17:28+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Marginalia Search",
+      "first_reported_at": "2026-11-26T05:17:28+01:00",
+      "last_reported_at": "2026-11-26T05:17:28+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "GPU Demo Gallery",
+      "first_reported_at": "2026-11-26T05:17:28+01:00",
+      "last_reported_at": "2026-11-26T05:17:28+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Night Snorkel In a Home Depot Retention Pond",
+      "first_reported_at": "2026-11-26T05:17:28+01:00",
+      "last_reported_at": "2026-11-26T05:17:28+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Crime Pays But Botany Doesn't",
+      "first_reported_at": "2026-11-26T05:17:28+01:00",
+      "last_reported_at": "2026-11-26T05:17:28+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Visualize Urban Growth",
+      "first_reported_at": "2026-11-26T05:17:28+01:00",
+      "last_reported_at": "2026-11-26T05:17:28+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "The Proof in the Code",
+      "first_reported_at": "2026-11-26T05:17:28+01:00",
+      "last_reported_at": "2026-11-26T05:17:28+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Pre-Industrial Societies",
+      "first_reported_at": "2026-11-26T05:17:28+01:00",
+      "last_reported_at": "2026-11-26T05:17:28+01:00",
+      "times_reported": 1
     }
   ]
 }

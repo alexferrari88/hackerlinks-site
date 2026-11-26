@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter says Marginalia is hard to beat for finding old-school tabletop RPG blogs on specific game-design topics.",
+  "evidence_sources": [
+    {
+      "author": "SubiculumCode",
+      "comment_id": "50644807",
+      "comment_url": "https://news.ycombinator.com/item?id=50644807",
+      "context": "first_hand_use",
+      "excerpt": "I use Marginalia sparingly, but when I want to look up tabletop RPG blogs in the OSR-sphere discussing a certain topic of game design, it is hard to beat Marginalia.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50638220",
+  "id": "2026-11-26:marginalia-search:50638220",
+  "is_repeat": false,
+  "issue_id": "2026-11-26",
+  "item_id": "marginalia-search",
+  "rank": 5,
+  "seen_at": "2026-11-26T05:17:28+01:00",
+  "source_story_id": "50638220",
+  "source_story_title": "Marginalia Search, Money, C++, Rust, AI, Stuff"
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-26T05:17:28+01:00",
+  "id": "marginalia-search",
+  "last_seen_at": "2026-11-26T05:17:28+01:00",
+  "latest_mention_id": "2026-11-26:marginalia-search:50638220",
+  "mention_ids": [
+    "2026-11-26:marginalia-search:50638220"
+  ],
+  "name": "Marginalia Search",
+  "slug": "marginalia-search",
+  "summary": "Search engine for the small web; useful for finding niche tabletop RPG blogs.",
+  "thing_url": "https://search.marginalia.nu/",
+  "times_seen": 1,
+  "why_included": "The recommendation names a niche search task where an independent index is useful."
+}

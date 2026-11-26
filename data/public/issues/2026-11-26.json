@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-26",
+  "generated_at": "2026-11-26T05:17:28+01:00",
+  "headline": "11 interesting things surfaced from HN on 2026-11-26",
+  "id": "2026-11-26",
+  "mention_ids": [
+    "2026-11-26:cure:50623866",
+    "2026-11-26:loudmax:50641171",
+    "2026-11-26:scribe-generating-realistic-handwriting-with-tensorflow:50637056",
+    "2026-11-26:leobog-hi75:50638032",
+    "2026-11-26:marginalia-search:50638220",
+    "2026-11-26:gpu-demo-gallery:50638503",
+    "2026-11-26:night-snorkel-in-a-home-depot-retention-pond:50643129",
+    "2026-11-26:crime-pays-but-botany-doesn-t:50643129",
+    "2026-11-26:visualize-urban-growth:50627079",
+    "2026-11-26:the-proof-in-the-code:50642939",
+    "2026-11-26:pre-industrial-societies:50637891"
+  ],
+  "summary": {
+    "items_surfaced": 11,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

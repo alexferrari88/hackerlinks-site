@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter singled out Scribe as helpful and inspiring while working on an engineering thesis.",
+  "evidence_sources": [
+    {
+      "author": "jlarks32",
+      "comment_id": "50641099",
+      "comment_url": "https://news.ycombinator.com/item?id=50641099",
+      "context": "first_hand_use",
+      "excerpt": "When I was a senior in college working on my eng thesis [1], some of his earlier posts (Scribe: Generating Realistic Handwriting with TensorFlow [2]) were helpful and inspiring to read.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50637056",
+  "id": "2026-11-26:scribe-generating-realistic-handwriting-with-tensorflow:50637056",
+  "is_repeat": false,
+  "issue_id": "2026-11-26",
+  "item_id": "scribe-generating-realistic-handwriting-with-tensorflow",
+  "rank": 3,
+  "seen_at": "2026-11-26T05:17:28+01:00",
+  "source_story_id": "50637056",
+  "source_story_title": "PenGPT: A Generative Transformer for Handwriting and Sketches"
+}

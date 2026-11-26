@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter welcomed a verification-aware language on the BEAM and hoped Cure would catch on.",
+  "evidence_sources": [
+    {
+      "author": "rramadass",
+      "comment_id": "50650912",
+      "comment_url": "https://news.ycombinator.com/item?id=50650912",
+      "excerpt": "Nice; I hope \"Cure\" catches on. Given that AI-generated code are only going to keep increasing we need more verification-aware languages and having it on BEAM is just great.",
+      "kind": "recommendation",
+      "parent_comment_id": "50645049"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50623866",
+  "id": "2026-11-26:cure:50623866",
+  "is_repeat": false,
+  "issue_id": "2026-11-26",
+  "item_id": "cure",
+  "rank": 1,
+  "seen_at": "2026-11-26T05:17:28+01:00",
+  "source_story_id": "50623866",
+  "source_story_title": "The algebra of dependent types (2025)"
+}

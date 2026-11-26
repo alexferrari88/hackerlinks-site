@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-26T05:17:28+01:00",
+  "id": "loudmax",
+  "last_seen_at": "2026-11-26T05:17:28+01:00",
+  "latest_mention_id": "2026-11-26:loudmax:50641171",
+  "mention_ids": [
+    "2026-11-26:loudmax:50641171"
+  ],
+  "name": "LoudMax",
+  "slug": "loudmax",
+  "summary": "Free audio limiter that boosts loudness while keeping peaks in check.",
+  "thing_url": "https://loudmax.blogspot.com/",
+  "times_seen": 1,
+  "why_included": "A long-term user named working setups on both Linux and Windows."
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "A Hi75 owner praised the board\u2019s marble-like sound even with switches different from the recorded setup.",
+  "evidence_sources": [
+    {
+      "author": "markasoftware",
+      "comment_id": "50639936",
+      "comment_url": "https://news.ycombinator.com/item?id=50639936",
+      "context": "first_hand_use",
+      "excerpt": "I have it (albeit with different switches, though it's my understanding that most of the sound is not determined by the switches) and can confirm it's unbelievably thocky (\"marbley\" is my favorite adjective for it).",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50638032",
+  "id": "2026-11-26:leobog-hi75:50638032",
+  "is_repeat": false,
+  "issue_id": "2026-11-26",
+  "item_id": "leobog-hi75",
+  "rank": 4,
+  "seen_at": "2026-11-26T05:17:28+01:00",
+  "source_story_id": "50638032",
+  "source_story_title": "Button Sounds \u2013 collection of professionally-recorded button clicks and presses"
+}

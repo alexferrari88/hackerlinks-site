@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-26T05:17:28+01:00",
+  "id": "gpu-demo-gallery",
+  "last_seen_at": "2026-11-26T05:17:28+01:00",
+  "latest_mention_id": "2026-11-26:gpu-demo-gallery:50638503",
+  "mention_ids": [
+    "2026-11-26:gpu-demo-gallery:50638503"
+  ],
+  "name": "GPU Demo Gallery",
+  "slug": "gpu-demo-gallery",
+  "summary": "Playable browser ports of vintage 3dfx, ATI, and NVIDIA graphics demos.",
+  "thing_url": "https://gpu-demo-gallery.pages.dev/",
+  "times_seen": 1,
+  "why_included": "It makes old graphics showcases playable rather than preserving them only as screenshots or recordings."
+}

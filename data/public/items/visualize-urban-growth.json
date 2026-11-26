@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-26T05:17:28+01:00",
+  "id": "visualize-urban-growth",
+  "last_seen_at": "2026-11-26T05:17:28+01:00",
+  "latest_mention_id": "2026-11-26:visualize-urban-growth:50627079",
+  "mention_ids": [
+    "2026-11-26:visualize-urban-growth:50627079"
+  ],
+  "name": "Visualize Urban Growth",
+  "slug": "visualize-urban-growth",
+  "summary": "R tutorial for mapping how Spanish cities grew using building records.",
+  "thing_url": "https://dominicroye.github.io/blog/visualize-urban-growth/index.html",
+  "times_seen": 1,
+  "why_included": "The recommended tutorial gives readers a data source and a reproducible mapping workflow."
+}

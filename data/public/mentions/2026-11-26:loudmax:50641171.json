@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter runs LoudMax through PipeWire on Linux and Equalizer APO on Windows and prefers its sound to other plugins they tried.",
+  "evidence_sources": [
+    {
+      "author": "iza",
+      "comment_id": "50645982",
+      "comment_url": "https://news.ycombinator.com/item?id=50645982",
+      "context": "first_hand_use",
+      "excerpt": "For the last several years I've been using https://loudmax.blogspot.com/ instead, via PipeWire filter-chain on Linux and Equalizer APO on Windows. Sounds way better than every other plugin I tried.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50641171",
+  "id": "2026-11-26:loudmax:50641171",
+  "is_repeat": false,
+  "issue_id": "2026-11-26",
+  "item_id": "loudmax",
+  "rank": 2,
+  "seen_at": "2026-11-26T05:17:28+01:00",
+  "source_story_id": "50641171",
+  "source_story_title": "Windows Loudness Equalization, reverse-engineered and ported to PipeWire"
+}

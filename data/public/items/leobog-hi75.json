@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-26T05:17:28+01:00",
+  "id": "leobog-hi75",
+  "last_seen_at": "2026-11-26T05:17:28+01:00",
+  "latest_mention_id": "2026-11-26:leobog-hi75:50638032",
+  "mention_ids": [
+    "2026-11-26:leobog-hi75:50638032"
+  ],
+  "name": "LEOBOG Hi75",
+  "slug": "leobog-hi75",
+  "summary": "Compact wired mechanical keyboard with hot-swappable switches and a deep clack.",
+  "thing_url": "https://leobogtech.com/products/epomaker-leobog-hi75",
+  "times_seen": 1,
+  "why_included": "The sound-library discussion turned up a specific keyboard worth hearing, not just a switch recommendation."
+}

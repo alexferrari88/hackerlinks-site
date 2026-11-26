@@ -1,0 +1,22 @@
+{
+  "evidence": "A reader of The Shapes of Rivers explicitly recommended Roy\u00e9\u2019s urban growth tutorial.",
+  "evidence_sources": [
+    {
+      "author": "zodwick",
+      "comment_id": "50641164",
+      "comment_url": "https://news.ycombinator.com/item?id=50641164",
+      "excerpt": "Another one of his work that I would recommend: https://dominicroye.github.io/blog/visualize-urban-growth/in...",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50627079",
+  "id": "2026-11-26:visualize-urban-growth:50627079",
+  "is_repeat": false,
+  "issue_id": "2026-11-26",
+  "item_id": "visualize-urban-growth",
+  "rank": 9,
+  "seen_at": "2026-11-26T05:17:28+01:00",
+  "source_story_id": "50627079",
+  "source_story_title": "The Shapes of Rivers"
+}

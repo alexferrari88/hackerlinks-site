@@ -1,0 +1,144 @@
+{
+  "version": 2,
+  "run_date": "2026-11-26",
+  "generated_at": "2026-11-26T05:17:28+01:00",
+  "summary": "HN recommends a browser gallery of vintage GPU demos, a dependently typed language for the Erlang VM, and a night dive into a Home Depot retention pond.",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {
+    "frontpage_url": "https://news.ycombinator.com/front",
+    "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-11-26.json",
+    "sha256": "54802003d6c9af878bf4194399e3bc444d7a7e60e5eb36c2c73496b114b25604",
+    "bytes": 2878765,
+    "crawl_complete": true,
+    "story_count": 30,
+    "comment_count": 4598,
+    "fetched_item_count": 4628,
+    "fetch_error_count": 0
+  },
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "11 items surfaced | 30/30 HN front-page stories processed | history + run artifact updated",
+  "items": [
+    {
+      "name": "Cure",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://cure-lang.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=50623866",
+      "source_story_title": "The algebra of dependent types (2025)",
+      "summary": "Programming language that brings dependent types to the Erlang VM.",
+      "why_included": "It gives Erlang and Elixir developers a concrete way to explore stronger compile-time guarantees.",
+      "evidence": "A commenter welcomed a verification-aware language on the BEAM and hoped Cure would catch on.",
+      "evidence_sources": [{"comment_id":"50650912","comment_url":"https://news.ycombinator.com/item?id=50650912","author":"rramadass","excerpt":"Nice; I hope \"Cure\" catches on. Given that AI-generated code are only going to keep increasing we need more verification-aware languages and having it on BEAM is just great.","kind":"recommendation","parent_comment_id":"50645049"}]
+    },
+    {
+      "name": "LoudMax",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://loudmax.blogspot.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50641171",
+      "source_story_title": "Windows Loudness Equalization, reverse-engineered and ported to PipeWire",
+      "summary": "Free audio limiter that boosts loudness while keeping peaks in check.",
+      "why_included": "A long-term user named working setups on both Linux and Windows.",
+      "evidence": "A commenter runs LoudMax through PipeWire on Linux and Equalizer APO on Windows and prefers its sound to other plugins they tried.",
+      "evidence_sources": [{"comment_id":"50645982","comment_url":"https://news.ycombinator.com/item?id=50645982","author":"iza","excerpt":"For the last several years I've been using https://loudmax.blogspot.com/ instead, via PipeWire filter-chain on Linux and Equalizer APO on Windows. Sounds way better than every other plugin I tried.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Scribe: Generating Realistic Handwriting with TensorFlow",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://greydanus.github.io/2016/08/21/handwriting/",
+      "hn_url": "https://news.ycombinator.com/item?id=50637056",
+      "source_story_title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
+      "summary": "TensorFlow walkthrough with code and a notebook for generating handwritten strokes.",
+      "why_included": "The older walkthrough offers an implementation to explore alongside modern handwriting generators.",
+      "evidence": "A commenter singled out Scribe as helpful and inspiring while working on an engineering thesis.",
+      "evidence_sources": [{"comment_id":"50641099","comment_url":"https://news.ycombinator.com/item?id=50641099","author":"jlarks32","excerpt":"When I was a senior in college working on my eng thesis [1], some of his earlier posts (Scribe: Generating Realistic Handwriting with TensorFlow [2]) were helpful and inspiring to read.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "LEOBOG Hi75",
+      "category": "Hardware & Mobile",
+      "thing_url": "https://leobogtech.com/products/epomaker-leobog-hi75",
+      "hn_url": "https://news.ycombinator.com/item?id=50638032",
+      "source_story_title": "Button Sounds – collection of professionally-recorded button clicks and presses",
+      "summary": "Compact wired mechanical keyboard with hot-swappable switches and a deep clack.",
+      "why_included": "The sound-library discussion turned up a specific keyboard worth hearing, not just a switch recommendation.",
+      "evidence": "A Hi75 owner praised the board’s marble-like sound even with switches different from the recorded setup.",
+      "evidence_sources": [{"comment_id":"50639936","comment_url":"https://news.ycombinator.com/item?id=50639936","author":"markasoftware","excerpt":"I have it (albeit with different switches, though it's my understanding that most of the sound is not determined by the switches) and can confirm it's unbelievably thocky (\"marbley\" is my favorite adjective for it).","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Marginalia Search",
+      "category": "Apps & Side Projects",
+      "thing_url": "https://search.marginalia.nu/",
+      "hn_url": "https://news.ycombinator.com/item?id=50638220",
+      "source_story_title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
+      "summary": "Search engine for the small web; useful for finding niche tabletop RPG blogs.",
+      "why_included": "The recommendation names a niche search task where an independent index is useful.",
+      "evidence": "A commenter says Marginalia is hard to beat for finding old-school tabletop RPG blogs on specific game-design topics.",
+      "evidence_sources": [{"comment_id":"50644807","comment_url":"https://news.ycombinator.com/item?id=50644807","author":"SubiculumCode","excerpt":"I use Marginalia sparingly, but when I want to look up tabletop RPG blogs in the OSR-sphere discussing a certain topic of game design, it is hard to beat Marginalia.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "GPU Demo Gallery",
+      "category": "Watch & Learn",
+      "thing_url": "https://gpu-demo-gallery.pages.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=50638503",
+      "source_story_title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
+      "summary": "Playable browser ports of vintage 3dfx, ATI, and NVIDIA graphics demos.",
+      "why_included": "It makes old graphics showcases playable rather than preserving them only as screenshots or recordings.",
+      "evidence": "A commenter welcomed having the old demos easily accessible in a browser again.",
+      "evidence_sources": [{"comment_id":"50647897","comment_url":"https://news.ycombinator.com/item?id=50647897","author":"layoric","excerpt":"Any way, great to have these easily accessible again, and love to have the reminder of what can be done with hardware that is a LOT older, and now through the browser!","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Night Snorkel In a Home Depot Retention Pond",
+      "category": "Watch & Learn",
+      "thing_url": "https://www.youtube.com/watch?v=s2URRBOPAL8",
+      "hn_url": "https://news.ycombinator.com/item?id=50643129",
+      "source_story_title": "A few questions for the guy who went snorkeling in a Home Depot retention pond",
+      "summary": "Short nature film about the underwater wildlife in a store’s stormwater pond.",
+      "why_included": "The comments pointed straight to the field video behind the interview.",
+      "evidence": "A viewer called it their favorite random YouTube watch that month and found the filmmaker’s enthusiasm contagious.",
+      "evidence_sources": [{"comment_id":"50647334","comment_url":"https://news.ycombinator.com/item?id=50647334","author":"dbg31415","excerpt":"By far the best random video I watched this month on YouTube. Thanks! Feels like... being in 6th grade biology again. Was just a relaxing joy to watch this kind of content where the guy shooting the video is just honestly thrilled by what he's taking videos of. His interest in the material is contagious.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Crime Pays But Botany Doesn't",
+      "category": "Watch & Learn",
+      "thing_url": "https://www.youtube.com/@CrimePaysButBotanyDoesnt",
+      "hn_url": "https://news.ycombinator.com/item?id=50643129",
+      "source_story_title": "A few questions for the guy who went snorkeling in a Home Depot retention pond",
+      "summary": "Field botany channel about wild plants, geology, and the ecosystems they share.",
+      "why_included": "The recommendation explains how the channel changed what a viewer noticed outdoors.",
+      "evidence": "A viewer credited the videos with giving them a greater appreciation for desert landscapes, including the rocks.",
+      "evidence_sources": [{"comment_id":"50645462","comment_url":"https://news.ycombinator.com/item?id=50645462","author":"itintheory","excerpt":"But after watching a few \"Crime Pays Botany Doesn't\" videos, I have a greater appreciation for desert landscapes. Not only the plants and animals that inhabit them, but the rocks too!","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50644240"}]
+    },
+    {
+      "name": "Visualize Urban Growth",
+      "category": "Watch & Learn",
+      "thing_url": "https://dominicroye.github.io/blog/visualize-urban-growth/index.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50627079",
+      "source_story_title": "The Shapes of Rivers",
+      "summary": "R tutorial for mapping how Spanish cities grew using building records.",
+      "why_included": "The recommended tutorial gives readers a data source and a reproducible mapping workflow.",
+      "evidence": "A reader of The Shapes of Rivers explicitly recommended Royé’s urban growth tutorial.",
+      "evidence_sources": [{"comment_id":"50641164","comment_url":"https://news.ycombinator.com/item?id=50641164","author":"zodwick","excerpt":"Another one of his work that I would recommend: https://dominicroye.github.io/blog/visualize-urban-growth/in...","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "The Proof in the Code",
+      "category": "Watch & Learn",
+      "thing_url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+      "hn_url": "https://news.ycombinator.com/item?id=50642939",
+      "source_story_title": "I checked Clojure's core with Lean and found unreported bugs",
+      "summary": "Kevin Hartnett’s book on Lean’s path from verifying programs to checking mathematical proofs.",
+      "why_included": "It gives non-specialists a route into the history behind the verification discussion.",
+      "evidence": "A commenter who had read it described it as a great, quick history of Lean and noted its origins in program verification.",
+      "evidence_sources": [{"comment_id":"50647331","comment_url":"https://news.ycombinator.com/item?id=50647331","author":"throwforfeds","excerpt":"There's a great, quick read on the history of Lean [1] that I read a couple months ago and yes, the original project's intent was for verifying programs.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50646642"}]
+    },
+    {
+      "name": "Pre-Industrial Societies",
+      "category": "Watch & Learn",
+      "thing_url": "https://oneworld-publications.com/work/pre-industrial-societies",
+      "hn_url": "https://news.ycombinator.com/item?id=50637891",
+      "source_story_title": "Macrohistory in Six Facts",
+      "summary": "Patricia Crone’s comparative guide to politics, economies, and religion before industrialization.",
+      "why_included": "It offers a comparative introduction to institutions behind the economic aggregates discussed in the thread.",
+      "evidence": "A commenter recommended Crone’s book as a good introduction to the pre-modern world.",
+      "evidence_sources": [{"comment_id":"50640167","comment_url":"https://news.ycombinator.com/item?id=50640167","author":"skybrian","excerpt":"I thought this was a pretty good introduction: Pre-Industrial Societies: Anatomy of the Pre-Modern World by Patricia Crone","kind":"recommendation","parent_comment_id":"50639787"}]
+    }
+  ]
+}

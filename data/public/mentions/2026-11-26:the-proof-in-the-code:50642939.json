@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter who had read it described it as a great, quick history of Lean and noted its origins in program verification.",
+  "evidence_sources": [
+    {
+      "author": "throwforfeds",
+      "comment_id": "50647331",
+      "comment_url": "https://news.ycombinator.com/item?id=50647331",
+      "context": "first_hand_use",
+      "excerpt": "There's a great, quick read on the history of Lean [1] that I read a couple months ago and yes, the original project's intent was for verifying programs.",
+      "kind": "recommendation",
+      "parent_comment_id": "50646642"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50642939",
+  "id": "2026-11-26:the-proof-in-the-code:50642939",
+  "is_repeat": false,
+  "issue_id": "2026-11-26",
+  "item_id": "the-proof-in-the-code",
+  "rank": 10,
+  "seen_at": "2026-11-26T05:17:28+01:00",
+  "source_story_id": "50642939",
+  "source_story_title": "I checked Clojure's core with Lean and found unreported bugs"
+}
