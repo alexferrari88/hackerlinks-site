@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter recommends bootc after roughly a year and a half of trouble-free homelab use.",
+  "evidence_sources": [
+    {
+      "author": "samhclark",
+      "comment_id": "50662505",
+      "comment_url": "https://news.ycombinator.com/item?id=50662505",
+      "context": "first_hand_use",
+      "excerpt": "bootc for my homelab was a great choice, I think that'll keep working well for you. I've been using it without problems for about a year and a half now.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50660180",
+  "id": "2026-11-27:bootc:50660180",
+  "is_repeat": false,
+  "issue_id": "2026-11-27",
+  "item_id": "bootc",
+  "rank": 1,
+  "seen_at": "2026-11-27T06:41:37+01:00",
+  "source_story_id": "50660180",
+  "source_story_title": "AI made self-hosting fun again"
+}

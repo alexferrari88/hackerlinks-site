@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-27T06:41:37+01:00",
+  "id": "intel-one-mono",
+  "last_seen_at": "2026-11-27T06:41:37+01:00",
+  "latest_mention_id": "2026-11-27:intel-one-mono:50653667",
+  "mention_ids": [
+    "2026-11-27:intel-one-mono:50653667"
+  ],
+  "name": "Intel One Mono",
+  "slug": "intel-one-mono",
+  "summary": "A coding font one commenter finds readable a size smaller than their alternatives.",
+  "thing_url": "https://github.com/intel/intel-one-mono",
+  "times_seen": 1,
+  "why_included": "The recommendation gives readers an easy readability test in their own editor."
+}

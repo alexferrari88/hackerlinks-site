@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-27T06:41:37+01:00",
+  "id": "gridcraft",
+  "last_seen_at": "2026-11-27T06:41:37+01:00",
+  "latest_mention_id": "2026-11-27:gridcraft:50654289",
+  "mention_ids": [
+    "2026-11-27:gridcraft:50654289"
+  ],
+  "name": "GridCraft",
+  "slug": "gridcraft",
+  "summary": "An open-source spreadsheet app that reads and writes Excel files without Microsoft Office.",
+  "thing_url": "https://getartcraft.com/apps/gridcraft",
+  "times_seen": 1,
+  "why_included": "Two users saw practical value, with a useful caveat about rough edges."
+}

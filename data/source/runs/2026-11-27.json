@@ -1,0 +1,150 @@
+{
+  "version": 2,
+  "run_date": "2026-11-27",
+  "generated_at": "2026-11-27T06:41:37+01:00",
+  "summary": "HN recommends booting Linux from container images, printing a working Curta replica, and learning to program synths by ear.",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {
+    "frontpage_url": "https://news.ycombinator.com/front",
+    "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-11-27.json",
+    "sha256": "a9c898baafd1ed9df91ac020d8e85fc6b805b0d19c86ffede6f0f8e4d406fc64",
+    "bytes": 3400083,
+    "crawl_complete": true,
+    "story_count": 30,
+    "comment_count": 5703,
+    "fetched_item_count": 5733,
+    "fetch_error_count": 0
+  },
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "11 items surfaced | 30/30 HN front-page stories processed | history + run artifact updated",
+  "items": [
+    {
+      "name": "bootc",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://bootc.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=50660180",
+      "source_story_title": "AI made self-hosting fun again",
+      "summary": "Boots and updates Linux from container images; one homelab user reports 18 trouble-free months.",
+      "why_included": "A concrete long-term homelab endorsement, not just an interesting deployment idea.",
+      "evidence": "A commenter recommends bootc after roughly a year and a half of trouble-free homelab use.",
+      "evidence_sources": [{"comment_id":"50662505","comment_url":"https://news.ycombinator.com/item?id=50662505","author":"samhclark","excerpt":"bootc for my homelab was a great choice, I think that'll keep working well for you. I've been using it without problems for about a year and a half now.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "unkernel",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://unkernel.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=50656036",
+      "source_story_title": "Show HN: Three Linux VMs in a browser tab, each running a different browser",
+      "summary": "A Linux kernel compiled to WebAssembly that boots to a shell in your browser.",
+      "why_included": "The linked project lets readers try the Linux runtime that drew praise in the browser demo thread.",
+      "evidence": "A commenter specifically praised unkernel and called the browser demo a great showcase for it.",
+      "evidence_sources": [{"comment_id":"50658974","comment_url":"https://news.ycombinator.com/item?id=50658974","author":"joamag","excerpt":"unkernel is just awesome - great demo of it!","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Intel One Mono",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://github.com/intel/intel-one-mono",
+      "hn_url": "https://news.ycombinator.com/item?id=50653667",
+      "source_story_title": "Intel One Mono font (2023)",
+      "summary": "A coding font one commenter finds readable a size smaller than their alternatives.",
+      "why_included": "The recommendation gives readers an easy readability test in their own editor.",
+      "evidence": "A commenter uses the font across terminals and editors and says it stays readable at a smaller size.",
+      "evidence_sources": [{"comment_id":"50655069","comment_url":"https://news.ycombinator.com/item?id=50655069","author":"getfacl","excerpt":"I love this font. I use it for all my terminals and editors. With this font I can easily read text 1 size smaller than any other font.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Minipg",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://progrium.github.io/minipg/",
+      "hn_url": "https://news.ycombinator.com/item?id=50650892",
+      "source_story_title": "Minipg: PostgreSQL as a Single Executable",
+      "summary": "PostgreSQL packaged as one executable, with appeal for small self-hosted apps and CI.",
+      "why_included": "Commenters pointed to two concrete uses for simpler Postgres packaging.",
+      "evidence": "One commenter saw a fit for small self-hosted apps; another singled out CI.",
+      "evidence_sources": [
+        {"comment_id":"50653690","comment_url":"https://news.ycombinator.com/item?id=50653690","author":"Ciantic","excerpt":"I can see this very useful for small self-hosted applications. I could imagine deploying this instead of sqlite in some cases.","kind":"recommendation","parent_comment_id":null},
+        {"comment_id":"50655714","comment_url":"https://news.ycombinator.com/item?id=50655714","author":"dolmen","excerpt":"Looks useful for CI.","kind":"recommendation","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "GridCraft",
+      "category": "Apps & Side Projects",
+      "thing_url": "https://getartcraft.com/apps/gridcraft",
+      "hn_url": "https://news.ycombinator.com/item?id=50654289",
+      "source_story_title": "Nextcloud Office Desktop app",
+      "summary": "An open-source spreadsheet app that reads and writes Excel files without Microsoft Office.",
+      "why_included": "Two users saw practical value, with a useful caveat about rough edges.",
+      "evidence": "One commenter said GridCraft worked very well for their needs; another praised quick loading but found bugs across the two ArtCraft office apps they use.",
+      "evidence_sources": [
+        {"comment_id":"50662657","comment_url":"https://news.ycombinator.com/item?id=50662657","author":"commandersaki","excerpt":"I used gridcraft and it worked incredibly well for my needs.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50658030"},
+        {"comment_id":"50657431","comment_url":"https://news.ycombinator.com/item?id=50657431","author":"wiradikusuma","excerpt":"How does it compare to ArtCraft's WordCraft (Word clone) and GridCraft (Excel clone)? I use them both. They're buggy, but... 1. Very small in size (100-300MB, compared to gigs for the Microsoft version) 2. Load very fast","kind":"caveat","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Syntorial",
+      "category": "Apps & Side Projects",
+      "thing_url": "https://www.syntorial.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50623232",
+      "source_story_title": "Show HN: Synth Patch Hero",
+      "summary": "Interactive ear training for programming synth patches by recreating the sounds you hear.",
+      "why_included": "A hands-on synth course recommended by someone who used it alongside hardware.",
+      "evidence": "A commenter highly recommends the course and enjoyed using it with a Behringer Neutron.",
+      "evidence_sources": [{"comment_id":"50623486","comment_url":"https://news.ycombinator.com/item?id=50623486","author":"vunderba","excerpt":"Highly recommended. I used it alongside a Behringer Neutron (paraphonic semimodular) and it was great fun.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Kotta Calculator Type I",
+      "category": "Apps & Side Projects",
+      "thing_url": "https://makerworld.com/en/models/753910-kotta-calculator-type-i",
+      "hn_url": "https://news.ycombinator.com/item?id=50637448",
+      "source_story_title": "How did pinwheel calculators work?",
+      "summary": "Print files for a working, oversized replica of the Curta mechanical calculator.",
+      "why_included": "The commenter turned a mechanical-calculator discussion into a concrete build with files and an assembly video.",
+      "evidence": "A commenter excitedly pointed out that you can print a working Curta replica and linked the files.",
+      "evidence_sources": [{"comment_id":"50653035","comment_url":"https://news.ycombinator.com/item?id=50653035","author":"xdennis","excerpt":"I have great news: you can 3D print a giant working Curta:","kind":"recommendation","parent_comment_id":"50647873"}]
+    },
+    {
+      "name": "A Heavily Commented Linux Kernel Source Code",
+      "category": "Watch & Learn",
+      "thing_url": "https://download.oldlinux.org/ECLK-5.0-WithCover.pdf",
+      "hn_url": "https://news.ycombinator.com/item?id=50651719",
+      "source_story_title": "Lions' Commentary on Unix: Why It Was Secretly Copied for 20 Years",
+      "summary": "An English-language book that walks through the source code of Linux 0.12.",
+      "why_included": "A direct reading recommendation for learning from an early, compact Linux kernel.",
+      "evidence": "A commenter recommended the Linux 0.12 book as a counterpart to Lions’ Unix commentary and praised the care in the English translation.",
+      "evidence_sources": [{"comment_id":"50655604","comment_url":"https://news.ycombinator.com/item?id=50655604","author":"ferguess_k","excerpt":"Recommending the same treatise on Linux 0.12 (The authors meticulously translated everything into English a few years ago):","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Against the Grain: A Deep History of the Earliest States",
+      "category": "Watch & Learn",
+      "thing_url": "https://yalebooks.yale.edu/book/9780300240214/against-the-grain",
+      "hn_url": "https://news.ycombinator.com/item?id=50634381",
+      "source_story_title": "The history of civilization is the history of wheat",
+      "summary": "James C. Scott’s book argues that easily taxed grain helped early states take hold.",
+      "why_included": "The endorsement includes a memorable explanation of the book’s central argument.",
+      "evidence": "A reader praised the book and highlighted how visible crops such as wheat were easy for early states to tax.",
+      "evidence_sources": [{"comment_id":"50654067","comment_url":"https://news.ycombinator.com/item?id=50654067","author":"RhysU","excerpt":"Great book! It makes the case that agriculture, like wheat, won because it was easy for proto-states to tax. One can't hide a wheat field from the tax man.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50653316"}]
+    },
+    {
+      "name": "Metro: The Documentary on Microsoft’s Boldest Design",
+      "category": "Watch & Learn",
+      "thing_url": "https://www.youtube.com/watch?v=MYyyhAhHgT8",
+      "hn_url": "https://news.ycombinator.com/item?id=50649834",
+      "source_story_title": "Collection of preserved UI style guides",
+      "summary": "A documentary tracing Microsoft’s Metro design from Zune through Windows Phone and Windows 8.",
+      "why_included": "A design-history watch directly recommended in a thread on preserved UI style guides.",
+      "evidence": "A commenter called the Metro UI documentary great and linked it directly.",
+      "evidence_sources": [{"comment_id":"50651981","comment_url":"https://news.ycombinator.com/item?id=50651981","author":"qntmfred","excerpt":"a great documentary on Metro UI came out last week","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "The Author Who Saw AI Coming, Somehow",
+      "category": "Watch & Learn",
+      "thing_url": "https://www.youtube.com/watch?v=xe4nUZqX9Ec",
+      "hn_url": "https://news.ycombinator.com/item?id=50598636",
+      "source_story_title": "The Great Automatic Grammatizator (By Roald Dahl), 1954 [pdf]",
+      "summary": "A Tibees video connecting Roald Dahl’s story about machine-written fiction to modern language models.",
+      "why_included": "A recommendation for a specific video that puts Dahl’s story in a modern context.",
+      "evidence": "A commenter praised Tibees’s discussion of the story in the context of modern language models.",
+      "evidence_sources": [{"comment_id":"50652540","comment_url":"https://news.ycombinator.com/item?id=50652540","author":"jrmann100","excerpt":"Tibees produced a great discussion of this work in the context of modern LLMs - see \"The Author Who Saw AI Coming, Somehow\" on YouTube:","kind":"recommendation","parent_comment_id":null}]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "evidence": "One commenter saw a fit for small self-hosted apps; another singled out CI.",
+  "evidence_sources": [
+    {
+      "author": "Ciantic",
+      "comment_id": "50653690",
+      "comment_url": "https://news.ycombinator.com/item?id=50653690",
+      "excerpt": "I can see this very useful for small self-hosted applications. I could imagine deploying this instead of sqlite in some cases.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "dolmen",
+      "comment_id": "50655714",
+      "comment_url": "https://news.ycombinator.com/item?id=50655714",
+      "excerpt": "Looks useful for CI.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50650892",
+  "id": "2026-11-27:minipg:50650892",
+  "is_repeat": false,
+  "issue_id": "2026-11-27",
+  "item_id": "minipg",
+  "rank": 4,
+  "seen_at": "2026-11-27T06:41:37+01:00",
+  "source_story_id": "50650892",
+  "source_story_title": "Minipg: PostgreSQL as a Single Executable"
+}

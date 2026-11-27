@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-27T06:41:37+01:00",
+  "id": "syntorial",
+  "last_seen_at": "2026-11-27T06:41:37+01:00",
+  "latest_mention_id": "2026-11-27:syntorial:50623232",
+  "mention_ids": [
+    "2026-11-27:syntorial:50623232"
+  ],
+  "name": "Syntorial",
+  "slug": "syntorial",
+  "summary": "Interactive ear training for programming synth patches by recreating the sounds you hear.",
+  "thing_url": "https://www.syntorial.com/",
+  "times_seen": 1,
+  "why_included": "A hands-on synth course recommended by someone who used it alongside hardware."
+}

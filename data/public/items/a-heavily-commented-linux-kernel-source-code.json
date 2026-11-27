@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-27T06:41:37+01:00",
+  "id": "a-heavily-commented-linux-kernel-source-code",
+  "last_seen_at": "2026-11-27T06:41:37+01:00",
+  "latest_mention_id": "2026-11-27:a-heavily-commented-linux-kernel-source-code:50651719",
+  "mention_ids": [
+    "2026-11-27:a-heavily-commented-linux-kernel-source-code:50651719"
+  ],
+  "name": "A Heavily Commented Linux Kernel Source Code",
+  "slug": "a-heavily-commented-linux-kernel-source-code",
+  "summary": "An English-language book that walks through the source code of Linux 0.12.",
+  "thing_url": "https://download.oldlinux.org/ECLK-5.0-WithCover.pdf",
+  "times_seen": 1,
+  "why_included": "A direct reading recommendation for learning from an early, compact Linux kernel."
+}

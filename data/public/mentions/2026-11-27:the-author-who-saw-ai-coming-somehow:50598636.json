@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter praised Tibees\u2019s discussion of the story in the context of modern language models.",
+  "evidence_sources": [
+    {
+      "author": "jrmann100",
+      "comment_id": "50652540",
+      "comment_url": "https://news.ycombinator.com/item?id=50652540",
+      "excerpt": "Tibees produced a great discussion of this work in the context of modern LLMs - see \"The Author Who Saw AI Coming, Somehow\" on YouTube:",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50598636",
+  "id": "2026-11-27:the-author-who-saw-ai-coming-somehow:50598636",
+  "is_repeat": false,
+  "issue_id": "2026-11-27",
+  "item_id": "the-author-who-saw-ai-coming-somehow",
+  "rank": 11,
+  "seen_at": "2026-11-27T06:41:37+01:00",
+  "source_story_id": "50598636",
+  "source_story_title": "The Great Automatic Grammatizator (By Roald Dahl), 1954 [pdf]"
+}

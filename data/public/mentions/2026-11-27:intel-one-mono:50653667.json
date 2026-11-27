@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter uses the font across terminals and editors and says it stays readable at a smaller size.",
+  "evidence_sources": [
+    {
+      "author": "getfacl",
+      "comment_id": "50655069",
+      "comment_url": "https://news.ycombinator.com/item?id=50655069",
+      "context": "first_hand_use",
+      "excerpt": "I love this font. I use it for all my terminals and editors. With this font I can easily read text 1 size smaller than any other font.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50653667",
+  "id": "2026-11-27:intel-one-mono:50653667",
+  "is_repeat": false,
+  "issue_id": "2026-11-27",
+  "item_id": "intel-one-mono",
+  "rank": 3,
+  "seen_at": "2026-11-27T06:41:37+01:00",
+  "source_story_id": "50653667",
+  "source_story_title": "Intel One Mono font (2023)"
+}

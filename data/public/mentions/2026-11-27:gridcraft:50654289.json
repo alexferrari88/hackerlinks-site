@@ -1,0 +1,32 @@
+{
+  "evidence": "One commenter said GridCraft worked very well for their needs; another praised quick loading but found bugs across the two ArtCraft office apps they use.",
+  "evidence_sources": [
+    {
+      "author": "commandersaki",
+      "comment_id": "50662657",
+      "comment_url": "https://news.ycombinator.com/item?id=50662657",
+      "context": "first_hand_use",
+      "excerpt": "I used gridcraft and it worked incredibly well for my needs.",
+      "kind": "recommendation",
+      "parent_comment_id": "50658030"
+    },
+    {
+      "author": "wiradikusuma",
+      "comment_id": "50657431",
+      "comment_url": "https://news.ycombinator.com/item?id=50657431",
+      "context": "first_hand_use",
+      "excerpt": "How does it compare to ArtCraft's WordCraft (Word clone) and GridCraft (Excel clone)? I use them both. They're buggy, but... 1. Very small in size (100-300MB, compared to gigs for the Microsoft version) 2. Load very fast",
+      "kind": "caveat",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50654289",
+  "id": "2026-11-27:gridcraft:50654289",
+  "is_repeat": false,
+  "issue_id": "2026-11-27",
+  "item_id": "gridcraft",
+  "rank": 5,
+  "seen_at": "2026-11-27T06:41:37+01:00",
+  "source_story_id": "50654289",
+  "source_story_title": "Nextcloud Office Desktop app"
+}

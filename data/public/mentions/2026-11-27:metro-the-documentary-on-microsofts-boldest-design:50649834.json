@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter called the Metro UI documentary great and linked it directly.",
+  "evidence_sources": [
+    {
+      "author": "qntmfred",
+      "comment_id": "50651981",
+      "comment_url": "https://news.ycombinator.com/item?id=50651981",
+      "excerpt": "a great documentary on Metro UI came out last week",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50649834",
+  "id": "2026-11-27:metro-the-documentary-on-microsofts-boldest-design:50649834",
+  "is_repeat": false,
+  "issue_id": "2026-11-27",
+  "item_id": "metro-the-documentary-on-microsofts-boldest-design",
+  "rank": 10,
+  "seen_at": "2026-11-27T06:41:37+01:00",
+  "source_story_id": "50649834",
+  "source_story_title": "Collection of preserved UI style guides"
+}

@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter excitedly pointed out that you can print a working Curta replica and linked the files.",
+  "evidence_sources": [
+    {
+      "author": "xdennis",
+      "comment_id": "50653035",
+      "comment_url": "https://news.ycombinator.com/item?id=50653035",
+      "excerpt": "I have great news: you can 3D print a giant working Curta:",
+      "kind": "recommendation",
+      "parent_comment_id": "50647873"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50637448",
+  "id": "2026-11-27:kotta-calculator-type-i:50637448",
+  "is_repeat": false,
+  "issue_id": "2026-11-27",
+  "item_id": "kotta-calculator-type-i",
+  "rank": 7,
+  "seen_at": "2026-11-27T06:41:37+01:00",
+  "source_story_id": "50637448",
+  "source_story_title": "How did pinwheel calculators work?"
+}

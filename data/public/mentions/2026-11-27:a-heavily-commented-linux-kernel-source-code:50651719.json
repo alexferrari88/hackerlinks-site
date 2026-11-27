@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended the Linux 0.12 book as a counterpart to Lions\u2019 Unix commentary and praised the care in the English translation.",
+  "evidence_sources": [
+    {
+      "author": "ferguess_k",
+      "comment_id": "50655604",
+      "comment_url": "https://news.ycombinator.com/item?id=50655604",
+      "excerpt": "Recommending the same treatise on Linux 0.12 (The authors meticulously translated everything into English a few years ago):",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50651719",
+  "id": "2026-11-27:a-heavily-commented-linux-kernel-source-code:50651719",
+  "is_repeat": false,
+  "issue_id": "2026-11-27",
+  "item_id": "a-heavily-commented-linux-kernel-source-code",
+  "rank": 8,
+  "seen_at": "2026-11-27T06:41:37+01:00",
+  "source_story_id": "50651719",
+  "source_story_title": "Lions' Commentary on Unix: Why It Was Secretly Copied for 20 Years"
+}

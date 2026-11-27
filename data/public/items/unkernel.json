@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-27T06:41:37+01:00",
+  "id": "unkernel",
+  "last_seen_at": "2026-11-27T06:41:37+01:00",
+  "latest_mention_id": "2026-11-27:unkernel:50656036",
+  "mention_ids": [
+    "2026-11-27:unkernel:50656036"
+  ],
+  "name": "unkernel",
+  "slug": "unkernel",
+  "summary": "A Linux kernel compiled to WebAssembly that boots to a shell in your browser.",
+  "thing_url": "https://unkernel.dev/",
+  "times_seen": 1,
+  "why_included": "The linked project lets readers try the Linux runtime that drew praise in the browser demo thread."
+}

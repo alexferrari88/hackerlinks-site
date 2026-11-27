@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-27",
+  "generated_at": "2026-11-27T06:41:37+01:00",
+  "headline": "11 interesting things surfaced from HN on 2026-11-27",
+  "id": "2026-11-27",
+  "mention_ids": [
+    "2026-11-27:bootc:50660180",
+    "2026-11-27:unkernel:50656036",
+    "2026-11-27:intel-one-mono:50653667",
+    "2026-11-27:minipg:50650892",
+    "2026-11-27:gridcraft:50654289",
+    "2026-11-27:syntorial:50623232",
+    "2026-11-27:kotta-calculator-type-i:50637448",
+    "2026-11-27:a-heavily-commented-linux-kernel-source-code:50651719",
+    "2026-11-27:against-the-grain-a-deep-history-of-the-earliest-states:50634381",
+    "2026-11-27:metro-the-documentary-on-microsofts-boldest-design:50649834",
+    "2026-11-27:the-author-who-saw-ai-coming-somehow:50598636"
+  ],
+  "summary": {
+    "items_surfaced": 11,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

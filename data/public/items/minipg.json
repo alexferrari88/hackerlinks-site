@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-27T06:41:37+01:00",
+  "id": "minipg",
+  "last_seen_at": "2026-11-27T06:41:37+01:00",
+  "latest_mention_id": "2026-11-27:minipg:50650892",
+  "mention_ids": [
+    "2026-11-27:minipg:50650892"
+  ],
+  "name": "Minipg",
+  "slug": "minipg",
+  "summary": "PostgreSQL packaged as one executable, with appeal for small self-hosted apps and CI.",
+  "thing_url": "https://progrium.github.io/minipg/",
+  "times_seen": 1,
+  "why_included": "Commenters pointed to two concrete uses for simpler Postgres packaging."
+}

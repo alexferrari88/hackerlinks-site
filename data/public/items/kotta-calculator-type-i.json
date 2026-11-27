@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-27T06:41:37+01:00",
+  "id": "kotta-calculator-type-i",
+  "last_seen_at": "2026-11-27T06:41:37+01:00",
+  "latest_mention_id": "2026-11-27:kotta-calculator-type-i:50637448",
+  "mention_ids": [
+    "2026-11-27:kotta-calculator-type-i:50637448"
+  ],
+  "name": "Kotta Calculator Type I",
+  "slug": "kotta-calculator-type-i",
+  "summary": "Print files for a working, oversized replica of the Curta mechanical calculator.",
+  "thing_url": "https://makerworld.com/en/models/753910-kotta-calculator-type-i",
+  "times_seen": 1,
+  "why_included": "The commenter turned a mechanical-calculator discussion into a concrete build with files and an assembly video."
+}
