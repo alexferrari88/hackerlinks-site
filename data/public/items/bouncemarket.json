@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-28T05:17:56+01:00",
+  "id": "bouncemarket",
+  "last_seen_at": "2026-11-28T05:17:56+01:00",
+  "latest_mention_id": "2026-11-28:bouncemarket:50667726",
+  "mention_ids": [
+    "2026-11-28:bouncemarket:50667726"
+  ],
+  "name": "bouncemarket",
+  "slug": "bouncemarket",
+  "summary": "A live browser game where you bet points on where a bouncing ball lands.",
+  "thing_url": "https://bouncemarket.minhanhday.com/",
+  "times_seen": 1,
+  "why_included": "A tiny playable prediction market that became an experiment in humans competing with bots."
+}

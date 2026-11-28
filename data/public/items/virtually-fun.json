@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-28T05:17:56+01:00",
+  "id": "virtually-fun",
+  "last_seen_at": "2026-11-28T05:17:56+01:00",
+  "latest_mention_id": "2026-11-28:virtually-fun:50670841",
+  "mention_ids": [
+    "2026-11-28:virtually-fun:50670841"
+  ],
+  "name": "Virtually Fun",
+  "slug": "virtually-fun",
+  "summary": "A retrocomputing blog about getting old operating systems running on modern hardware.",
+  "thing_url": "https://virtuallyfun.com/",
+  "times_seen": 1,
+  "why_included": "The Unix PC write-up led to an endorsement of the broader site as a recurring read."
+}

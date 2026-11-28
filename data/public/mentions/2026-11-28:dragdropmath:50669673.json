@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter said the drag-based approach felt intuitive and fun for their learning style.",
+  "evidence_sources": [
+    {
+      "author": "NickNaraghi",
+      "comment_id": "50671477",
+      "comment_url": "https://news.ycombinator.com/item?id=50671477",
+      "context": "evaluated",
+      "excerpt": "This is super compelling. For my learning style, everything was very intuitive, and dare I say fun.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50669673",
+  "id": "2026-11-28:dragdropmath:50669673",
+  "is_repeat": false,
+  "issue_id": "2026-11-28",
+  "item_id": "dragdropmath",
+  "rank": 5,
+  "seen_at": "2026-11-28T05:17:56+01:00",
+  "source_story_id": "50669673",
+  "source_story_title": "Show HN: DragDropMath \u2013 Learn math by feel"
+}

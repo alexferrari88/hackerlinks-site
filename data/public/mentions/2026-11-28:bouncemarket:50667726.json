@@ -1,0 +1,32 @@
+{
+  "evidence": "One player found it funny and fun; another said subsequent rounds became much harder to win once bots took over.",
+  "evidence_sources": [
+    {
+      "author": "furyofantares",
+      "comment_id": "50668803",
+      "comment_url": "https://news.ycombinator.com/item?id=50668803",
+      "context": "first_hand_use",
+      "excerpt": "Hilarious and fun.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "simondebbarma",
+      "comment_id": "50672801",
+      "comment_url": "https://news.ycombinator.com/item?id=50672801",
+      "context": "first_hand_use",
+      "excerpt": "It went from being kinda easy to win by playing regularly or getting lucky to now being so completely overrun by bots and scripts that know exactly where the ball is going.",
+      "kind": "caveat",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50667726",
+  "id": "2026-11-28:bouncemarket:50667726",
+  "is_repeat": false,
+  "issue_id": "2026-11-28",
+  "item_id": "bouncemarket",
+  "rank": 6,
+  "seen_at": "2026-11-28T05:17:56+01:00",
+  "source_story_id": "50667726",
+  "source_story_title": "Show HN: bouncemarket \u2013 a live prediction market game for a bouncing ball"
+}

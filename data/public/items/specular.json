@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-28T05:17:56+01:00",
+  "id": "specular",
+  "last_seen_at": "2026-11-28T05:17:56+01:00",
+  "latest_mention_id": "2026-11-28:specular:50663089",
+  "mention_ids": [
+    "2026-11-28:specular:50663089"
+  ],
+  "name": "Specular",
+  "slug": "specular",
+  "summary": "A TLA+ tool that helped one user find subtle bugs in production code.",
+  "thing_url": "https://github.com/specular-org/Specular",
+  "times_seen": 1,
+  "why_included": "A concrete production endorsement that distinguishes bug finding from proving correctness."
+}

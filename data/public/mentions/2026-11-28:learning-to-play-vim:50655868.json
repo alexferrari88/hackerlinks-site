@@ -1,0 +1,23 @@
+{
+  "evidence": "A reader already familiar with Vim keybindings learned new things from the sample and intended to look at buying the full book.",
+  "evidence_sources": [
+    {
+      "author": "hermitdev",
+      "comment_id": "50670989",
+      "comment_url": "https://news.ycombinator.com/item?id=50670989",
+      "context": "evaluated",
+      "excerpt": "I've been reading the sample and have already picked up a few things I was unaware of. I'll definitely be looking at picking up a copy of the full book.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50655868",
+  "id": "2026-11-28:learning-to-play-vim:50655868",
+  "is_repeat": false,
+  "issue_id": "2026-11-28",
+  "item_id": "learning-to-play-vim",
+  "rank": 8,
+  "seen_at": "2026-11-28T05:17:56+01:00",
+  "source_story_id": "50655868",
+  "source_story_title": "Show HN: I wrote an entire Vim manual over 4 years"
+}

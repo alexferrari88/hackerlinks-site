@@ -1,0 +1,23 @@
+{
+  "evidence": "A repeat buyer described prices as relatively good and reported one failure within the first year across more than 30 drives, which the seller replaced.",
+  "evidence_sources": [
+    {
+      "author": "LilBytes",
+      "comment_id": "50663748",
+      "comment_url": "https://news.ycombinator.com/item?id=50663748",
+      "context": "first_hand_use",
+      "excerpt": "I've been buying factory seconds HDDs from a Chinese reseller. Their pricing is still relatively good. https://east-digital.myshopify.com/ 18TB HDDs for $471 24TB for $716. USD. I've bought 30+ drives from them and had only one fail within the first 12 months which they replaced.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50661646",
+  "id": "2026-11-28:east-digital:50661646",
+  "is_repeat": false,
+  "issue_id": "2026-11-28",
+  "item_id": "east-digital",
+  "rank": 7,
+  "seen_at": "2026-11-28T05:17:56+01:00",
+  "source_story_id": "50661646",
+  "source_story_title": "Hard Drive pricing has gotten bad"
+}

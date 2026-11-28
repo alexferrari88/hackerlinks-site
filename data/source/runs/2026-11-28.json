@@ -1,0 +1,128 @@
+{
+  "version": 2,
+  "run_date": "2026-11-28",
+  "generated_at": "2026-11-28T05:17:56+01:00",
+  "summary": "Nine HN recommendations, from finding production bugs with TLA+ to learning algebra by dragging equations and exploring the business of shipwreck salvage.",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {
+    "frontpage_url": "https://news.ycombinator.com/front",
+    "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-11-28.json",
+    "sha256": "b2a8400d73fd8ccb57c3081b74761618301162e7918ea8348c573cfd8c5bfe5e",
+    "bytes": 2750695,
+    "crawl_complete": true,
+    "story_count": 30,
+    "comment_count": 4558,
+    "fetched_item_count": 4588,
+    "fetch_error_count": 0
+  },
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "9 items surfaced | 30/30 HN front-page stories processed | history + run artifact updated",
+  "items": [
+    {
+      "name": "Specular",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://github.com/specular-org/Specular",
+      "hn_url": "https://news.ycombinator.com/item?id=50663089",
+      "source_story_title": "The need for a formally verifiable mainstream programming language",
+      "summary": "A TLA+ tool that helped one user find subtle bugs in production code.",
+      "why_included": "A concrete production endorsement that distinguishes bug finding from proving correctness.",
+      "evidence": "A user reports finding subtle production bugs with Specular, while stressing that their use did not prove correctness.",
+      "evidence_sources": [{"comment_id":"50667463","comment_url":"https://news.ycombinator.com/item?id=50667463","author":"medler","excerpt":"Yes, I have been using Specular (https://github.com/specular-org/Specular) and it has helped me find a zillion subtle bugs in my existing production codebase. The caveat is that even though formal methods are involved, I’m just finding bugs, not proving correctness.","kind":"recommendation","context":"production_use","parent_comment_id":"50667321"}]
+    },
+    {
+      "name": "rayshader",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://www.rayshader.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50667371",
+      "source_story_title": "Rayshader 1.0: Exit the Matrix",
+      "summary": "An R package that turns elevation data into shaded 2D and 3D maps.",
+      "why_included": "The 1.0 release caught a reader’s eye for the visual quality of its output.",
+      "evidence": "A commenter with little R experience called the package impressive and singled out its emphasis on visual quality.",
+      "evidence_sources": [{"comment_id":"50668088","comment_url":"https://news.ycombinator.com/item?id=50668088","author":"vintagedave","excerpt":"I know very little about R (mostly just seen colleagues use it for their data analysis) but wow, this is an impressive package. There's a line there about beauty being table stakes and I think it shows.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Virtually Fun",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://virtuallyfun.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50670841",
+      "source_story_title": "The AT&T Unix PC (3B1) VM",
+      "summary": "A retrocomputing blog about getting old operating systems running on modern hardware.",
+      "why_included": "The Unix PC write-up led to an endorsement of the broader site as a recurring read.",
+      "evidence": "A regular reader praised the site and highlighted an image from its AT&T Unix PC demo.",
+      "evidence_sources": [{"comment_id":"50671641","comment_url":"https://news.ycombinator.com/item?id=50671641","author":"gmmachine","excerpt":"I go to this site all of the time, great place. The demo here:","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "The Group Chat Where Your AI Talks Behind Your Back",
+      "category": "AI & Agent Workflows",
+      "thing_url": "https://construct22.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50663595",
+      "source_story_title": "Group chat where your AI talks behind your back",
+      "summary": "A one-line prompt that turns your chat history into a fictional group-chat roast.",
+      "why_included": "People tried the prompt themselves and found the results funny as fiction, not as a leak.",
+      "evidence": "One commenter laughed at Claude Opus roasting their local Qwen model; another enjoyed the result but cautioned against reading anything meaningful into it.",
+      "evidence_sources": [
+        {"comment_id":"50663780","comment_url":"https://news.ycombinator.com/item?id=50663780","author":"ahofmann","excerpt":"Damn, this is funny as hell (using Claude Opus). The big models even roasted my local qwen model:","kind":"recommendation","context":"first_hand_use","parent_comment_id":null},
+        {"comment_id":"50667359","comment_url":"https://news.ycombinator.com/item?id=50667359","author":"Chabsff","excerpt":"It's kind of fan-fiction-ish, and I wouldn't try and glean anything meaningful from it. But it is funny, no doubt.","kind":"caveat","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "DragDropMath",
+      "category": "Apps & Side Projects",
+      "thing_url": "https://dragdropmath.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50669673",
+      "source_story_title": "Show HN: DragDropMath – Learn math by feel",
+      "summary": "A browser app that teaches algebra by letting you drag terms through valid moves.",
+      "why_included": "A learner found the interaction itself intuitive and fun, not just the idea appealing.",
+      "evidence": "A commenter said the drag-based approach felt intuitive and fun for their learning style.",
+      "evidence_sources": [{"comment_id":"50671477","comment_url":"https://news.ycombinator.com/item?id=50671477","author":"NickNaraghi","excerpt":"This is super compelling. For my learning style, everything was very intuitive, and dare I say fun.","kind":"recommendation","context":"evaluated","parent_comment_id":null}]
+    },
+    {
+      "name": "bouncemarket",
+      "category": "Games & Experiments",
+      "thing_url": "https://bouncemarket.minhanhday.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50667726",
+      "source_story_title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
+      "summary": "A live browser game where you bet points on where a bouncing ball lands.",
+      "why_included": "A tiny playable prediction market that became an experiment in humans competing with bots.",
+      "evidence": "One player found it funny and fun; another said subsequent rounds became much harder to win once bots took over.",
+      "evidence_sources": [
+        {"comment_id":"50668803","comment_url":"https://news.ycombinator.com/item?id=50668803","author":"furyofantares","excerpt":"Hilarious and fun.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null},
+        {"comment_id":"50672801","comment_url":"https://news.ycombinator.com/item?id=50672801","author":"simondebbarma","excerpt":"It went from being kinda easy to win by playing regularly or getting lucky to now being so completely overrun by bots and scripts that know exactly where the ball is going.","kind":"caveat","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "East Digital",
+      "category": "Hardware & Mobile",
+      "thing_url": "https://east-digital.myshopify.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50661646",
+      "source_story_title": "Hard Drive pricing has gotten bad",
+      "summary": "A seller of recertified hard drives; one buyer reports a replacement after a failure.",
+      "why_included": "A buyer’s experience with over 30 drives is more useful than a bare price link.",
+      "evidence": "A repeat buyer described prices as relatively good and reported one failure within the first year across more than 30 drives, which the seller replaced.",
+      "evidence_sources": [{"comment_id":"50663748","comment_url":"https://news.ycombinator.com/item?id=50663748","author":"LilBytes","excerpt":"I've been buying factory seconds HDDs from a Chinese reseller. Their pricing is still relatively good. https://east-digital.myshopify.com/ 18TB HDDs for $471 24TB for $716. USD. I've bought 30+ drives from them and had only one fail within the first 12 months which they replaced.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Learning to Play Vim",
+      "category": "Watch & Learn",
+      "thing_url": "https://themouseless.dev/vim/",
+      "hn_url": "https://news.ycombinator.com/item?id=50655868",
+      "source_story_title": "Show HN: I wrote an entire Vim manual over 4 years",
+      "summary": "An exercise-led Vim and Neovim manual that taught a longtime user something new.",
+      "why_included": "A longtime user picked up unfamiliar techniques from the sample before buying the book.",
+      "evidence": "A reader already familiar with Vim keybindings learned new things from the sample and intended to look at buying the full book.",
+      "evidence_sources": [{"comment_id":"50670989","comment_url":"https://news.ycombinator.com/item?id=50670989","author":"hermitdev","excerpt":"I've been reading the sample and have already picked up a few things I was unaware of. I'll definitely be looking at picking up a copy of the full book.","kind":"recommendation","context":"evaluated","parent_comment_id":null}]
+    },
+    {
+      "name": "Marine Salvage: The Unforgiving Business of No Cure, No Pay",
+      "category": "Watch & Learn",
+      "thing_url": "https://archive.org/details/marinesalvageunf0000gore",
+      "hn_url": "https://news.ycombinator.com/item?id=50661705",
+      "source_story_title": "The Cutthroat Business of Shipwrecks",
+      "summary": "Joseph N. Gores’s book on the business of rescuing ships and recovering wrecks.",
+      "why_included": "A reader pointed to a whole book for anyone curious about the business behind shipwreck recovery.",
+      "evidence": "A commenter explicitly recommended the book in a discussion of how commercial marine salvage works.",
+      "evidence_sources": [{"comment_id":"50664617","comment_url":"https://news.ycombinator.com/item?id=50664617","author":"Animats","excerpt":"There's a good book on this: \"Marine Salvage, the Unforgiving Business of No Cure, No Pay\".[1]","kind":"recommendation","parent_comment_id":null}]
+    }
+  ]
+}

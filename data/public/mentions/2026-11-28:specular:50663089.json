@@ -1,0 +1,23 @@
+{
+  "evidence": "A user reports finding subtle production bugs with Specular, while stressing that their use did not prove correctness.",
+  "evidence_sources": [
+    {
+      "author": "medler",
+      "comment_id": "50667463",
+      "comment_url": "https://news.ycombinator.com/item?id=50667463",
+      "context": "production_use",
+      "excerpt": "Yes, I have been using Specular (https://github.com/specular-org/Specular) and it has helped me find a zillion subtle bugs in my existing production codebase. The caveat is that even though formal methods are involved, I\u2019m just finding bugs, not proving correctness.",
+      "kind": "recommendation",
+      "parent_comment_id": "50667321"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50663089",
+  "id": "2026-11-28:specular:50663089",
+  "is_repeat": false,
+  "issue_id": "2026-11-28",
+  "item_id": "specular",
+  "rank": 1,
+  "seen_at": "2026-11-28T05:17:56+01:00",
+  "source_story_id": "50663089",
+  "source_story_title": "The need for a formally verifiable mainstream programming language"
+}

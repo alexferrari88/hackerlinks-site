@@ -1,0 +1,32 @@
+{
+  "evidence": "One commenter laughed at Claude Opus roasting their local Qwen model; another enjoyed the result but cautioned against reading anything meaningful into it.",
+  "evidence_sources": [
+    {
+      "author": "ahofmann",
+      "comment_id": "50663780",
+      "comment_url": "https://news.ycombinator.com/item?id=50663780",
+      "context": "first_hand_use",
+      "excerpt": "Damn, this is funny as hell (using Claude Opus). The big models even roasted my local qwen model:",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "Chabsff",
+      "comment_id": "50667359",
+      "comment_url": "https://news.ycombinator.com/item?id=50667359",
+      "context": "first_hand_use",
+      "excerpt": "It's kind of fan-fiction-ish, and I wouldn't try and glean anything meaningful from it. But it is funny, no doubt.",
+      "kind": "caveat",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50663595",
+  "id": "2026-11-28:the-group-chat-where-your-ai-talks-behind-your-back:50663595",
+  "is_repeat": false,
+  "issue_id": "2026-11-28",
+  "item_id": "the-group-chat-where-your-ai-talks-behind-your-back",
+  "rank": 4,
+  "seen_at": "2026-11-28T05:17:56+01:00",
+  "source_story_id": "50663595",
+  "source_story_title": "Group chat where your AI talks behind your back"
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "A regular reader praised the site and highlighted an image from its AT&T Unix PC demo.",
+  "evidence_sources": [
+    {
+      "author": "gmmachine",
+      "comment_id": "50671641",
+      "comment_url": "https://news.ycombinator.com/item?id=50671641",
+      "context": "first_hand_use",
+      "excerpt": "I go to this site all of the time, great place. The demo here:",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50670841",
+  "id": "2026-11-28:virtually-fun:50670841",
+  "is_repeat": false,
+  "issue_id": "2026-11-28",
+  "item_id": "virtually-fun",
+  "rank": 3,
+  "seen_at": "2026-11-28T05:17:56+01:00",
+  "source_story_id": "50670841",
+  "source_story_title": "The AT&T Unix PC (3B1) VM"
+}
