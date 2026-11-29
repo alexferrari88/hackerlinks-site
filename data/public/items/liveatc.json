@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-29T05:18:15+01:00",
+  "id": "liveatc",
+  "last_seen_at": "2026-11-29T05:18:15+01:00",
+  "latest_mention_id": "2026-11-29:liveatc:50681616",
+  "mention_ids": [
+    "2026-11-29:liveatc:50681616"
+  ],
+  "name": "LiveATC",
+  "slug": "liveatc",
+  "summary": "Live airport radio streams, including San Francisco tower and ground control.",
+  "thing_url": "https://www.liveatc.net/search/?icao=KSFO",
+  "times_seen": 1,
+  "why_included": "Real radio chatter is a clever soundtrack for a live airport visualization."
+}

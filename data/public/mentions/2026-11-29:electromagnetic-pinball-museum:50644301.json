@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended the Pawtucket museum and said restorers are often on hand to show visitors the insides of the machines.",
+  "evidence_sources": [
+    {
+      "author": "mhalle",
+      "comment_id": "50684404",
+      "comment_url": "https://news.ycombinator.com/item?id=50684404",
+      "excerpt": "If you're in Rhode Island, check out the Electromechanical Pinball Museum and Restoration in Pawtucket. $10 donation gets you unlimited play. Restorers are often working and will show you the insides.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50644301",
+  "id": "2026-11-29:electromagnetic-pinball-museum:50644301",
+  "is_repeat": false,
+  "issue_id": "2026-11-29",
+  "item_id": "electromagnetic-pinball-museum",
+  "rank": 8,
+  "seen_at": "2026-11-29T05:18:15+01:00",
+  "source_story_id": "50644301",
+  "source_story_title": "How Old Electromechanical Pinball Machines Work"
+}

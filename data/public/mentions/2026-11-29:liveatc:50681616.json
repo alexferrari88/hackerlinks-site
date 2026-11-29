@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter suggested playing the SFO ground and tower feed alongside the airport replica to make it more immersive.",
+  "evidence_sources": [
+    {
+      "author": "dchs",
+      "comment_id": "50682231",
+      "comment_url": "https://news.ycombinator.com/item?id=50682231",
+      "excerpt": "Listen to 'KSFO Ground/Tower' from here in the background to make it even more immersive:",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50681616",
+  "id": "2026-11-29:liveatc:50681616",
+  "is_repeat": false,
+  "issue_id": "2026-11-29",
+  "item_id": "liveatc",
+  "rank": 5,
+  "seen_at": "2026-11-29T05:18:15+01:00",
+  "source_story_id": "50681616",
+  "source_story_title": "Show HN: I made a tiny live replica of SFO"
+}

@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended checking out webnetes as an earlier take on the same idea.",
+  "evidence_sources": [
+    {
+      "author": "d_philla",
+      "comment_id": "50674760",
+      "comment_url": "https://news.ycombinator.com/item?id=50674760",
+      "excerpt": "Check out the pre-ai version, webnetes",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50672521",
+  "id": "2026-11-29:webnetes:50672521",
+  "is_repeat": false,
+  "issue_id": "2026-11-29",
+  "item_id": "webnetes",
+  "rank": 3,
+  "seen_at": "2026-11-29T05:18:15+01:00",
+  "source_story_id": "50672521",
+  "source_story_title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs"
+}

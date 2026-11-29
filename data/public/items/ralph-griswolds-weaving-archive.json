@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-29T05:18:15+01:00",
+  "id": "ralph-griswolds-weaving-archive",
+  "last_seen_at": "2026-11-29T05:18:15+01:00",
+  "latest_mention_id": "2026-11-29:ralph-griswolds-weaving-archive:50632052",
+  "mention_ids": [
+    "2026-11-29:ralph-griswolds-weaving-archive:50632052"
+  ],
+  "name": "Ralph Griswold\u2019s Weaving Archive",
+  "slug": "ralph-griswolds-weaving-archive",
+  "summary": "A digital archive of weaving books, patterns, illustrations, and patents.",
+  "thing_url": "https://www2.cs.arizona.edu/patterns/weaving/index.html",
+  "times_seen": 1,
+  "why_included": "It's a deep rabbit hole for anyone curious where textile craft meets mathematics."
+}

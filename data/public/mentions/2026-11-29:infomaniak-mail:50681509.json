@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter said IMAP, SMTP, CardDAV, and CalDAV worked with all their apps, which was a deal-breaker for them.",
+  "evidence_sources": [
+    {
+      "author": "ktosobcy",
+      "comment_id": "50682723",
+      "comment_url": "https://news.ycombinator.com/item?id=50682723",
+      "context": "first_hand_use",
+      "excerpt": "Mail (IMAP/SMTP), CardDAV and CalDAV work perfectly with all apps I use (which was a make it or breake it condition for me)",
+      "kind": "recommendation",
+      "parent_comment_id": "50682080"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50681509",
+  "id": "2026-11-29:infomaniak-mail:50681509",
+  "is_repeat": false,
+  "issue_id": "2026-11-29",
+  "item_id": "infomaniak-mail",
+  "rank": 4,
+  "seen_at": "2026-11-29T05:18:15+01:00",
+  "source_story_id": "50681509",
+  "source_story_title": "Gmail \"Send as\" ends January 2027"
+}

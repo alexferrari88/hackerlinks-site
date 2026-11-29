@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-29T05:18:15+01:00",
+  "id": "project-diablo-ii",
+  "last_seen_at": "2026-11-29T05:18:15+01:00",
+  "latest_mention_id": "2026-11-29:project-diablo-ii:50676199",
+  "mention_ids": [
+    "2026-11-29:project-diablo-ii:50676199"
+  ],
+  "name": "Project Diablo II",
+  "slug": "project-diablo-ii",
+  "summary": "A fan-maintained Diablo II mod with seasons, balance updates, and new endgame content.",
+  "thing_url": "https://www.projectdiablo2.com/",
+  "times_seen": 1,
+  "why_included": "It gives returning Diablo II players a way back into the classic game without freezing it in time."
+}

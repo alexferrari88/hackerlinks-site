@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-29T05:18:15+01:00",
+  "id": "webnetes",
+  "last_seen_at": "2026-11-29T05:18:15+01:00",
+  "latest_mention_id": "2026-11-29:webnetes:50672521",
+  "mention_ids": [
+    "2026-11-29:webnetes:50672521"
+  ],
+  "name": "webnetes",
+  "slug": "webnetes",
+  "summary": "An archived peer-to-peer computing experiment for browsers and Node.js.",
+  "thing_url": "https://github.com/pojntfx/webnetes",
+  "times_seen": 1,
+  "why_included": "It's a useful historical comparison for anyone curious how browser-based clusters worked before Tabernetes."
+}

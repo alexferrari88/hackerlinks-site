@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter ranked Pantheon near the top of their personal cyberpunk watchlist.",
+  "evidence_sources": [
+    {
+      "author": "RansomStark",
+      "comment_id": "50675673",
+      "comment_url": "https://news.ycombinator.com/item?id=50675673",
+      "excerpt": "But Pantheon [0] has to be one of the best, if not the best cyberpunk show of the last few years. It is probably close to the top of my personal list.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50644213",
+  "id": "2026-11-29:pantheon:50644213",
+  "is_repeat": false,
+  "issue_id": "2026-11-29",
+  "item_id": "pantheon",
+  "rank": 9,
+  "seen_at": "2026-11-29T05:18:15+01:00",
+  "source_story_id": "50644213",
+  "source_story_title": "Cyberpunk Television Shows"
+}

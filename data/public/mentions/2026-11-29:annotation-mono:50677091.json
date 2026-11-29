@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter who had used it in their terminal for a couple of years found it playful and easy on the eyes.",
+  "evidence_sources": [
+    {
+      "author": "B4uler5",
+      "comment_id": "50680262",
+      "comment_url": "https://news.ycombinator.com/item?id=50680262",
+      "context": "first_hand_use",
+      "excerpt": "I\u2019ve been using it in my terminal for a couple years now and I find it delightfully whimsical, while incredibly legible and easy on the eyes.",
+      "kind": "recommendation",
+      "parent_comment_id": "50677814"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50677091",
+  "id": "2026-11-29:annotation-mono:50677091",
+  "is_repeat": false,
+  "issue_id": "2026-11-29",
+  "item_id": "annotation-mono",
+  "rank": 2,
+  "seen_at": "2026-11-29T05:18:15+01:00",
+  "source_story_id": "50677091",
+  "source_story_title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility"
+}

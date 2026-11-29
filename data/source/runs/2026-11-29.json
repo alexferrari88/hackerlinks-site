@@ -1,0 +1,111 @@
+{
+  "version": 2,
+  "run_date": "2026-11-29",
+  "generated_at": "2026-11-29T05:18:15+01:00",
+  "summary": "Eleven HN recommendations, from reviewing pull requests blind to browsing historic weaving patterns and listening to the tower at SFO.",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {
+    "frontpage_url": "https://news.ycombinator.com/front",
+    "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-11-29.json",
+    "sha256": "ea13bb20039af0a8209519009e18e5d8eeb6d092008551bc15ea1788a3879136",
+    "bytes": 2675455,
+    "crawl_complete": true,
+    "story_count": 30,
+    "comment_count": 4555,
+    "fetched_item_count": 4585,
+    "fetch_error_count": 0
+  },
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "11 items surfaced | 30/30 HN front-page stories processed | history + run artifact updated",
+  "items": [
+    {
+      "name": "The Cold Read", "category": "Dev Tools & Workflows", "thing_url": "https://jonathannen.com/cold-read/", "hn_url": "https://news.ycombinator.com/item?id=50676390",
+      "source_story_title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "summary": "A code-review technique that starts with the diff, not the pull request description.",
+      "why_included": "It gives reviewers a practical way to check whether a diff tells the same story as its description.",
+      "evidence": "A commenter singled out the cold read as a particularly useful technique in their review process.",
+      "evidence_sources": [{"comment_id":"50678890","comment_url":"https://news.ycombinator.com/item?id=50678890","author":"jwilliams","excerpt":"One other technique that I’ve found most useful is a cold read:","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50677614"}]
+    },
+    {
+      "name": "Annotation Mono", "category": "Dev Tools & Workflows", "thing_url": "https://qwerasd205.github.io/AnnotationMono/", "hn_url": "https://news.ycombinator.com/item?id=50677091",
+      "source_story_title": "Show HN: Luciole Mono – terminal font designed for legibility",
+      "summary": "A handwriting-style monospace font praised for staying readable in the terminal.",
+      "why_included": "It has more personality than a typical terminal font, backed by a long-term user's recommendation.",
+      "evidence": "A commenter who had used it in their terminal for a couple of years found it playful and easy on the eyes.",
+      "evidence_sources": [{"comment_id":"50680262","comment_url":"https://news.ycombinator.com/item?id=50680262","author":"B4uler5","excerpt":"I’ve been using it in my terminal for a couple years now and I find it delightfully whimsical, while incredibly legible and easy on the eyes.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50677814"}]
+    },
+    {
+      "name": "webnetes", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/pojntfx/webnetes", "hn_url": "https://news.ycombinator.com/item?id=50672521",
+      "source_story_title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+      "summary": "An archived peer-to-peer computing experiment for browsers and Node.js.",
+      "why_included": "It's a useful historical comparison for anyone curious how browser-based clusters worked before Tabernetes.",
+      "evidence": "A commenter recommended checking out webnetes as an earlier take on the same idea.",
+      "evidence_sources": [{"comment_id":"50674760","comment_url":"https://news.ycombinator.com/item?id=50674760","author":"d_philla","excerpt":"Check out the pre-ai version, webnetes","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Infomaniak Mail", "category": "Apps & Side Projects", "thing_url": "https://www.infomaniak.com/en/ksuite/service-mail/prices", "hn_url": "https://news.ycombinator.com/item?id=50681509",
+      "source_story_title": "Gmail \"Send as\" ends January 2027",
+      "summary": "Swiss-hosted email with standard protocols for mail, calendars, and contacts.",
+      "why_included": "It's a practical option if you want to keep using your existing mail, calendar, and contacts apps.",
+      "evidence": "A commenter said IMAP, SMTP, CardDAV, and CalDAV worked with all their apps, which was a deal-breaker for them.",
+      "evidence_sources": [{"comment_id":"50682723","comment_url":"https://news.ycombinator.com/item?id=50682723","author":"ktosobcy","excerpt":"Mail (IMAP/SMTP), CardDAV and CalDAV work perfectly with all apps I use (which was a make it or breake it condition for me)","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50682080"}]
+    },
+    {
+      "name": "LiveATC", "category": "Apps & Side Projects", "thing_url": "https://www.liveatc.net/search/?icao=KSFO", "hn_url": "https://news.ycombinator.com/item?id=50681616",
+      "source_story_title": "Show HN: I made a tiny live replica of SFO",
+      "summary": "Live airport radio streams, including San Francisco tower and ground control.",
+      "why_included": "Real radio chatter is a clever soundtrack for a live airport visualization.",
+      "evidence": "A commenter suggested playing the SFO ground and tower feed alongside the airport replica to make it more immersive.",
+      "evidence_sources": [{"comment_id":"50682231","comment_url":"https://news.ycombinator.com/item?id=50682231","author":"dchs","excerpt":"Listen to 'KSFO Ground/Tower' from here in the background to make it even more immersive:","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Project Diablo II", "category": "Games & Experiments", "thing_url": "https://www.projectdiablo2.com/", "hn_url": "https://news.ycombinator.com/item?id=50676199",
+      "source_story_title": "Diablo II",
+      "summary": "A fan-maintained Diablo II mod with seasons, balance updates, and new endgame content.",
+      "why_included": "It gives returning Diablo II players a way back into the classic game without freezing it in time.",
+      "evidence": "A commenter highly recommended the mod to readers who miss the classic Diablo II experience.",
+      "evidence_sources": [{"comment_id":"50677557","comment_url":"https://news.ycombinator.com/item?id=50677557","author":"BigMucho","excerpt":"If you miss the classic Diablo II experience, I highly recommend trying “Project Diablo II”.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Rez Infinite", "category": "Games & Experiments", "thing_url": "https://www.rezinfinite.com/", "hn_url": "https://news.ycombinator.com/item?id=50637487",
+      "source_story_title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+      "summary": "A remastered psychedelic rail shooter that syncs your shots to techno, with optional VR on PC and PlayStation.",
+      "why_included": "The remaster gives an unusually distinctive Dreamcast-era game a straightforward modern entry point.",
+      "evidence": "A longtime fan bought Rez across generations, including Rez Infinite on PS4 and Steam.",
+      "evidence_sources": [{"comment_id":"50683339","comment_url":"https://news.ycombinator.com/item?id=50683339","author":"AdmiralAsshat","excerpt":"Probably one of my most re-purchased games. I have Rez on PS2, Rez Infinite on the PS4, Steam, and even on Android.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Electromagnetic Pinball Museum", "category": "Games & Experiments", "thing_url": "https://www.electromagneticpinballmuseum.com/", "hn_url": "https://news.ycombinator.com/item?id=50644301",
+      "source_story_title": "How Old Electromechanical Pinball Machines Work",
+      "summary": "A Rhode Island pinball museum where you can play vintage machines and see how they work.",
+      "why_included": "It's a hands-on way to see the machinery that makes vintage pinball work.",
+      "evidence": "A commenter recommended the Pawtucket museum and said restorers are often on hand to show visitors the insides of the machines.",
+      "evidence_sources": [{"comment_id":"50684404","comment_url":"https://news.ycombinator.com/item?id=50684404","author":"mhalle","excerpt":"If you're in Rhode Island, check out the Electromechanical Pinball Museum and Restoration in Pawtucket. $10 donation gets you unlimited play. Restorers are often working and will show you the insides.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Pantheon", "category": "Watch & Learn", "thing_url": "https://www.netflix.com/nl/title/81937398", "hn_url": "https://news.ycombinator.com/item?id=50644213",
+      "source_story_title": "Cyberpunk Television Shows",
+      "summary": "An animated cyberpunk series about what happens when human minds can be uploaded.",
+      "why_included": "It was a standout recommendation in a thread otherwise centered on live-action cyberpunk.",
+      "evidence": "A commenter ranked Pantheon near the top of their personal cyberpunk watchlist.",
+      "evidence_sources": [{"comment_id":"50675673","comment_url":"https://news.ycombinator.com/item?id=50675673","author":"RansomStark","excerpt":"But Pantheon [0] has to be one of the best, if not the best cyberpunk show of the last few years. It is probably close to the top of my personal list.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Transformer: The Deep Chemistry of Life and Death", "category": "Watch & Learn", "thing_url": "https://wwnorton.com/books/9780393651485", "hn_url": "https://news.ycombinator.com/item?id=50644341",
+      "source_story_title": "What Is the Metabolism-First Theory for the Origin of Life?",
+      "summary": "Nick Lane’s book on the Krebs cycle and what metabolism might reveal about life’s origins.",
+      "why_included": "It offers a book-length follow-up for readers who want the chemistry behind the origin-of-life debate.",
+      "evidence": "A commenter found Transformer very interesting, while warning that it goes deep.",
+      "evidence_sources": [{"comment_id":"50675715","comment_url":"https://news.ycombinator.com/item?id=50675715","author":"sebmellen","excerpt":"I started with Transformer which goes quite deep (perhaps too deep) but I found it very interesting.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Ralph Griswold’s Weaving Archive", "category": "Watch & Learn", "thing_url": "https://www2.cs.arizona.edu/patterns/weaving/index.html", "hn_url": "https://news.ycombinator.com/item?id=50632052",
+      "source_story_title": "Loom seamlessly combines weaving, knitting and braiding",
+      "summary": "A digital archive of weaving books, patterns, illustrations, and patents.",
+      "why_included": "It's a deep rabbit hole for anyone curious where textile craft meets mathematics.",
+      "evidence": "A commenter pointed readers to Griswold's work on the mathematics of weaving and called it well worth exploring.",
+      "evidence_sources": [{"comment_id":"50678429","comment_url":"https://news.ycombinator.com/item?id=50678429","author":"kbr2000","excerpt":"used to be busy on the mathematical aspects of weaving [4], well worth checking out.","kind":"recommendation","parent_comment_id":null}]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-29T05:18:15+01:00",
+  "id": "infomaniak-mail",
+  "last_seen_at": "2026-11-29T05:18:15+01:00",
+  "latest_mention_id": "2026-11-29:infomaniak-mail:50681509",
+  "mention_ids": [
+    "2026-11-29:infomaniak-mail:50681509"
+  ],
+  "name": "Infomaniak Mail",
+  "slug": "infomaniak-mail",
+  "summary": "Swiss-hosted email with standard protocols for mail, calendars, and contacts.",
+  "thing_url": "https://www.infomaniak.com/en/ksuite/service-mail/prices",
+  "times_seen": 1,
+  "why_included": "It's a practical option if you want to keep using your existing mail, calendar, and contacts apps."
+}

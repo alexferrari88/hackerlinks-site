@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter singled out the cold read as a particularly useful technique in their review process.",
+  "evidence_sources": [
+    {
+      "author": "jwilliams",
+      "comment_id": "50678890",
+      "comment_url": "https://news.ycombinator.com/item?id=50678890",
+      "context": "first_hand_use",
+      "excerpt": "One other technique that I\u2019ve found most useful is a cold read:",
+      "kind": "recommendation",
+      "parent_comment_id": "50677614"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50676390",
+  "id": "2026-11-29:the-cold-read:50676390",
+  "is_repeat": false,
+  "issue_id": "2026-11-29",
+  "item_id": "the-cold-read",
+  "rank": 1,
+  "seen_at": "2026-11-29T05:18:15+01:00",
+  "source_story_id": "50676390",
+  "source_story_title": "Does Task Framing Change How Claude Code Works? A Preliminary Study"
+}
