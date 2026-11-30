@@ -1,0 +1,23 @@
+{
+  "evidence": "An FM-1 owner singled out AMB-1 after trying several alternate firmwares, likening it to an endless Brian Eno piece.",
+  "evidence_sources": [
+    {
+      "author": "rwmj",
+      "comment_id": "50686553",
+      "comment_url": "https://news.ycombinator.com/item?id=50686553",
+      "context": "first_hand_use",
+      "excerpt": "Some of the alternate firmware I have tried is incredible. I would highlight AMB-1, which is a kind of infinite Brian Eno, and Baud Girl, but there are many to try.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50629853",
+  "id": "2026-11-30:amb-1:50629853",
+  "is_repeat": false,
+  "issue_id": "2026-11-30",
+  "item_id": "amb-1",
+  "rank": 5,
+  "seen_at": "2026-11-30T05:17:17+01:00",
+  "source_story_id": "50629853",
+  "source_story_title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source"
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "A user praised Hammerspoon's flexibility and said they rarely needed an outside tool.",
+  "evidence_sources": [
+    {
+      "author": "philsnow",
+      "comment_id": "50692971",
+      "comment_url": "https://news.ycombinator.com/item?id=50692971",
+      "context": "first_hand_use",
+      "excerpt": "Very few times have I had to fall back to an outside tool or an out-of-process sidecar to get something done with hammerspoon.",
+      "kind": "recommendation",
+      "parent_comment_id": "50689380"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50678242",
+  "id": "2026-11-30:hammerspoon:50678242",
+  "is_repeat": false,
+  "issue_id": "2026-11-30",
+  "item_id": "hammerspoon",
+  "rank": 1,
+  "seen_at": "2026-11-30T05:17:17+01:00",
+  "source_story_id": "50678242",
+  "source_story_title": "An exhaustive review of design tool hover areas"
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-11-30T05:17:17+01:00",
+  "id": "archive95",
+  "last_seen_at": "2026-11-30T05:17:17+01:00",
+  "latest_mention_id": "2026-11-30:archive95:50682132",
+  "mention_ids": [
+    "2026-11-30:archive95:50682132"
+  ],
+  "name": "Archive95",
+  "slug": "archive95",
+  "summary": "An early-web archive with a random button for exploring rescued \u201990s sites.",
+  "thing_url": "https://archive95.net/",
+  "times_seen": 1,
+  "why_included": "The random button makes browsing old personal sites and software pages feel like exploring the early web again."
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "A reader who had recently finished the novel strongly recommended it alongside A Fire Upon the Deep.",
+  "evidence_sources": [
+    {
+      "author": "davexunit",
+      "comment_id": "50687649",
+      "comment_url": "https://news.ycombinator.com/item?id=50687649",
+      "context": "first_hand_use",
+      "excerpt": "I recently read both A Fire Upon the Deep and A Deepness in the Sky and I couldn't recommend them more highly.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50652028",
+  "id": "2026-11-30:a-deepness-in-the-sky:50652028",
+  "is_repeat": false,
+  "issue_id": "2026-11-30",
+  "item_id": "a-deepness-in-the-sky",
+  "rank": 9,
+  "seen_at": "2026-11-30T05:17:17+01:00",
+  "source_story_id": "50652028",
+  "source_story_title": "Vernor Vinge: The curse of the mummy's tomb (1992)"
+}

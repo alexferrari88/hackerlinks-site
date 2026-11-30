@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended adding Vonada\u2019s maxims to Hacker Laws as advice from early electronics engineers.",
+  "evidence_sources": [
+    {
+      "author": "mesrik",
+      "comment_id": "50689407",
+      "comment_url": "https://news.ycombinator.com/item?id=50689407",
+      "excerpt": "How about, Vonada's Engineering Maxims - great advise from electronics pioneers long time ago.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50684792",
+  "id": "2026-11-30:vonadas-engineering-maxims:50684792",
+  "is_repeat": false,
+  "issue_id": "2026-11-30",
+  "item_id": "vonadas-engineering-maxims",
+  "rank": 8,
+  "seen_at": "2026-11-30T05:17:17+01:00",
+  "source_story_id": "50684792",
+  "source_story_title": "Hacker Laws"
+}

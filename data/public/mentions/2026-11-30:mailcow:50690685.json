@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter runs ten domains with mailcow and reported deliverability issues on only one.",
+  "evidence_sources": [
+    {
+      "author": "incomingbaby",
+      "comment_id": "50694810",
+      "comment_url": "https://news.ycombinator.com/item?id=50694810",
+      "context": "production_use",
+      "excerpt": "I run mail across ten different domains with mailcow and not had issues on deliver ability except one domain",
+      "kind": "recommendation",
+      "parent_comment_id": "50692589"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50690685",
+  "id": "2026-11-30:mailcow:50690685",
+  "is_repeat": false,
+  "issue_id": "2026-11-30",
+  "item_id": "mailcow",
+  "rank": 2,
+  "seen_at": "2026-11-30T05:17:17+01:00",
+  "source_story_id": "50690685",
+  "source_story_title": "Why I can't sell you a \u20ac1 email inbox"
+}

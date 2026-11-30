@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter loved the random button for bringing back memories they'd forgotten for decades.",
+  "evidence_sources": [
+    {
+      "author": "reconnecting",
+      "comment_id": "50686443",
+      "comment_url": "https://news.ycombinator.com/item?id=50686443",
+      "context": "first_hand_use",
+      "excerpt": "I love the random button. It brought back so many memories I'd forgotten for decades.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50682132",
+  "id": "2026-11-30:archive95:50682132",
+  "is_repeat": false,
+  "issue_id": "2026-11-30",
+  "item_id": "archive95",
+  "rank": 3,
+  "seen_at": "2026-11-30T05:17:17+01:00",
+  "source_story_id": "50682132",
+  "source_story_title": "Show HN: Archive95, an independent archive of the early web"
+}
