@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-01T05:17:18+01:00",
+  "id": "ketev-fit",
+  "last_seen_at": "2026-12-01T05:17:18+01:00",
+  "latest_mention_id": "2026-12-01:ketev-fit:50693649",
+  "mention_ids": [
+    "2026-12-01:ketev-fit:50693649"
+  ],
+  "name": "Ketev Fit",
+  "slug": "ketev-fit",
+  "summary": "A browser tool that fits an orbit from Minor Planet Center\u2013format observations.",
+  "thing_url": "https://dahlend.github.io/fit/",
+  "times_seen": 1,
+  "why_included": "It turns a niche astronomy task into something you can try without installing a package."
+}

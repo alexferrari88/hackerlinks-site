@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter bought the B580 for DaVinci Resolve and found its HEVC and AV1 exports speedy.",
+  "evidence_sources": [
+    {
+      "author": "teslabox",
+      "comment_id": "50696180",
+      "comment_url": "https://news.ycombinator.com/item?id=50696180",
+      "context": "first_hand_use",
+      "excerpt": "I bought an Intel Arc B580 earlier this year, for Davinci Resolve. I was looking at used AMD/Nvidia cards, then I realized Intel had a competitive option. It was a much better value. It seems like a solid card, especially if you're not into games. The codecs for exporting to h.265 and AV1 are quite speedy.",
+      "kind": "recommendation",
+      "parent_comment_id": "50695831"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50694304",
+  "id": "2026-12-01:intel-arc-b580:50694304",
+  "is_repeat": false,
+  "issue_id": "2026-12-01",
+  "item_id": "intel-arc-b580",
+  "rank": 4,
+  "seen_at": "2026-12-01T05:17:18+01:00",
+  "source_story_id": "50694304",
+  "source_story_title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4"
+}

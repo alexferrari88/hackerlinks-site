@@ -13435,6 +13435,54 @@
       "first_reported_at": "2026-11-30T05:17:17+01:00",
       "last_reported_at": "2026-11-30T05:17:17+01:00",
       "times_reported": 1
+    },
+    {
+      "name": "Joy",
+      "first_reported_at": "2026-12-01T05:17:18+01:00",
+      "last_reported_at": "2026-12-01T05:17:18+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "C3",
+      "first_reported_at": "2026-12-01T05:17:18+01:00",
+      "last_reported_at": "2026-12-01T05:17:18+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Ketev Fit",
+      "first_reported_at": "2026-12-01T05:17:18+01:00",
+      "last_reported_at": "2026-12-01T05:17:18+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Intel Arc B580",
+      "first_reported_at": "2026-12-01T05:17:18+01:00",
+      "last_reported_at": "2026-12-01T05:17:18+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "first_reported_at": "2026-12-01T05:17:18+01:00",
+      "last_reported_at": "2026-12-01T05:17:18+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "BPF Performance Tools",
+      "first_reported_at": "2026-12-01T05:17:18+01:00",
+      "last_reported_at": "2026-12-01T05:17:18+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "The Gales of November",
+      "first_reported_at": "2026-12-01T05:17:18+01:00",
+      "last_reported_at": "2026-12-01T05:17:18+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "The Psychology of Human Misjudgment",
+      "first_reported_at": "2026-12-01T05:17:18+01:00",
+      "last_reported_at": "2026-12-01T05:17:18+01:00",
+      "times_reported": 1
     }
   ]
 }

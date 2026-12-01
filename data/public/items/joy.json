@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-01T05:17:18+01:00",
+  "id": "joy",
+  "last_seen_at": "2026-12-01T05:17:18+01:00",
+  "latest_mention_id": "2026-12-01:joy:50698834",
+  "mention_ids": [
+    "2026-12-01:joy:50698834"
+  ],
+  "name": "Joy",
+  "slug": "joy",
+  "summary": "A full-stack Roc web framework inspired by the Elm Architecture.",
+  "thing_url": "https://github.com/niclas-ahden/joy",
+  "times_seen": 1,
+  "why_included": "Joy gives Roc-curious web developers a concrete project to try."
+}

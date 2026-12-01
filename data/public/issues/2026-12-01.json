@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T05:17:18+01:00",
+  "headline": "8 interesting things surfaced from HN on 2026-12-01",
+  "id": "2026-12-01",
+  "mention_ids": [
+    "2026-12-01:joy:50698834",
+    "2026-12-01:c3:50671342",
+    "2026-12-01:ketev-fit:50693649",
+    "2026-12-01:intel-arc-b580:50694304",
+    "2026-12-01:uncovering-hidden-tcp-throttling-in-the-linux-kernel:50699391",
+    "2026-12-01:bpf-performance-tools:50699391",
+    "2026-12-01:the-gales-of-november:50673375",
+    "2026-12-01:the-psychology-of-human-misjudgment:50694650"
+  ],
+  "summary": {
+    "items_surfaced": 8,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

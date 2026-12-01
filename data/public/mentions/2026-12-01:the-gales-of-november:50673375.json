@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter highly recommended the linked book for readers curious about Great Lakes shipping and the Edmund Fitzgerald.",
+  "evidence_sources": [
+    {
+      "author": "mdswanson",
+      "comment_id": "50696699",
+      "comment_url": "https://news.ycombinator.com/item?id=50696699",
+      "excerpt": "Related...if you want to learn more about Great Lakes shipping and the fate of the Edmund Fitzgerald, I'd highly recommend this recent book: https://a.co/d/0aQYpSaf",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50673375",
+  "id": "2026-12-01:the-gales-of-november:50673375",
+  "is_repeat": false,
+  "issue_id": "2026-12-01",
+  "item_id": "the-gales-of-november",
+  "rank": 7,
+  "seen_at": "2026-12-01T05:17:18+01:00",
+  "source_story_id": "50673375",
+  "source_story_title": "Historic Great Lakes Bulker Departs for Boneyard"
+}

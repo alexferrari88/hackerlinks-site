@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter praised the write-up, especially how the pieces of the diagnosis fell into place.",
+  "evidence_sources": [
+    {
+      "author": "imrehg",
+      "comment_id": "50710589",
+      "comment_url": "https://news.ycombinator.com/item?id=50710589",
+      "excerpt": "Oh, this was excellent! And such a \"duh! everything falls into place\" with the components that in the end contributed to it.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50699391",
+  "id": "2026-12-01:uncovering-hidden-tcp-throttling-in-the-linux-kernel:50699391",
+  "is_repeat": false,
+  "issue_id": "2026-12-01",
+  "item_id": "uncovering-hidden-tcp-throttling-in-the-linux-kernel",
+  "rank": 5,
+  "seen_at": "2026-12-01T05:17:18+01:00",
+  "source_story_id": "50699391",
+  "source_story_title": "Uncovering Hidden TCP Throttling in the Linux Kernel"
+}

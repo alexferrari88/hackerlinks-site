@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-01T05:17:18+01:00",
+  "id": "c3",
+  "last_seen_at": "2026-12-01T05:17:18+01:00",
+  "latest_mention_id": "2026-12-01:c3:50671342",
+  "mention_ids": [
+    "2026-12-01:c3:50671342"
+  ],
+  "name": "C3",
+  "slug": "c3",
+  "summary": "A C-like systems language praised by a developer building a 3D game engine.",
+  "thing_url": "https://c3-lang.org/",
+  "times_seen": 1,
+  "why_included": "A renderer and game engine make for a more useful firsthand report than a language demo."
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter building a renderer and game engine in C3 found it fast and friendlier than Rust or Zig.",
+  "evidence_sources": [
+    {
+      "author": "ricardobeat",
+      "comment_id": "50694495",
+      "comment_url": "https://news.ycombinator.com/item?id=50694495",
+      "context": "first_hand_use",
+      "excerpt": "I've been writing a 3D renderer and game engine in C3 and having a blast, hopefully it will gain popularity for games. The language is solid, fast, free of traps, and much friendlier than Rust/Zig/etc.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50671342",
+  "id": "2026-12-01:c3:50671342",
+  "is_repeat": false,
+  "issue_id": "2026-12-01",
+  "item_id": "c3",
+  "rank": 2,
+  "seen_at": "2026-12-01T05:17:18+01:00",
+  "source_story_id": "50671342",
+  "source_story_title": "So, I rewrote my game in C3"
+}

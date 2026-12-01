@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter suggested trying the linked orbit fitter with MPC-format observations.",
+  "evidence_sources": [
+    {
+      "author": "ddahlen",
+      "comment_id": "50694346",
+      "comment_url": "https://news.ycombinator.com/item?id=50694346",
+      "excerpt": "If you have the observations in the MPC standard format, here is an orbit fitter you may want to try: https://dahlend.github.io/fit/",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50693649",
+  "id": "2026-12-01:ketev-fit:50693649",
+  "is_repeat": false,
+  "issue_id": "2026-12-01",
+  "item_id": "ketev-fit",
+  "rank": 3,
+  "seen_at": "2026-12-01T05:17:18+01:00",
+  "source_story_id": "50693649",
+  "source_story_title": "Claude and I found a dwarf planet candidate"
+}

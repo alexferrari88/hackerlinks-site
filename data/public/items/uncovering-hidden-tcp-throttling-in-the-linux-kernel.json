@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-01T05:17:18+01:00",
+  "id": "uncovering-hidden-tcp-throttling-in-the-linux-kernel",
+  "last_seen_at": "2026-12-01T05:17:18+01:00",
+  "latest_mention_id": "2026-12-01:uncovering-hidden-tcp-throttling-in-the-linux-kernel:50699391",
+  "mention_ids": [
+    "2026-12-01:uncovering-hidden-tcp-throttling-in-the-linux-kernel:50699391"
+  ],
+  "name": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+  "slug": "uncovering-hidden-tcp-throttling-in-the-linux-kernel",
+  "summary": "A debugging write-up tracing intermittent slow nginx downloads to Linux kernel behavior.",
+  "thing_url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+  "times_seen": 1,
+  "why_included": "It walks through how an intermittent production symptom was traced below the application layer."
+}

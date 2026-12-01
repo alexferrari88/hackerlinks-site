@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended the book as a good introduction to eBPF tools such as bpftrace.",
+  "evidence_sources": [
+    {
+      "author": "whilenot-dev",
+      "comment_id": "50704132",
+      "comment_url": "https://news.ycombinator.com/item?id=50704132",
+      "excerpt": "BPF Performance Tools[1] is a great introduction to eBPF tools (like bpftrace mentioned in TFA).",
+      "kind": "recommendation",
+      "parent_comment_id": "50703990"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50699391",
+  "id": "2026-12-01:bpf-performance-tools:50699391",
+  "is_repeat": false,
+  "issue_id": "2026-12-01",
+  "item_id": "bpf-performance-tools",
+  "rank": 6,
+  "seen_at": "2026-12-01T05:17:18+01:00",
+  "source_story_id": "50699391",
+  "source_story_title": "Uncovering Hidden TCP Throttling in the Linux Kernel"
+}

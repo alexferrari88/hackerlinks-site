@@ -1,0 +1,23 @@
+{
+  "evidence": "Joy\u2019s creator recommended it to Elm Architecture fans and said it had been working well for daily client work.",
+  "evidence_sources": [
+    {
+      "author": "niclas-ahden",
+      "comment_id": "50702992",
+      "comment_url": "https://news.ycombinator.com/item?id=50702992",
+      "context": "author_or_maintainer",
+      "excerpt": "If you're into web apps and The Elm Architecture, then check out https://github.com/niclas-ahden/joy I built Joy so that I could use Roc on a daily basis for client work, and it's been awesome!",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50698834",
+  "id": "2026-12-01:joy:50698834",
+  "is_repeat": false,
+  "issue_id": "2026-12-01",
+  "item_id": "joy",
+  "rank": 1,
+  "seen_at": "2026-12-01T05:17:18+01:00",
+  "source_story_id": "50698834",
+  "source_story_title": "Roc version 0.1.0, eight years in the making"
+}

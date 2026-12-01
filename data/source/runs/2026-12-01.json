@@ -1,0 +1,87 @@
+{
+  "version": 2,
+  "run_date": "2026-12-01",
+  "generated_at": "2026-12-01T05:17:18+01:00",
+  "summary": "Eight HN recommendations, from fitting asteroid orbits to tracing Linux performance and reading about a Great Lakes shipwreck.",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {
+    "frontpage_url": "https://news.ycombinator.com/front",
+    "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-01.json",
+    "sha256": "6b040702b25205616c155b6fee7c51a4f0686fd2ef11216df60e9c0b37518677",
+    "bytes": 4374184,
+    "crawl_complete": true,
+    "story_count": 30,
+    "comment_count": 7121,
+    "fetched_item_count": 7151,
+    "fetch_error_count": 0
+  },
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "8 items surfaced | 30/30 HN front-page stories processed | history + run artifact updated",
+  "items": [
+    {
+      "name": "Joy", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/niclas-ahden/joy", "hn_url": "https://news.ycombinator.com/item?id=50698834",
+      "source_story_title": "Roc version 0.1.0, eight years in the making",
+      "summary": "A full-stack Roc web framework inspired by the Elm Architecture.",
+      "why_included": "Joy gives Roc-curious web developers a concrete project to try.",
+      "evidence": "Joy’s creator recommended it to Elm Architecture fans and said it had been working well for daily client work.",
+      "evidence_sources": [{"comment_id":"50702992","comment_url":"https://news.ycombinator.com/item?id=50702992","author":"niclas-ahden","excerpt":"If you're into web apps and The Elm Architecture, then check out https://github.com/niclas-ahden/joy I built Joy so that I could use Roc on a daily basis for client work, and it's been awesome!","kind":"recommendation","context":"author_or_maintainer","parent_comment_id":null}]
+    },
+    {
+      "name": "C3", "category": "Dev Tools & Workflows", "thing_url": "https://c3-lang.org/", "hn_url": "https://news.ycombinator.com/item?id=50671342",
+      "source_story_title": "So, I rewrote my game in C3",
+      "summary": "A C-like systems language praised by a developer building a 3D game engine.",
+      "why_included": "A renderer and game engine make for a more useful firsthand report than a language demo.",
+      "evidence": "A commenter building a renderer and game engine in C3 found it fast and friendlier than Rust or Zig.",
+      "evidence_sources": [{"comment_id":"50694495","comment_url":"https://news.ycombinator.com/item?id=50694495","author":"ricardobeat","excerpt":"I've been writing a 3D renderer and game engine in C3 and having a blast, hopefully it will gain popularity for games. The language is solid, fast, free of traps, and much friendlier than Rust/Zig/etc.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Ketev Fit", "category": "Apps & Side Projects", "thing_url": "https://dahlend.github.io/fit/", "hn_url": "https://news.ycombinator.com/item?id=50693649",
+      "source_story_title": "Claude and I found a dwarf planet candidate",
+      "summary": "A browser tool that fits an orbit from Minor Planet Center–format observations.",
+      "why_included": "It turns a niche astronomy task into something you can try without installing a package.",
+      "evidence": "A commenter suggested trying the linked orbit fitter with MPC-format observations.",
+      "evidence_sources": [{"comment_id":"50694346","comment_url":"https://news.ycombinator.com/item?id=50694346","author":"ddahlen","excerpt":"If you have the observations in the MPC standard format, here is an orbit fitter you may want to try: https://dahlend.github.io/fit/","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Intel Arc B580", "category": "Hardware & Mobile", "thing_url": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html", "hn_url": "https://news.ycombinator.com/item?id=50694304",
+      "source_story_title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "summary": "A desktop GPU with hardware AV1 and HEVC encoding; one Resolve user praised export speed.",
+      "why_included": "The recommendation makes a concrete case for the card outside gaming.",
+      "evidence": "A commenter bought the B580 for DaVinci Resolve and found its HEVC and AV1 exports speedy.",
+      "evidence_sources": [{"comment_id":"50696180","comment_url":"https://news.ycombinator.com/item?id=50696180","author":"teslabox","excerpt":"I bought an Intel Arc B580 earlier this year, for Davinci Resolve. I was looking at used AMD/Nvidia cards, then I realized Intel had a competitive option. It was a much better value. It seems like a solid card, especially if you're not into games. The codecs for exporting to h.265 and AV1 are quite speedy.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50695831"}]
+    },
+    {
+      "name": "Uncovering Hidden TCP Throttling in the Linux Kernel", "category": "Watch & Learn", "thing_url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution", "hn_url": "https://news.ycombinator.com/item?id=50699391",
+      "source_story_title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "summary": "A debugging write-up tracing intermittent slow nginx downloads to Linux kernel behavior.",
+      "why_included": "It walks through how an intermittent production symptom was traced below the application layer.",
+      "evidence": "A commenter praised the write-up, especially how the pieces of the diagnosis fell into place.",
+      "evidence_sources": [{"comment_id":"50710589","comment_url":"https://news.ycombinator.com/item?id=50710589","author":"imrehg","excerpt":"Oh, this was excellent! And such a \"duh! everything falls into place\" with the components that in the end contributed to it.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "BPF Performance Tools", "category": "Watch & Learn", "thing_url": "https://www.brendangregg.com/bpf-performance-tools-book.html", "hn_url": "https://news.ycombinator.com/item?id=50699391",
+      "source_story_title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "summary": "Brendan Gregg’s practical introduction to Linux performance tracing with eBPF and bpftrace.",
+      "why_included": "The book offers a place to learn the tracing tools used in the kernel debugging thread.",
+      "evidence": "A commenter recommended the book as a good introduction to eBPF tools such as bpftrace.",
+      "evidence_sources": [{"comment_id":"50704132","comment_url":"https://news.ycombinator.com/item?id=50704132","author":"whilenot-dev","excerpt":"BPF Performance Tools[1] is a great introduction to eBPF tools (like bpftrace mentioned in TFA).","kind":"recommendation","parent_comment_id":"50703990"}]
+    },
+    {
+      "name": "The Gales of November", "category": "Watch & Learn", "thing_url": "https://wwnorton.com/books/9781324147435", "hn_url": "https://news.ycombinator.com/item?id=50673375",
+      "source_story_title": "Historic Great Lakes Bulker Departs for Boneyard",
+      "summary": "John U. Bacon’s account of the Edmund Fitzgerald sinking and the Great Lakes shipping trade.",
+      "why_included": "It puts the famous wreck in the context of the industry and crews that worked the lakes.",
+      "evidence": "A commenter highly recommended the linked book for readers curious about Great Lakes shipping and the Edmund Fitzgerald.",
+      "evidence_sources": [{"comment_id":"50696699","comment_url":"https://news.ycombinator.com/item?id=50696699","author":"mdswanson","excerpt":"Related...if you want to learn more about Great Lakes shipping and the fate of the Edmund Fitzgerald, I'd highly recommend this recent book: https://a.co/d/0aQYpSaf","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "The Psychology of Human Misjudgment", "category": "Watch & Learn", "thing_url": "https://jamesclear.com/great-speeches/psychology-of-human-misjudgment-by-charlie-munger", "hn_url": "https://news.ycombinator.com/item?id=50694650",
+      "source_story_title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "summary": "A transcript of Charlie Munger’s 1995 talk on incentives and recurring errors in judgment.",
+      "why_included": "The transcript lets readers go straight to Munger’s examples of patterned irrationality.",
+      "evidence": "A commenter suggested this Munger speech as follow-up reading in the discussion of his commencement talk.",
+      "evidence_sources": [{"comment_id":"50695269","comment_url":"https://news.ycombinator.com/item?id=50695269","author":"ayatollah","excerpt":"A favourite of behavioural finance, here's another Munger speech delivered to a Harvard audience:","kind":"recommendation","parent_comment_id":null}]
+    }
+  ]
+}

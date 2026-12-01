@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-01T05:17:18+01:00",
+  "id": "bpf-performance-tools",
+  "last_seen_at": "2026-12-01T05:17:18+01:00",
+  "latest_mention_id": "2026-12-01:bpf-performance-tools:50699391",
+  "mention_ids": [
+    "2026-12-01:bpf-performance-tools:50699391"
+  ],
+  "name": "BPF Performance Tools",
+  "slug": "bpf-performance-tools",
+  "summary": "Brendan Gregg\u2019s practical introduction to Linux performance tracing with eBPF and bpftrace.",
+  "thing_url": "https://www.brendangregg.com/bpf-performance-tools-book.html",
+  "times_seen": 1,
+  "why_included": "The book offers a place to learn the tracing tools used in the kernel debugging thread."
+}
