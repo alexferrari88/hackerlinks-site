@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-02T05:32:39+01:00",
+  "id": "advent-of-puzzles",
+  "last_seen_at": "2026-12-02T05:32:39+01:00",
+  "latest_mention_id": "2026-12-02:advent-of-puzzles:50708657",
+  "mention_ids": [
+    "2026-12-02:advent-of-puzzles:50708657"
+  ],
+  "name": "Advent of Puzzles",
+  "slug": "advent-of-puzzles",
+  "summary": "A December advent calendar of browser-based logic puzzles.",
+  "thing_url": "https://adventofpuzzles.io/",
+  "times_seen": 1,
+  "why_included": "Players had fun on day one and were already comparing individual puzzles."
+}

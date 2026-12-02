@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-02T05:32:39+01:00",
+  "id": "berkshire-hathaway-annual-shareholder-meetings",
+  "last_seen_at": "2026-12-02T05:32:39+01:00",
+  "latest_mention_id": "2026-12-02:berkshire-hathaway-annual-shareholder-meetings:50722317",
+  "mention_ids": [
+    "2026-12-02:berkshire-hathaway-annual-shareholder-meetings:50722317"
+  ],
+  "name": "Berkshire Hathaway Annual Shareholder Meetings",
+  "slug": "berkshire-hathaway-annual-shareholder-meetings",
+  "summary": "Free video recordings of Berkshire\u2019s annual shareholder Q&As with Buffett and Munger.",
+  "thing_url": "https://buffett.cnbc.com/annual-meetings",
+  "times_seen": 1,
+  "why_included": "The original Q&As are a better way to hear Buffett explain his thinking than a collection of maxims."
+}

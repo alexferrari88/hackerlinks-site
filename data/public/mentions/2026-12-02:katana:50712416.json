@@ -1,0 +1,23 @@
+{
+  "evidence": "A Katana user praised the breadth of recent models, the pricing, and the selection for generating images and video.",
+  "evidence_sources": [
+    {
+      "author": "KingOfMyRoom",
+      "comment_id": "50713590",
+      "comment_url": "https://news.ycombinator.com/item?id=50713590",
+      "context": "first_hand_use",
+      "excerpt": "I've used Katana on imgnai (https://kat.imgnai.com/). They offer a pretty wide selection of recent models and run some open-weight models on their own hardware. Their pricing is quite competitive, and they have a particularly good selection of image and video generation models.",
+      "kind": "recommendation",
+      "parent_comment_id": "50713245"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50712416",
+  "id": "2026-12-02:katana:50712416",
+  "is_repeat": false,
+  "issue_id": "2026-12-02",
+  "item_id": "katana",
+  "rank": 6,
+  "seen_at": "2026-12-02T05:32:39+01:00",
+  "source_story_id": "50712416",
+  "source_story_title": "Hetzner Inference API"
+}

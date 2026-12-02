@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-02T05:32:39+01:00",
+  "id": "paddleocr",
+  "last_seen_at": "2026-12-02T05:32:39+01:00",
+  "latest_mention_id": "2026-12-02:paddleocr:50710269",
+  "mention_ids": [
+    "2026-12-02:paddleocr:50710269"
+  ],
+  "name": "PaddleOCR",
+  "slug": "paddleocr",
+  "summary": "An open-source toolkit for extracting text and structure from documents.",
+  "thing_url": "https://github.com/PaddlePaddle/PaddleOCR",
+  "times_seen": 1,
+  "why_included": "The comment gives a concrete local OCR workflow for messy invoices and receipts."
+}

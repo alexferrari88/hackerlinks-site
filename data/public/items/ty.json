@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-02T05:32:39+01:00",
+  "id": "ty",
+  "last_seen_at": "2026-12-02T05:32:39+01:00",
+  "latest_mention_id": "2026-12-02:ty:50717444",
+  "mention_ids": [
+    "2026-12-02:ty:50717444"
+  ],
+  "name": "ty",
+  "slug": "ty",
+  "summary": "Astral\u2019s Python type checker and language server, now at 1.0.",
+  "thing_url": "https://docs.astral.sh/ty/",
+  "times_seen": 1,
+  "why_included": "A user who switched from pylsp during the alpha stuck with ty through 1.0."
+}

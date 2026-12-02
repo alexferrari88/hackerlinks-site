@@ -1,0 +1,30 @@
+{
+  "evidence": "A difit user found Draftmux's interface more natural, and another commenter wanted to try it after spending too many tokens on small wording changes.",
+  "evidence_sources": [
+    {
+      "author": "persedes",
+      "comment_id": "50714714",
+      "comment_url": "https://news.ycombinator.com/item?id=50714714",
+      "excerpt": "This is neat and looks very polished, I've been using difit (local github PR interface) to comment on changes made by claude, but the interface here seems much more natural.",
+      "kind": "comparison",
+      "parent_comment_id": null
+    },
+    {
+      "author": "RobGoretsky",
+      "comment_id": "50718934",
+      "comment_url": "https://news.ycombinator.com/item?id=50718934",
+      "excerpt": "Love the idea behind this! Find myself spending way too many tokens on turns like 'tweak that one concept wherever its found in the doc' - Giving it a shot!",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50713581",
+  "id": "2026-12-02:draftmux:50713581",
+  "is_repeat": false,
+  "issue_id": "2026-12-02",
+  "item_id": "draftmux",
+  "rank": 2,
+  "seen_at": "2026-12-02T05:32:39+01:00",
+  "source_story_id": "50713581",
+  "source_story_title": "Show HN: A GUI for polishing the text your coding agent writes"
+}

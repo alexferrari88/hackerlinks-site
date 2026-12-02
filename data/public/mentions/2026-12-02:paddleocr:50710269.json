@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter put Paddle layout detection in the local OCR pipeline that gave them their best results, alongside Docling and other components.",
+  "evidence_sources": [
+    {
+      "author": "Koffiepoeder",
+      "comment_id": "50711685",
+      "comment_url": "https://news.ycombinator.com/item?id=50711685",
+      "context": "first_hand_use",
+      "excerpt": "For local OCR, after quite some fiddling, for me the best result currently seems to converge on this custom pipeline: 0) some preprocessing steps (contrast/brightness) 1) layout detection by paddle [0] 2) layout detection by granite docling heron [1]",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50710269",
+  "id": "2026-12-02:paddleocr:50710269",
+  "is_repeat": false,
+  "issue_id": "2026-12-02",
+  "item_id": "paddleocr",
+  "rank": 4,
+  "seen_at": "2026-12-02T05:32:39+01:00",
+  "source_story_id": "50710269",
+  "source_story_title": "Clairic and Clairic-flash are now open-weight"
+}

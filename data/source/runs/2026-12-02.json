@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "run_date": "2026-12-02",
+  "generated_at": "2026-12-02T05:32:39+01:00",
+  "summary": "HN recommendations include a Python type checker, a kit for private group apps, and a free archive of Berkshire Hathaway's annual meetings.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "11 items surfaced | 30/30 HN front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-02.json", "sha256": "861619bec1c4a52facb872cc1a626f989cd215e7e0d39d477cce11e98f150603", "bytes": 3743964, "crawl_complete": true, "story_count": 30, "comment_count": 6298, "fetched_item_count": 6328, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "ty", "category": "Dev Tools & Workflows", "thing_url": "https://docs.astral.sh/ty/", "hn_url": "https://news.ycombinator.com/item?id=50717444", "source_story_title": "Ty 1.0: Fast Python type checker and language server",
+      "summary": "Astral’s Python type checker and language server, now at 1.0.",
+      "why_included": "A user who switched from pylsp during the alpha stuck with ty through 1.0.",
+      "evidence": "An alpha user said ty replaced pylsp and became a mainstay; another commenter flagged that Django reverse relations and django-stubs were still unsupported.",
+      "evidence_sources": [
+        {"comment_id":"50718593","comment_url":"https://news.ycombinator.com/item?id=50718593","author":"wilkystyle","excerpt":"I've been using ty since the alpha days. Was so excited to replace pylsp with it, and it's been a mainstay in my arsenal ever since.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null},
+        {"comment_id":"50719605","comment_url":"https://news.ycombinator.com/item?id=50719605","author":"BoumTAC","excerpt":"The real issue is that ty's Django support is still early: reverse relations and django-stubs aren't supported yet, and django-types is already lagging behind Django 6.","kind":"caveat","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Draftmux", "category": "Dev Tools & Workflows", "thing_url": "https://draftmux.raine.dev/", "hn_url": "https://news.ycombinator.com/item?id=50713581", "source_story_title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "summary": "A desktop editor for revising text drafted by coding agents.",
+      "why_included": "It offers a dedicated editing interface for a job developers often do through repeated prompts.",
+      "evidence": "A difit user found Draftmux's interface more natural, and another commenter wanted to try it after spending too many tokens on small wording changes.",
+      "evidence_sources": [
+        {"comment_id":"50714714","comment_url":"https://news.ycombinator.com/item?id=50714714","author":"persedes","excerpt":"This is neat and looks very polished, I've been using difit (local github PR interface) to comment on changes made by claude, but the interface here seems much more natural.","kind":"comparison","parent_comment_id":null},
+        {"comment_id":"50718934","comment_url":"https://news.ycombinator.com/item?id=50718934","author":"RobGoretsky","excerpt":"Love the idea behind this! Find myself spending way too many tokens on turns like 'tweak that one concept wherever its found in the doc' - Giving it a shot!","kind":"recommendation","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Argos", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/p-e-w/argos", "hn_url": "https://news.ycombinator.com/item?id=50704546", "source_story_title": "Philip Emanuel Weidmann has died",
+      "summary": "A GNOME Shell extension that turns script output into panel menus.",
+      "why_included": "It brings a BitBar-style script-to-menu workflow to GNOME.",
+      "evidence": "A commenter singled out Argos as a project they loved and described it as a GNOME Shell reimplementation of BitBar/xBar.",
+      "evidence_sources": [
+        {"comment_id":"50705957","comment_url":"https://news.ycombinator.com/item?id=50705957","author":"xd1936","excerpt":"his Gnome Extension called Argos[1], which was a reimplementation of Bitbar/xBar for Gnome Shell. I really loved it and admired the project.","kind":"recommendation","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "PaddleOCR", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/PaddlePaddle/PaddleOCR", "hn_url": "https://news.ycombinator.com/item?id=50710269", "source_story_title": "Clairic and Clairic-flash are now open-weight",
+      "summary": "An open-source toolkit for extracting text and structure from documents.",
+      "why_included": "The comment gives a concrete local OCR workflow for messy invoices and receipts.",
+      "evidence": "A commenter put Paddle layout detection in the local OCR pipeline that gave them their best results, alongside Docling and other components.",
+      "evidence_sources": [
+        {"comment_id":"50711685","comment_url":"https://news.ycombinator.com/item?id=50711685","author":"Koffiepoeder","excerpt":"For local OCR, after quite some fiddling, for me the best result currently seems to converge on this custom pipeline: 0) some preprocessing steps (contrast/brightness) 1) layout detection by paddle [0] 2) layout detection by granite docling heron [1]","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "AT Protocol Spaces", "category": "Apps & Side Projects", "thing_url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live", "hn_url": "https://news.ycombinator.com/item?id=50719485", "source_story_title": "ATProto's private data protocol is now in beta",
+      "summary": "AT Protocol’s private data layer for apps that share within a group.",
+      "why_included": "An alpha user had already built small apps with friends, a concrete use beyond public social feeds.",
+      "evidence": "An alpha user said Spaces worked well for making simple apps with their friend group.",
+      "evidence_sources": [
+        {"comment_id":"50722009","comment_url":"https://news.ycombinator.com/item?id=50722009","author":"capital_guy","excerpt":"i've been using the spaces alpha with my friends to make simple apps for our friend group and it's been great.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Katana", "category": "AI & Local Models", "thing_url": "https://kat.imgnai.com/", "hn_url": "https://news.ycombinator.com/item?id=50712416", "source_story_title": "Hetzner Inference API",
+      "summary": "An AI inference service with a broad image and video generation catalog.",
+      "why_included": "A user specifically recommended its media-model selection and found pricing competitive.",
+      "evidence": "A Katana user praised the breadth of recent models, the pricing, and the selection for generating images and video.",
+      "evidence_sources": [
+        {"comment_id":"50713590","comment_url":"https://news.ycombinator.com/item?id=50713590","author":"KingOfMyRoom","excerpt":"I've used Katana on imgnai (https://kat.imgnai.com/). They offer a pretty wide selection of recent models and run some open-weight models on their own hardware. Their pricing is quite competitive, and they have a particularly good selection of image and video generation models.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50713245"}
+      ]
+    },
+    {
+      "name": "Panasonic DP-UB820", "category": "Hardware & Mobile", "thing_url": "https://www.panasonic.com/ca/consumer/audio-video/video/blu-ray-players/dp-ub820.html", "hn_url": "https://news.ycombinator.com/item?id=50707866", "source_story_title": "Best Buy putting 4k UHD discs back on store shelves",
+      "summary": "A dedicated 4K Blu-ray player with Dolby Vision support.",
+      "why_included": "It got a firsthand nod from someone comparing it with a PS5 Pro.",
+      "evidence": "A commenter preferred the Panasonic over their PS5 Pro with an LG C3.",
+      "evidence_sources": [
+        {"comment_id":"50709660","comment_url":"https://news.ycombinator.com/item?id=50709660","author":"bhewes","excerpt":"Panasonic UB820 I find much better then my ps5 pro, running LG C3","kind":"comparison","context":"first_hand_use","parent_comment_id":"50709587"}
+      ]
+    },
+    {
+      "name": "Advent of Puzzles", "category": "Games & Experiments", "thing_url": "https://adventofpuzzles.io/", "hn_url": "https://news.ycombinator.com/item?id=50708657", "source_story_title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "summary": "A December advent calendar of browser-based logic puzzles.",
+      "why_included": "Players had fun on day one and were already comparing individual puzzles.",
+      "evidence": "Two players enjoyed the first day; one found the later puzzles briefly stumping but rewarding to solve.",
+      "evidence_sources": [
+        {"comment_id":"50712617","comment_url":"https://news.ycombinator.com/item?id=50712617","author":"frarodfo","excerpt":"Day 1 was really fun. My favourite one was 9/10, which to me felt better/smarter and more satisfying than 10/10","kind":"recommendation","context":"first_hand_use","parent_comment_id":null},
+        {"comment_id":"50709995","comment_url":"https://news.ycombinator.com/item?id=50709995","author":"kamk3","excerpt":"That was fun! A few of the later ones on day 1 kind of stumped me for a minute but it was thrilling to figure it out.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Berkshire Hathaway Annual Shareholder Meetings", "category": "Watch & Learn", "thing_url": "https://buffett.cnbc.com/annual-meetings", "hn_url": "https://news.ycombinator.com/item?id=50722317", "source_story_title": "Warren Buffett has died",
+      "summary": "Free video recordings of Berkshire’s annual shareholder Q&As with Buffett and Munger.",
+      "why_included": "The original Q&As are a better way to hear Buffett explain his thinking than a collection of maxims.",
+      "evidence": "A commenter recommended watching the shareholder meetings as a free education and a way to understand Buffett's reputation.",
+      "evidence_sources": [
+        {"comment_id":"50722657","comment_url":"https://news.ycombinator.com/item?id=50722657","author":"christophilus","excerpt":"To anyone wondering why he’s a legend, if your question is sincere, you can watch the shareholder meetings. One of the best free educations you can get.","kind":"recommendation","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "QI", "category": "Watch & Learn", "thing_url": "https://www.qi.com/qi", "hn_url": "https://news.ycombinator.com/item?id=50715275", "source_story_title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "summary": "A BBC comedy quiz that rewards interesting answers over obvious ones.",
+      "why_included": "The micromorts discussion turned up a specific segment to start with.",
+      "evidence": "A commenter highly recommended QI and pointed readers to its segment on micromorts.",
+      "evidence_sources": [
+        {"comment_id":"50717112","comment_url":"https://news.ycombinator.com/item?id=50717112","author":"buredoranna","excerpt":"If you haven't already found the BBC show QI, I highly recommend it. And here is their bit on micromorts","kind":"recommendation","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Children of Men", "category": "Watch & Learn", "thing_url": "https://www.universalpicturesathome.com/movies/children-of-men", "hn_url": "https://news.ycombinator.com/item?id=50717648", "source_story_title": "Michael Caine has died",
+      "summary": "Alfonso Cuarón’s dystopian thriller about a world where children are no longer born.",
+      "why_included": "Michael Caine’s Jasper was the performance that kept a viewer coming back to the film.",
+      "evidence": "A commenter called the film fantastic and said they had been rewatching clips of Caine's Jasper weekly since revisiting it.",
+      "evidence_sources": [
+        {"comment_id":"50723402","comment_url":"https://news.ycombinator.com/item?id=50723402","author":"nchmy","excerpt":"I rewatched Children of Men a couple months ago, and have been rewatching these clips of Caine's character Jasper weekly since then. Fantastic movie, and he played that part so well","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}
+      ]
+    }
+  ]
+}

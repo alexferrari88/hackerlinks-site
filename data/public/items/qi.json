@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-02T05:32:39+01:00",
+  "id": "qi",
+  "last_seen_at": "2026-12-02T05:32:39+01:00",
+  "latest_mention_id": "2026-12-02:qi:50715275",
+  "mention_ids": [
+    "2026-12-02:qi:50715275"
+  ],
+  "name": "QI",
+  "slug": "qi",
+  "summary": "A BBC comedy quiz that rewards interesting answers over obvious ones.",
+  "thing_url": "https://www.qi.com/qi",
+  "times_seen": 1,
+  "why_included": "The micromorts discussion turned up a specific segment to start with."
+}

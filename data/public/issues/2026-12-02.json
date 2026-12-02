@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T05:32:39+01:00",
+  "headline": "11 interesting things surfaced from HN on 2026-12-02",
+  "id": "2026-12-02",
+  "mention_ids": [
+    "2026-12-02:ty:50717444",
+    "2026-12-02:draftmux:50713581",
+    "2026-12-02:argos:50704546",
+    "2026-12-02:paddleocr:50710269",
+    "2026-12-02:at-protocol-spaces:50719485",
+    "2026-12-02:katana:50712416",
+    "2026-12-02:panasonic-dp-ub820:50707866",
+    "2026-12-02:advent-of-puzzles:50708657",
+    "2026-12-02:berkshire-hathaway-annual-shareholder-meetings:50722317",
+    "2026-12-02:qi:50715275",
+    "2026-12-02:children-of-men:50717648"
+  ],
+  "summary": {
+    "items_surfaced": 11,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

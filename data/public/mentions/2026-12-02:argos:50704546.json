@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter singled out Argos as a project they loved and described it as a GNOME Shell reimplementation of BitBar/xBar.",
+  "evidence_sources": [
+    {
+      "author": "xd1936",
+      "comment_id": "50705957",
+      "comment_url": "https://news.ycombinator.com/item?id=50705957",
+      "excerpt": "his Gnome Extension called Argos[1], which was a reimplementation of Bitbar/xBar for Gnome Shell. I really loved it and admired the project.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50704546",
+  "id": "2026-12-02:argos:50704546",
+  "is_repeat": false,
+  "issue_id": "2026-12-02",
+  "item_id": "argos",
+  "rank": 3,
+  "seen_at": "2026-12-02T05:32:39+01:00",
+  "source_story_id": "50704546",
+  "source_story_title": "Philip Emanuel Weidmann has died"
+}

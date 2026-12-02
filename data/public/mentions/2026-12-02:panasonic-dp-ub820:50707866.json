@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter preferred the Panasonic over their PS5 Pro with an LG C3.",
+  "evidence_sources": [
+    {
+      "author": "bhewes",
+      "comment_id": "50709660",
+      "comment_url": "https://news.ycombinator.com/item?id=50709660",
+      "context": "first_hand_use",
+      "excerpt": "Panasonic UB820 I find much better then my ps5 pro, running LG C3",
+      "kind": "comparison",
+      "parent_comment_id": "50709587"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50707866",
+  "id": "2026-12-02:panasonic-dp-ub820:50707866",
+  "is_repeat": false,
+  "issue_id": "2026-12-02",
+  "item_id": "panasonic-dp-ub820",
+  "rank": 7,
+  "seen_at": "2026-12-02T05:32:39+01:00",
+  "source_story_id": "50707866",
+  "source_story_title": "Best Buy putting 4k UHD discs back on store shelves"
+}

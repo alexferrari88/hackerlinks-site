@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-02T05:32:39+01:00",
+  "id": "draftmux",
+  "last_seen_at": "2026-12-02T05:32:39+01:00",
+  "latest_mention_id": "2026-12-02:draftmux:50713581",
+  "mention_ids": [
+    "2026-12-02:draftmux:50713581"
+  ],
+  "name": "Draftmux",
+  "slug": "draftmux",
+  "summary": "A desktop editor for revising text drafted by coding agents.",
+  "thing_url": "https://draftmux.raine.dev/",
+  "times_seen": 1,
+  "why_included": "It offers a dedicated editing interface for a job developers often do through repeated prompts."
+}

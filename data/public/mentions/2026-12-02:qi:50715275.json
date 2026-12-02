@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter highly recommended QI and pointed readers to its segment on micromorts.",
+  "evidence_sources": [
+    {
+      "author": "buredoranna",
+      "comment_id": "50717112",
+      "comment_url": "https://news.ycombinator.com/item?id=50717112",
+      "excerpt": "If you haven't already found the BBC show QI, I highly recommend it. And here is their bit on micromorts",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50715275",
+  "id": "2026-12-02:qi:50715275",
+  "is_repeat": false,
+  "issue_id": "2026-12-02",
+  "item_id": "qi",
+  "rank": 10,
+  "seen_at": "2026-12-02T05:32:39+01:00",
+  "source_story_id": "50715275",
+  "source_story_title": "Micromorts \u2013 visualizing your chances of dying doing everyday activities"
+}

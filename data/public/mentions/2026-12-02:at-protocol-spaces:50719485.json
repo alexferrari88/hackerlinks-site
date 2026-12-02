@@ -1,0 +1,23 @@
+{
+  "evidence": "An alpha user said Spaces worked well for making simple apps with their friend group.",
+  "evidence_sources": [
+    {
+      "author": "capital_guy",
+      "comment_id": "50722009",
+      "comment_url": "https://news.ycombinator.com/item?id=50722009",
+      "context": "first_hand_use",
+      "excerpt": "i've been using the spaces alpha with my friends to make simple apps for our friend group and it's been great.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50719485",
+  "id": "2026-12-02:at-protocol-spaces:50719485",
+  "is_repeat": false,
+  "issue_id": "2026-12-02",
+  "item_id": "at-protocol-spaces",
+  "rank": 5,
+  "seen_at": "2026-12-02T05:32:39+01:00",
+  "source_story_id": "50719485",
+  "source_story_title": "ATProto's private data protocol is now in beta"
+}

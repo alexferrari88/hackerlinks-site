@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-02T05:32:39+01:00",
+  "id": "at-protocol-spaces",
+  "last_seen_at": "2026-12-02T05:32:39+01:00",
+  "latest_mention_id": "2026-12-02:at-protocol-spaces:50719485",
+  "mention_ids": [
+    "2026-12-02:at-protocol-spaces:50719485"
+  ],
+  "name": "AT Protocol Spaces",
+  "slug": "at-protocol-spaces",
+  "summary": "AT Protocol\u2019s private data layer for apps that share within a group.",
+  "thing_url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+  "times_seen": 1,
+  "why_included": "An alpha user had already built small apps with friends, a concrete use beyond public social feeds."
+}

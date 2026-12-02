@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-02T05:32:39+01:00",
+  "id": "argos",
+  "last_seen_at": "2026-12-02T05:32:39+01:00",
+  "latest_mention_id": "2026-12-02:argos:50704546",
+  "mention_ids": [
+    "2026-12-02:argos:50704546"
+  ],
+  "name": "Argos",
+  "slug": "argos",
+  "summary": "A GNOME Shell extension that turns script output into panel menus.",
+  "thing_url": "https://github.com/p-e-w/argos",
+  "times_seen": 1,
+  "why_included": "It brings a BitBar-style script-to-menu workflow to GNOME."
+}

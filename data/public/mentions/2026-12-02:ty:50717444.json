@@ -1,0 +1,31 @@
+{
+  "evidence": "An alpha user said ty replaced pylsp and became a mainstay; another commenter flagged that Django reverse relations and django-stubs were still unsupported.",
+  "evidence_sources": [
+    {
+      "author": "wilkystyle",
+      "comment_id": "50718593",
+      "comment_url": "https://news.ycombinator.com/item?id=50718593",
+      "context": "first_hand_use",
+      "excerpt": "I've been using ty since the alpha days. Was so excited to replace pylsp with it, and it's been a mainstay in my arsenal ever since.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "BoumTAC",
+      "comment_id": "50719605",
+      "comment_url": "https://news.ycombinator.com/item?id=50719605",
+      "excerpt": "The real issue is that ty's Django support is still early: reverse relations and django-stubs aren't supported yet, and django-types is already lagging behind Django 6.",
+      "kind": "caveat",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50717444",
+  "id": "2026-12-02:ty:50717444",
+  "is_repeat": false,
+  "issue_id": "2026-12-02",
+  "item_id": "ty",
+  "rank": 1,
+  "seen_at": "2026-12-02T05:32:39+01:00",
+  "source_story_id": "50717444",
+  "source_story_title": "Ty 1.0: Fast Python type checker and language server"
+}

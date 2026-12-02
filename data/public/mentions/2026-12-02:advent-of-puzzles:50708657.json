@@ -1,0 +1,32 @@
+{
+  "evidence": "Two players enjoyed the first day; one found the later puzzles briefly stumping but rewarding to solve.",
+  "evidence_sources": [
+    {
+      "author": "frarodfo",
+      "comment_id": "50712617",
+      "comment_url": "https://news.ycombinator.com/item?id=50712617",
+      "context": "first_hand_use",
+      "excerpt": "Day 1 was really fun. My favourite one was 9/10, which to me felt better/smarter and more satisfying than 10/10",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "kamk3",
+      "comment_id": "50709995",
+      "comment_url": "https://news.ycombinator.com/item?id=50709995",
+      "context": "first_hand_use",
+      "excerpt": "That was fun! A few of the later ones on day 1 kind of stumped me for a minute but it was thrilling to figure it out.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50708657",
+  "id": "2026-12-02:advent-of-puzzles:50708657",
+  "is_repeat": false,
+  "issue_id": "2026-12-02",
+  "item_id": "advent-of-puzzles",
+  "rank": 8,
+  "seen_at": "2026-12-02T05:32:39+01:00",
+  "source_story_id": "50708657",
+  "source_story_title": "Advent of Puzzles \u2013 An advent calendar with 25 logic puzzles"
+}
