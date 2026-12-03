@@ -1,0 +1,32 @@
+{
+  "evidence": "One commenter called TinyGo their favorite way to program Raspberry Pi Picos but found maps slow; another uses its WebAssembly target to run Go services on Cloudflare Workers.",
+  "evidence_sources": [
+    {
+      "author": "shit_game",
+      "comment_id": "50725991",
+      "comment_url": "https://news.ycombinator.com/item?id=50725991",
+      "context": "first_hand_use",
+      "excerpt": "TinyGo has been my favorite means of using my Raspi Picos so far. My only gripe so far is that maps are nigh unusable due to their slowness, but this is generally simple enough to work around (at the expense of performance).",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "ghoul2",
+      "comment_id": "50727589",
+      "comment_url": "https://news.ycombinator.com/item?id=50727589",
+      "context": "first_hand_use",
+      "excerpt": "I love tinygo - these days mainly to be able to 'dual serve' my go services as cloudflare workers via the tinygo wasm target. works beautifully.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50724771",
+  "id": "2026-12-03:tinygo:50724771",
+  "is_repeat": false,
+  "issue_id": "2026-12-03",
+  "item_id": "tinygo",
+  "rank": 1,
+  "seen_at": "2026-12-03T05:18:08+01:00",
+  "source_story_id": "50724771",
+  "source_story_title": "TinyGo 0.45.0"
+}

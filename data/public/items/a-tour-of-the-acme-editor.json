@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-03T05:18:08+01:00",
+  "id": "a-tour-of-the-acme-editor",
+  "last_seen_at": "2026-12-03T05:18:08+01:00",
+  "latest_mention_id": "2026-12-03:a-tour-of-the-acme-editor:50733624",
+  "mention_ids": [
+    "2026-12-03:a-tour-of-the-acme-editor:50733624"
+  ],
+  "name": "A Tour of the Acme Editor",
+  "slug": "a-tour-of-the-acme-editor",
+  "summary": "Russ Cox\u2019s video tour of the Plan 9 editor that treats text as an interface.",
+  "thing_url": "https://research.swtch.com/acme",
+  "times_seen": 1,
+  "why_included": "The Zig discussion pointed to a hands-on tour of a genuinely different editing model."
+}

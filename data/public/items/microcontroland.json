@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-03T05:18:08+01:00",
+  "id": "microcontroland",
+  "last_seen_at": "2026-12-03T05:18:08+01:00",
+  "latest_mention_id": "2026-12-03:microcontroland:50721509",
+  "mention_ids": [
+    "2026-12-03:microcontroland:50721509"
+  ],
+  "name": "Microcontr\u00f4land",
+  "slug": "microcontroland",
+  "summary": "A fictional country that runs on seven ESP32 boards and publishes its own newspaper.",
+  "thing_url": "https://www.microcontroland.org/en/projet.html",
+  "times_seen": 1,
+  "why_included": "The project makes an unusually tangible demo of a distributed simulation."
+}

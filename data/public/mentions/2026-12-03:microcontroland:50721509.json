@@ -1,0 +1,22 @@
+{
+  "evidence": "A microcontroller hobbyist loved the project and compared the appeal of building little worlds on real hardware to building a ship in a bottle.",
+  "evidence_sources": [
+    {
+      "author": "Schlagbohrer",
+      "comment_id": "50726479",
+      "comment_url": "https://news.ycombinator.com/item?id=50726479",
+      "excerpt": "I love how insane this is. As someone who loves microcontrollers because programming them is like building a ship in a bottle, I get why this is fun to do with real hardware.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50721509",
+  "id": "2026-12-03:microcontroland:50721509",
+  "is_repeat": false,
+  "issue_id": "2026-12-03",
+  "item_id": "microcontroland",
+  "rank": 5,
+  "seen_at": "2026-12-03T05:18:08+01:00",
+  "source_story_id": "50721509",
+  "source_story_title": "Microcontr\u00f4land: A fictional country simulated by 7 ESP32 microcontrollers"
+}

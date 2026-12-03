@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-03T05:18:08+01:00",
+  "id": "droid-sans-mono",
+  "last_seen_at": "2026-12-03T05:18:08+01:00",
+  "latest_mention_id": "2026-12-03:droid-sans-mono:50724381",
+  "mention_ids": [
+    "2026-12-03:droid-sans-mono:50724381"
+  ],
+  "name": "Droid Sans Mono",
+  "slug": "droid-sans-mono",
+  "summary": "A fixed-width sans-serif font originally designed for Android screens.",
+  "thing_url": "https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/data/fonts/DroidSansMono.ttf",
+  "times_seen": 1,
+  "why_included": "The OpenMono discussion turned up an older font that a reader still uses everywhere."
+}

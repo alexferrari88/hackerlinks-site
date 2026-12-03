@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-03T05:18:08+01:00",
+  "id": "tinygo",
+  "last_seen_at": "2026-12-03T05:18:08+01:00",
+  "latest_mention_id": "2026-12-03:tinygo:50724771",
+  "mention_ids": [
+    "2026-12-03:tinygo:50724771"
+  ],
+  "name": "TinyGo",
+  "slug": "tinygo",
+  "summary": "A Go compiler for microcontrollers and WebAssembly, from Raspberry Pi Pico to Cloudflare Workers.",
+  "thing_url": "https://tinygo.org/",
+  "times_seen": 1,
+  "why_included": "Two users put the compiler to work on very different targets."
+}

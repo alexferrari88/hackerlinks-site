@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-03T05:18:08+01:00",
+  "id": "the-art-of-stealing",
+  "last_seen_at": "2026-12-03T05:18:08+01:00",
+  "latest_mention_id": "2026-12-03:the-art-of-stealing:50694060",
+  "mention_ids": [
+    "2026-12-03:the-art-of-stealing:50694060"
+  ],
+  "name": "The Art of Stealing",
+  "slug": "the-art-of-stealing",
+  "summary": "An illustrated NRC longread tracing seven masterpieces stolen from Rotterdam\u2019s Kunsthal.",
+  "thing_url": "https://www.nrc.nl/kunsthal-en/",
+  "times_seen": 1,
+  "why_included": "It tells the story of a theft where the paintings\u2019 fame made them hard to sell."
+}

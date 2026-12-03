@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "run_date": "2026-12-03",
+  "generated_at": "2026-12-03T05:18:08+01:00",
+  "summary": "HN commenters recommend a Go compiler for small devices, a fictional country running on microcontrollers, and a Plan 9 editor tour.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "10 items surfaced | 30/30 HN front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-03.json", "sha256": "dee8612a000b5e0b803c131d6d3c7ce8ebedeeba4b6eb356d8d103d98dc96b86", "bytes": 4322837, "crawl_complete": true, "story_count": 30, "comment_count": 6540, "fetched_item_count": 6570, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "TinyGo", "category": "Dev Tools & Workflows", "thing_url": "https://tinygo.org/", "hn_url": "https://news.ycombinator.com/item?id=50724771", "source_story_title": "TinyGo 0.45.0",
+      "summary": "A Go compiler for microcontrollers and WebAssembly, from Raspberry Pi Pico to Cloudflare Workers.",
+      "why_included": "Two users put the compiler to work on very different targets.",
+      "evidence": "One commenter called TinyGo their favorite way to program Raspberry Pi Picos but found maps slow; another uses its WebAssembly target to run Go services on Cloudflare Workers.",
+      "evidence_sources": [
+        {"comment_id":"50725991","comment_url":"https://news.ycombinator.com/item?id=50725991","author":"shit_game","excerpt":"TinyGo has been my favorite means of using my Raspi Picos so far. My only gripe so far is that maps are nigh unusable due to their slowness, but this is generally simple enough to work around (at the expense of performance).","kind":"recommendation","context":"first_hand_use","parent_comment_id":null},
+        {"comment_id":"50727589","comment_url":"https://news.ycombinator.com/item?id=50727589","author":"ghoul2","excerpt":"I love tinygo - these days mainly to be able to 'dual serve' my go services as cloudflare workers via the tinygo wasm target. works beautifully.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Diagram Design", "category": "Dev Tools & Workflows", "thing_url": "https://diagramdesign.dev/", "hn_url": "https://news.ycombinator.com/item?id=50724017", "source_story_title": "Code-driven AI illustrations are more useful than images from image models",
+      "summary": "A coding-agent skill for drawing editable diagrams in HTML and SVG.",
+      "why_included": "A user found a practical application: illustrating code changes.",
+      "evidence": "A commenter used the skill to make SVG diagrams of code changes and found it worked well after giving it a profile to follow.",
+      "evidence_sources": [{"comment_id":"50729470","comment_url":"https://news.ycombinator.com/item?id=50729470","author":"james2doyle","excerpt":"I used https://diagramdesign.dev/ to make SVG diagrams of changes. It works well once you craft a profile that it can follow","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Droid Sans Mono", "category": "Dev Tools & Workflows", "thing_url": "https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/data/fonts/DroidSansMono.ttf", "hn_url": "https://news.ycombinator.com/item?id=50724381", "source_story_title": "OpenMono: The open-source mono font",
+      "summary": "A fixed-width sans-serif font originally designed for Android screens.",
+      "why_included": "The OpenMono discussion turned up an older font that a reader still uses everywhere.",
+      "evidence": "A commenter recommended Droid Sans Mono and said they use it for everything they have to look at themselves.",
+      "evidence_sources": [{"comment_id":"50728050","comment_url":"https://news.ycombinator.com/item?id=50728050","author":"edg5000","excerpt":"I'm a big Droid Sans Mono fan. Check it out. I use it for absolutely everything that I have to look at myself.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "WG Tunnel", "category": "Privacy & Networking", "thing_url": "https://wgtunnel.com/", "hn_url": "https://news.ycombinator.com/item?id=50736464", "source_story_title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "summary": "A WireGuard client that can connect automatically when you leave Wi-Fi.",
+      "why_included": "It replaced a user's Tasker workaround for automatic VPN connections.",
+      "evidence": "A longtime user praised its features and polish, said they switched for off-Wi-Fi autoconnect, and noted they couldn't vouch for its trustworthiness.",
+      "evidence_sources": [{"comment_id":"50740219","comment_url":"https://news.ycombinator.com/item?id=50740219","author":"gh02t","excerpt":"I've been using WG Tunnel, it's got a lot more features and polish. I wanted a way to autoconnect off wifi and found it after I gave up on kludging Tasker to do it. I can't vouch for how trustworthy it is but seems legit to me after using it for quite a while now.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50738434"}]
+    },
+    {
+      "name": "Microcontrôland", "category": "Apps & Side Projects", "thing_url": "https://www.microcontroland.org/en/projet.html", "hn_url": "https://news.ycombinator.com/item?id=50721509", "source_story_title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+      "summary": "A fictional country that runs on seven ESP32 boards and publishes its own newspaper.",
+      "why_included": "The project makes an unusually tangible demo of a distributed simulation.",
+      "evidence": "A microcontroller hobbyist loved the project and compared the appeal of building little worlds on real hardware to building a ship in a bottle.",
+      "evidence_sources": [{"comment_id":"50726479","comment_url":"https://news.ycombinator.com/item?id=50726479","author":"Schlagbohrer","excerpt":"I love how insane this is. As someone who loves microcontrollers because programming them is like building a ship in a bottle, I get why this is fun to do with real hardware.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Kanly", "category": "Apps & Side Projects", "thing_url": "https://p.migdal.pl/kanly/", "hn_url": "https://news.ycombinator.com/item?id=50690132", "source_story_title": "Show HN: Learn Japanese kanji by understanding their parts",
+      "summary": "A browser app that teaches Japanese kanji by breaking them into reusable parts.",
+      "why_included": "A beginner found the learning progression appealing even where an explanation was missing.",
+      "evidence": "A beginner liked the progression and presentation but got lost when a component changed shape without an explanation.",
+      "evidence_sources": [{"comment_id":"50725265","comment_url":"https://news.ycombinator.com/item?id=50725265","author":"jkahrs595","excerpt":"Then it transformed into the T shaped symbol and said it was \"person\", with no explanation for why/how that was possible. Is this just a style choice of how it's written? Something else? Either way, without an explanation, I felt a bit lost. I love the progression and presentation though, nice job.","kind":"recommendation","context":"evaluated","parent_comment_id":null}]
+    },
+    {
+      "name": "Gully Cricket", "category": "Apps & Side Projects", "thing_url": "https://varun.ca/gully-cricket/", "hn_url": "https://news.ycombinator.com/item?id=50693207", "source_story_title": "Show HN: Gully Cricket",
+      "summary": "A browser cricket game where you chase a target in five overs.",
+      "why_included": "A bite-size sports game earned an enthusiastic response and a suggestion for a new pitch.",
+      "evidence": "A commenter loved Gully Cricket and asked for a backyard level alongside the park.",
+      "evidence_sources": [{"comment_id":"50725953","comment_url":"https://news.ycombinator.com/item?id=50725953","author":"King-Aaron","excerpt":"I really love this. Needs a backyard cricket level to go along with the park one","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "A Tour of the Acme Editor", "category": "Watch & Learn", "thing_url": "https://research.swtch.com/acme", "hn_url": "https://news.ycombinator.com/item?id=50733624", "source_story_title": "Zig gets improved float parser/formatter",
+      "summary": "Russ Cox’s video tour of the Plan 9 editor that treats text as an interface.",
+      "why_included": "The Zig discussion pointed to a hands-on tour of a genuinely different editing model.",
+      "evidence": "A commenter who credited Cox with inspiring them to get into programming recommended his Acme tour.",
+      "evidence_sources": [{"comment_id":"50734884","comment_url":"https://news.ycombinator.com/item?id=50734884","author":"karlmcguire","excerpt":"Russ Cox inspired me 10+ years ago to get into programming (and Go). I'm glad he's still making breakthroughs. If you haven't already, check out his tour of the Acme editor:","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Painting 1990s anime scenes in Python", "category": "Watch & Learn", "thing_url": "https://www.fofr.ai/greenhouse-after-the-typhoon", "hn_url": "https://news.ycombinator.com/item?id=50724017", "source_story_title": "Code-driven AI illustrations are more useful than images from image models",
+      "summary": "A walkthrough of rendering ’90s anime backgrounds in Python without an image model.",
+      "why_included": "It shows how far code-driven illustration can go beyond charts and diagrams.",
+      "evidence": "A commenter singled out the walkthrough as worth a look in a discussion about the aesthetics of code-driven illustrations.",
+      "evidence_sources": [{"comment_id":"50730461","comment_url":"https://news.ycombinator.com/item?id=50730461","author":"andai","excerpt":"I think most people missed this post, it's definitely worth a look: Painting 1990s anime scenes in Python","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "The Art of Stealing", "category": "Watch & Learn", "thing_url": "https://www.nrc.nl/kunsthal-en/", "hn_url": "https://news.ycombinator.com/item?id=50694060", "source_story_title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+      "summary": "An illustrated NRC longread tracing seven masterpieces stolen from Rotterdam’s Kunsthal.",
+      "why_included": "It tells the story of a theft where the paintings’ fame made them hard to sell.",
+      "evidence": "A commenter recommended the longread while discussing why stolen, widely known art is hard to sell.",
+      "evidence_sources": [{"comment_id":"50727369","comment_url":"https://news.ycombinator.com/item?id=50727369","author":"rpigab","excerpt":"It's mostly unsellable, and this is why we lost a Picasso, a Gauguin, a Matisse, two Monets, a Meijer de Haan and a Freud which were thrown in a fire by a mother who thought this was a good idea because if the paintings were found, her son would go to jail. Worth reading: \"The art of stealing\"","kind":"recommendation","parent_comment_id":null}]
+    }
+  ]
+}

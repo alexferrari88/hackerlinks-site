@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T05:18:08+01:00",
+  "headline": "10 interesting things surfaced from HN on 2026-12-03",
+  "id": "2026-12-03",
+  "mention_ids": [
+    "2026-12-03:tinygo:50724771",
+    "2026-12-03:diagram-design:50724017",
+    "2026-12-03:droid-sans-mono:50724381",
+    "2026-12-03:wg-tunnel:50736464",
+    "2026-12-03:microcontroland:50721509",
+    "2026-12-03:kanly:50690132",
+    "2026-12-03:gully-cricket:50693207",
+    "2026-12-03:a-tour-of-the-acme-editor:50733624",
+    "2026-12-03:painting-1990s-anime-scenes-in-python:50724017",
+    "2026-12-03:the-art-of-stealing:50694060"
+  ],
+  "summary": {
+    "items_surfaced": 10,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "A longtime user praised its features and polish, said they switched for off-Wi-Fi autoconnect, and noted they couldn't vouch for its trustworthiness.",
+  "evidence_sources": [
+    {
+      "author": "gh02t",
+      "comment_id": "50740219",
+      "comment_url": "https://news.ycombinator.com/item?id=50740219",
+      "context": "first_hand_use",
+      "excerpt": "I've been using WG Tunnel, it's got a lot more features and polish. I wanted a way to autoconnect off wifi and found it after I gave up on kludging Tasker to do it. I can't vouch for how trustworthy it is but seems legit to me after using it for quite a while now.",
+      "kind": "recommendation",
+      "parent_comment_id": "50738434"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50736464",
+  "id": "2026-12-03:wg-tunnel:50736464",
+  "is_repeat": false,
+  "issue_id": "2026-12-03",
+  "item_id": "wg-tunnel",
+  "rank": 4,
+  "seen_at": "2026-12-03T05:18:08+01:00",
+  "source_story_id": "50736464",
+  "source_story_title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
+}

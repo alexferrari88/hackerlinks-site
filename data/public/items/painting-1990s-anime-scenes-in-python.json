@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-03T05:18:08+01:00",
+  "id": "painting-1990s-anime-scenes-in-python",
+  "last_seen_at": "2026-12-03T05:18:08+01:00",
+  "latest_mention_id": "2026-12-03:painting-1990s-anime-scenes-in-python:50724017",
+  "mention_ids": [
+    "2026-12-03:painting-1990s-anime-scenes-in-python:50724017"
+  ],
+  "name": "Painting 1990s anime scenes in Python",
+  "slug": "painting-1990s-anime-scenes-in-python",
+  "summary": "A walkthrough of rendering \u201990s anime backgrounds in Python without an image model.",
+  "thing_url": "https://www.fofr.ai/greenhouse-after-the-typhoon",
+  "times_seen": 1,
+  "why_included": "It shows how far code-driven illustration can go beyond charts and diagrams."
+}

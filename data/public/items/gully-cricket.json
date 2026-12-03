@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-03T05:18:08+01:00",
+  "id": "gully-cricket",
+  "last_seen_at": "2026-12-03T05:18:08+01:00",
+  "latest_mention_id": "2026-12-03:gully-cricket:50693207",
+  "mention_ids": [
+    "2026-12-03:gully-cricket:50693207"
+  ],
+  "name": "Gully Cricket",
+  "slug": "gully-cricket",
+  "summary": "A browser cricket game where you chase a target in five overs.",
+  "thing_url": "https://varun.ca/gully-cricket/",
+  "times_seen": 1,
+  "why_included": "A bite-size sports game earned an enthusiastic response and a suggestion for a new pitch."
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-03T05:18:08+01:00",
+  "id": "wg-tunnel",
+  "last_seen_at": "2026-12-03T05:18:08+01:00",
+  "latest_mention_id": "2026-12-03:wg-tunnel:50736464",
+  "mention_ids": [
+    "2026-12-03:wg-tunnel:50736464"
+  ],
+  "name": "WG Tunnel",
+  "slug": "wg-tunnel",
+  "summary": "A WireGuard client that can connect automatically when you leave Wi-Fi.",
+  "thing_url": "https://wgtunnel.com/",
+  "times_seen": 1,
+  "why_included": "It replaced a user's Tasker workaround for automatic VPN connections."
+}

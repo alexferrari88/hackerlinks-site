@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter used the skill to make SVG diagrams of code changes and found it worked well after giving it a profile to follow.",
+  "evidence_sources": [
+    {
+      "author": "james2doyle",
+      "comment_id": "50729470",
+      "comment_url": "https://news.ycombinator.com/item?id=50729470",
+      "context": "first_hand_use",
+      "excerpt": "I used https://diagramdesign.dev/ to make SVG diagrams of changes. It works well once you craft a profile that it can follow",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50724017",
+  "id": "2026-12-03:diagram-design:50724017",
+  "is_repeat": false,
+  "issue_id": "2026-12-03",
+  "item_id": "diagram-design",
+  "rank": 2,
+  "seen_at": "2026-12-03T05:18:08+01:00",
+  "source_story_id": "50724017",
+  "source_story_title": "Code-driven AI illustrations are more useful than images from image models"
+}

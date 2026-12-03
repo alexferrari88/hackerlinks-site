@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-03T05:18:08+01:00",
+  "id": "diagram-design",
+  "last_seen_at": "2026-12-03T05:18:08+01:00",
+  "latest_mention_id": "2026-12-03:diagram-design:50724017",
+  "mention_ids": [
+    "2026-12-03:diagram-design:50724017"
+  ],
+  "name": "Diagram Design",
+  "slug": "diagram-design",
+  "summary": "A coding-agent skill for drawing editable diagrams in HTML and SVG.",
+  "thing_url": "https://diagramdesign.dev/",
+  "times_seen": 1,
+  "why_included": "A user found a practical application: illustrating code changes."
+}

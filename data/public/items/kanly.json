@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-03T05:18:08+01:00",
+  "id": "kanly",
+  "last_seen_at": "2026-12-03T05:18:08+01:00",
+  "latest_mention_id": "2026-12-03:kanly:50690132",
+  "mention_ids": [
+    "2026-12-03:kanly:50690132"
+  ],
+  "name": "Kanly",
+  "slug": "kanly",
+  "summary": "A browser app that teaches Japanese kanji by breaking them into reusable parts.",
+  "thing_url": "https://p.migdal.pl/kanly/",
+  "times_seen": 1,
+  "why_included": "A beginner found the learning progression appealing even where an explanation was missing."
+}

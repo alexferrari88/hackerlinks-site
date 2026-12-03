@@ -1,0 +1,23 @@
+{
+  "evidence": "A beginner liked the progression and presentation but got lost when a component changed shape without an explanation.",
+  "evidence_sources": [
+    {
+      "author": "jkahrs595",
+      "comment_id": "50725265",
+      "comment_url": "https://news.ycombinator.com/item?id=50725265",
+      "context": "evaluated",
+      "excerpt": "Then it transformed into the T shaped symbol and said it was \"person\", with no explanation for why/how that was possible. Is this just a style choice of how it's written? Something else? Either way, without an explanation, I felt a bit lost. I love the progression and presentation though, nice job.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50690132",
+  "id": "2026-12-03:kanly:50690132",
+  "is_repeat": false,
+  "issue_id": "2026-12-03",
+  "item_id": "kanly",
+  "rank": 6,
+  "seen_at": "2026-12-03T05:18:08+01:00",
+  "source_story_id": "50690132",
+  "source_story_title": "Show HN: Learn Japanese kanji by understanding their parts"
+}

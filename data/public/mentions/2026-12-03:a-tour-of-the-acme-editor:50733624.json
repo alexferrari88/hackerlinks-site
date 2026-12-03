@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter who credited Cox with inspiring them to get into programming recommended his Acme tour.",
+  "evidence_sources": [
+    {
+      "author": "karlmcguire",
+      "comment_id": "50734884",
+      "comment_url": "https://news.ycombinator.com/item?id=50734884",
+      "excerpt": "Russ Cox inspired me 10+ years ago to get into programming (and Go). I'm glad he's still making breakthroughs. If you haven't already, check out his tour of the Acme editor:",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50733624",
+  "id": "2026-12-03:a-tour-of-the-acme-editor:50733624",
+  "is_repeat": false,
+  "issue_id": "2026-12-03",
+  "item_id": "a-tour-of-the-acme-editor",
+  "rank": 8,
+  "seen_at": "2026-12-03T05:18:08+01:00",
+  "source_story_id": "50733624",
+  "source_story_title": "Zig gets improved float parser/formatter"
+}

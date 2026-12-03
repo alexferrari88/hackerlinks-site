@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter recommended Droid Sans Mono and said they use it for everything they have to look at themselves.",
+  "evidence_sources": [
+    {
+      "author": "edg5000",
+      "comment_id": "50728050",
+      "comment_url": "https://news.ycombinator.com/item?id=50728050",
+      "context": "first_hand_use",
+      "excerpt": "I'm a big Droid Sans Mono fan. Check it out. I use it for absolutely everything that I have to look at myself.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50724381",
+  "id": "2026-12-03:droid-sans-mono:50724381",
+  "is_repeat": false,
+  "issue_id": "2026-12-03",
+  "item_id": "droid-sans-mono",
+  "rank": 3,
+  "seen_at": "2026-12-03T05:18:08+01:00",
+  "source_story_id": "50724381",
+  "source_story_title": "OpenMono: The open-source mono font"
+}
