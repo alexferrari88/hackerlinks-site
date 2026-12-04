@@ -1,0 +1,22 @@
+{
+  "evidence": "The Show HN submitter praised Guitar Pro while criticizing the rest of the tab-writing software they considered.",
+  "evidence_sources": [
+    {
+      "author": "mgechev",
+      "comment_id": "50738569",
+      "comment_url": "https://news.ycombinator.com/item?id=50738569",
+      "excerpt": "I was also surprised how bad tab writing software was (except Guitar Pro which is great), so I created my own.",
+      "kind": "recommendation",
+      "parent_comment_id": "50738453"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50735795",
+  "id": "2026-12-04:guitar-pro:50735795",
+  "is_repeat": false,
+  "issue_id": "2026-12-04",
+  "item_id": "guitar-pro",
+  "rank": 5,
+  "seen_at": "2026-12-04T05:17:31+01:00",
+  "source_story_id": "50735795",
+  "source_story_title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs"
+}

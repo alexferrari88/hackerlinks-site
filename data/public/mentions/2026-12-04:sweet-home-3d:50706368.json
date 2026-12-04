@@ -1,0 +1,32 @@
+{
+  "evidence": "One commenter found it easy to use for a Home Assistant floor plan; another struggled to line things up accurately.",
+  "evidence_sources": [
+    {
+      "author": "0fflineuser",
+      "comment_id": "50751369",
+      "comment_url": "https://news.ycombinator.com/item?id=50751369",
+      "context": "first_hand_use",
+      "excerpt": "I guess this could have been a good alternative to sweethome3d even though sweethome3d really is very very simple to use.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "sondr3",
+      "comment_id": "50747352",
+      "comment_url": "https://news.ycombinator.com/item?id=50747352",
+      "context": "first_hand_use",
+      "excerpt": "I've used Sweet Home 3D to model the house we bought last year but that was an exercise in frustration trying to make things line up properly.",
+      "kind": "criticism",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50706368",
+  "id": "2026-12-04:sweet-home-3d:50706368",
+  "is_repeat": false,
+  "issue_id": "2026-12-04",
+  "item_id": "sweet-home-3d",
+  "rank": 4,
+  "seen_at": "2026-12-04T05:17:31+01:00",
+  "source_story_id": "50706368",
+  "source_story_title": "Show HN: ArchLang \u2013 floor plans as code, compiled to SVG/DXF/PDF"
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-04T05:17:31+01:00",
+  "id": "vis",
+  "last_seen_at": "2026-12-04T05:17:31+01:00",
+  "latest_mention_id": "2026-12-04:vis:50745164",
+  "mention_ids": [
+    "2026-12-04:vis:50745164"
+  ],
+  "name": "vis",
+  "slug": "vis",
+  "summary": "Vi-like editor with Plan 9\u2013style commands for editing text by pattern.",
+  "thing_url": "https://github.com/martanne/vis",
+  "times_seen": 1,
+  "why_included": "A concrete middle ground between a bare-bones line editor and a full IDE."
+}

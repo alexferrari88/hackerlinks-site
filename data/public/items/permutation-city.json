@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-04T05:17:31+01:00",
+  "id": "permutation-city",
+  "last_seen_at": "2026-12-04T05:17:31+01:00",
+  "latest_mention_id": "2026-12-04:permutation-city:50745210",
+  "mention_ids": [
+    "2026-12-04:permutation-city:50745210"
+  ],
+  "name": "Permutation City",
+  "slug": "permutation-city",
+  "summary": "Greg Egan\u2019s science-fiction novel about copied minds living inside simulations.",
+  "thing_url": "https://www.gregegan.net/PERMUTATION/Permutation.html",
+  "times_seen": 1,
+  "why_included": "The direct book recommendation takes a neural-decoding thread in a worthwhile fictional direction."
+}

@@ -1,0 +1,143 @@
+{
+  "version": 2,
+  "run_date": "2026-12-04",
+  "generated_at": "2026-12-04T05:17:31+01:00",
+  "summary": "HN commenters recommend a terminal that follows you to your phone, a NixOS fleet manager, and a novel about an extinct sea cow.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "9 items surfaced | 30/30 HN front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {
+    "frontpage_url": "https://news.ycombinator.com/front",
+    "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-04.json",
+    "sha256": "bd696e239d4a938a190776079f1972a0dedc4361e8a6780c730f6841e3fc1a7f",
+    "bytes": 4696772,
+    "crawl_complete": true,
+    "story_count": 30,
+    "comment_count": 7724,
+    "fetched_item_count": 7754,
+    "fetch_error_count": 0
+  },
+  "items": [
+    {
+      "name": "Rex",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://www.superlogical.com/rex",
+      "hn_url": "https://news.ycombinator.com/item?id=50749139",
+      "source_story_title": "Rex is now available to everyone",
+      "summary": "Terminal multiplexer that lets you pick up a running session from your iPhone.",
+      "why_included": "A tmux user switched to Rex and singled out the iOS client.",
+      "evidence": "One commenter switched from tmux and preferred Rex’s iOS client; another reported using Rex daily for weeks.",
+      "evidence_sources": [
+        {"comment_id":"50753740","comment_url":"https://news.ycombinator.com/item?id=50753740","author":"klaxce","excerpt":"I liked tmux before, but now I'm only using Rex. The iOS app is especially great (and better than any of the tmux iOS apps I used before).","kind":"recommendation","context":"first_hand_use","parent_comment_id":null},
+        {"comment_id":"50751853","comment_url":"https://news.ycombinator.com/item?id=50751853","author":"netshade","excerpt":"Loving Rex. I have been using it daily for a few weeks now and it's been great.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "DAWO-Sextant",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://codeberg.org/DAWO/DAWO-Sextant",
+      "hn_url": "https://news.ycombinator.com/item?id=50746009",
+      "source_story_title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "summary": "Experimental NixOS fleet manager already in use on a small laptop fleet.",
+      "why_included": "A small-fleet operator vouched for a lesser-known NixOS management option.",
+      "evidence": "A commenter called the tool experimental but said it worked well for their laptop fleet.",
+      "evidence_sources": [
+        {"comment_id":"50748905","comment_url":"https://news.ycombinator.com/item?id=50748905","author":"stcg","excerpt":"It is still experimental but I use it to manage a small fleet of laptops and it works quite well","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "vis",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://github.com/martanne/vis",
+      "hn_url": "https://news.ycombinator.com/item?id=50745164",
+      "source_story_title": "All software sucks (2007)",
+      "summary": "Vi-like editor with Plan 9–style commands for editing text by pattern.",
+      "why_included": "A concrete middle ground between a bare-bones line editor and a full IDE.",
+      "evidence": "A commenter held up vis and mg as editors that are simple and usable without giving up power.",
+      "evidence_sources": [
+        {"comment_id":"50746477","comment_url":"https://news.ycombinator.com/item?id=50746477","author":"archargelod","excerpt":"But there are - usable, simple and still powerful text editors like vis[1] or mg[2].","kind":"recommendation","parent_comment_id":"50745693"}
+      ]
+    },
+    {
+      "name": "Sweet Home 3D",
+      "category": "Apps & Side Projects",
+      "thing_url": "https://www.sweethome3d.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50706368",
+      "source_story_title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+      "summary": "Free floor-plan designer used to build the layout for a Home Assistant dashboard.",
+      "why_included": "A Home Assistant user shared a concrete use beyond planning room layouts.",
+      "evidence": "One commenter found it easy to use for a Home Assistant floor plan; another struggled to line things up accurately.",
+      "evidence_sources": [
+        {"comment_id":"50751369","comment_url":"https://news.ycombinator.com/item?id=50751369","author":"0fflineuser","excerpt":"I guess this could have been a good alternative to sweethome3d even though sweethome3d really is very very simple to use.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null},
+        {"comment_id":"50747352","comment_url":"https://news.ycombinator.com/item?id=50747352","author":"sondr3","excerpt":"I've used Sweet Home 3D to model the house we bought last year but that was an exercise in frustration trying to make things line up properly.","kind":"criticism","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Guitar Pro",
+      "category": "Apps & Side Projects",
+      "thing_url": "https://www.guitar-pro.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50735795",
+      "source_story_title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "summary": "Guitar tablature editor and practice player with tempo controls and section looping.",
+      "why_included": "A competing guitar app’s creator singled it out as the exception to disappointing tab editors.",
+      "evidence": "The Show HN submitter praised Guitar Pro while criticizing the rest of the tab-writing software they considered.",
+      "evidence_sources": [
+        {"comment_id":"50738569","comment_url":"https://news.ycombinator.com/item?id=50738569","author":"mgechev","excerpt":"I was also surprised how bad tab writing software was (except Guitar Pro which is great), so I created my own.","kind":"recommendation","parent_comment_id":"50738453"}
+      ]
+    },
+    {
+      "name": "BOOX Max Lumi",
+      "category": "Hardware & Mobile",
+      "thing_url": "https://www.boox.com.hk/en/products/eink-android-tablet-max-lumi",
+      "hn_url": "https://news.ycombinator.com/item?id=50705804",
+      "source_story_title": "The E-ink Computing Challenge",
+      "summary": "Large E Ink tablet for reading full-page documents and writing with a stylus.",
+      "why_included": "An owner described how they actually use a dedicated E Ink screen when stuck on a problem.",
+      "evidence": "An owner said switching to the tablet for reading and writing made a real difference.",
+      "evidence_sources": [
+        {"comment_id":"50743274","comment_url":"https://news.ycombinator.com/item?id=50743274","author":"insightfulornot","excerpt":"I got the boox max lumi to read and write. Another screen to solve the too much screen problem is the easy sarcasm here. But it makes a genuine difference.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Tools for Working Wood",
+      "category": "Hardware & Mobile",
+      "thing_url": "https://toolsforworkingwood.com/store/index.php",
+      "hn_url": "https://news.ycombinator.com/item?id=50702816",
+      "source_story_title": "This Lady Is Hitting Every Shop in NYC (2024)",
+      "summary": "Woodworking supplier carrying hard-to-find hand tools, including Ashley Iles edge tools.",
+      "why_included": "A working furniture maker vouched for the shop and named stock that’s hard to find elsewhere in the US.",
+      "evidence": "A furniture maker buys from the shop and singled out its selection of less commonly stocked tools.",
+      "evidence_sources": [
+        {"comment_id":"50753878","comment_url":"https://news.ycombinator.com/item?id=50753878","author":"mauvehaus","excerpt":"I use them as a supplier semi-regularly. Their website looks like something from another century, but they carry a good variety of stuff that's hard to find in the USA, like Ashley Iles edge tools.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Beasts of the Sea",
+      "category": "Watch & Learn",
+      "thing_url": "https://www.hachette.co.uk/titles/iida-turpeinen/beasts-of-the-sea/9781529438291/",
+      "hn_url": "https://news.ycombinator.com/item?id=50713045",
+      "source_story_title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "summary": "Historical novel tracing the discovery, extinction, and afterlife of Steller’s sea cow.",
+      "why_included": "Two readers independently recommended the same novel in a natural-history thread.",
+      "evidence": "Readers independently praised Iida Turpeinen’s novel; one counted it among their recent favorites.",
+      "evidence_sources": [
+        {"comment_id":"50748844","comment_url":"https://news.ycombinator.com/item?id=50748844","author":"w-m","excerpt":"One of my favorite books of the last couple of years has been Beasts of the Sea by Iida Turpeinen.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null},
+        {"comment_id":"50748554","comment_url":"https://news.ycombinator.com/item?id=50748554","author":"orbis-tertius","excerpt":"For anyone interested in this topic, I highly recommend the novel Beasts of the Sea","kind":"recommendation","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Permutation City",
+      "category": "Watch & Learn",
+      "thing_url": "https://www.gregegan.net/PERMUTATION/Permutation.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50745210",
+      "source_story_title": "Transferring Human Thoughts into Qwen",
+      "summary": "Greg Egan’s science-fiction novel about copied minds living inside simulations.",
+      "why_included": "The direct book recommendation takes a neural-decoding thread in a worthwhile fictional direction.",
+      "evidence": "A commenter explicitly recommended Egan’s novel in a reply about fictional mind uploads.",
+      "evidence_sources": [
+        {"comment_id":"50751250","comment_url":"https://news.ycombinator.com/item?id=50751250","author":"kristjan","excerpt":"Feels necessary to also recommend Permutation City by Greg Egan","kind":"recommendation","parent_comment_id":"50748683"}
+      ]
+    }
+  ]
+}

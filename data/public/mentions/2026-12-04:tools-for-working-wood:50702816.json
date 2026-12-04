@@ -1,0 +1,23 @@
+{
+  "evidence": "A furniture maker buys from the shop and singled out its selection of less commonly stocked tools.",
+  "evidence_sources": [
+    {
+      "author": "mauvehaus",
+      "comment_id": "50753878",
+      "comment_url": "https://news.ycombinator.com/item?id=50753878",
+      "context": "first_hand_use",
+      "excerpt": "I use them as a supplier semi-regularly. Their website looks like something from another century, but they carry a good variety of stuff that's hard to find in the USA, like Ashley Iles edge tools.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50702816",
+  "id": "2026-12-04:tools-for-working-wood:50702816",
+  "is_repeat": false,
+  "issue_id": "2026-12-04",
+  "item_id": "tools-for-working-wood",
+  "rank": 7,
+  "seen_at": "2026-12-04T05:17:31+01:00",
+  "source_story_id": "50702816",
+  "source_story_title": "This Lady Is Hitting Every Shop in NYC (2024)"
+}

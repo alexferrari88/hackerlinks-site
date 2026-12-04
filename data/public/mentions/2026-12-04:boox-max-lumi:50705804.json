@@ -1,0 +1,23 @@
+{
+  "evidence": "An owner said switching to the tablet for reading and writing made a real difference.",
+  "evidence_sources": [
+    {
+      "author": "insightfulornot",
+      "comment_id": "50743274",
+      "comment_url": "https://news.ycombinator.com/item?id=50743274",
+      "context": "first_hand_use",
+      "excerpt": "I got the boox max lumi to read and write. Another screen to solve the too much screen problem is the easy sarcasm here. But it makes a genuine difference.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50705804",
+  "id": "2026-12-04:boox-max-lumi:50705804",
+  "is_repeat": false,
+  "issue_id": "2026-12-04",
+  "item_id": "boox-max-lumi",
+  "rank": 6,
+  "seen_at": "2026-12-04T05:17:31+01:00",
+  "source_story_id": "50705804",
+  "source_story_title": "The E-ink Computing Challenge"
+}

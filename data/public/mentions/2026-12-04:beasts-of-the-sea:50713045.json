@@ -1,0 +1,31 @@
+{
+  "evidence": "Readers independently praised Iida Turpeinen\u2019s novel; one counted it among their recent favorites.",
+  "evidence_sources": [
+    {
+      "author": "w-m",
+      "comment_id": "50748844",
+      "comment_url": "https://news.ycombinator.com/item?id=50748844",
+      "context": "first_hand_use",
+      "excerpt": "One of my favorite books of the last couple of years has been Beasts of the Sea by Iida Turpeinen.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "orbis-tertius",
+      "comment_id": "50748554",
+      "comment_url": "https://news.ycombinator.com/item?id=50748554",
+      "excerpt": "For anyone interested in this topic, I highly recommend the novel Beasts of the Sea",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50713045",
+  "id": "2026-12-04:beasts-of-the-sea:50713045",
+  "is_repeat": false,
+  "issue_id": "2026-12-04",
+  "item_id": "beasts-of-the-sea",
+  "rank": 8,
+  "seen_at": "2026-12-04T05:17:31+01:00",
+  "source_story_id": "50713045",
+  "source_story_title": "Steller's sea cow: First historical extinction of a marine mammal at human hands"
+}

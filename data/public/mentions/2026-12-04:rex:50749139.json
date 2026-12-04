@@ -1,0 +1,32 @@
+{
+  "evidence": "One commenter switched from tmux and preferred Rex\u2019s iOS client; another reported using Rex daily for weeks.",
+  "evidence_sources": [
+    {
+      "author": "klaxce",
+      "comment_id": "50753740",
+      "comment_url": "https://news.ycombinator.com/item?id=50753740",
+      "context": "first_hand_use",
+      "excerpt": "I liked tmux before, but now I'm only using Rex. The iOS app is especially great (and better than any of the tmux iOS apps I used before).",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "netshade",
+      "comment_id": "50751853",
+      "comment_url": "https://news.ycombinator.com/item?id=50751853",
+      "context": "first_hand_use",
+      "excerpt": "Loving Rex. I have been using it daily for a few weeks now and it's been great.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50749139",
+  "id": "2026-12-04:rex:50749139",
+  "is_repeat": false,
+  "issue_id": "2026-12-04",
+  "item_id": "rex",
+  "rank": 1,
+  "seen_at": "2026-12-04T05:17:31+01:00",
+  "source_story_id": "50749139",
+  "source_story_title": "Rex is now available to everyone"
+}

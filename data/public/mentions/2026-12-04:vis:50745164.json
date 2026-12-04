@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter held up vis and mg as editors that are simple and usable without giving up power.",
+  "evidence_sources": [
+    {
+      "author": "archargelod",
+      "comment_id": "50746477",
+      "comment_url": "https://news.ycombinator.com/item?id=50746477",
+      "excerpt": "But there are - usable, simple and still powerful text editors like vis[1] or mg[2].",
+      "kind": "recommendation",
+      "parent_comment_id": "50745693"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50745164",
+  "id": "2026-12-04:vis:50745164",
+  "is_repeat": false,
+  "issue_id": "2026-12-04",
+  "item_id": "vis",
+  "rank": 3,
+  "seen_at": "2026-12-04T05:17:31+01:00",
+  "source_story_id": "50745164",
+  "source_story_title": "All software sucks (2007)"
+}

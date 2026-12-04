@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T05:17:31+01:00",
+  "headline": "9 interesting things surfaced from HN on 2026-12-04",
+  "id": "2026-12-04",
+  "mention_ids": [
+    "2026-12-04:rex:50749139",
+    "2026-12-04:dawo-sextant:50746009",
+    "2026-12-04:vis:50745164",
+    "2026-12-04:sweet-home-3d:50706368",
+    "2026-12-04:guitar-pro:50735795",
+    "2026-12-04:boox-max-lumi:50705804",
+    "2026-12-04:tools-for-working-wood:50702816",
+    "2026-12-04:beasts-of-the-sea:50713045",
+    "2026-12-04:permutation-city:50745210"
+  ],
+  "summary": {
+    "items_surfaced": 9,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

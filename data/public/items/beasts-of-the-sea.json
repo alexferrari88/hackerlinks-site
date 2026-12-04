@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-04T05:17:31+01:00",
+  "id": "beasts-of-the-sea",
+  "last_seen_at": "2026-12-04T05:17:31+01:00",
+  "latest_mention_id": "2026-12-04:beasts-of-the-sea:50713045",
+  "mention_ids": [
+    "2026-12-04:beasts-of-the-sea:50713045"
+  ],
+  "name": "Beasts of the Sea",
+  "slug": "beasts-of-the-sea",
+  "summary": "Historical novel tracing the discovery, extinction, and afterlife of Steller\u2019s sea cow.",
+  "thing_url": "https://www.hachette.co.uk/titles/iida-turpeinen/beasts-of-the-sea/9781529438291/",
+  "times_seen": 1,
+  "why_included": "Two readers independently recommended the same novel in a natural-history thread."
+}

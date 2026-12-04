@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter called the tool experimental but said it worked well for their laptop fleet.",
+  "evidence_sources": [
+    {
+      "author": "stcg",
+      "comment_id": "50748905",
+      "comment_url": "https://news.ycombinator.com/item?id=50748905",
+      "context": "first_hand_use",
+      "excerpt": "It is still experimental but I use it to manage a small fleet of laptops and it works quite well",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50746009",
+  "id": "2026-12-04:dawo-sextant:50746009",
+  "is_repeat": false,
+  "issue_id": "2026-12-04",
+  "item_id": "dawo-sextant",
+  "rank": 2,
+  "seen_at": "2026-12-04T05:17:31+01:00",
+  "source_story_id": "50746009",
+  "source_story_title": "Show HN: Nixorium \u2013 NixOS fleet management, in daily use in my school's labs"
+}

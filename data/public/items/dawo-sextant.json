@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-04T05:17:31+01:00",
+  "id": "dawo-sextant",
+  "last_seen_at": "2026-12-04T05:17:31+01:00",
+  "latest_mention_id": "2026-12-04:dawo-sextant:50746009",
+  "mention_ids": [
+    "2026-12-04:dawo-sextant:50746009"
+  ],
+  "name": "DAWO-Sextant",
+  "slug": "dawo-sextant",
+  "summary": "Experimental NixOS fleet manager already in use on a small laptop fleet.",
+  "thing_url": "https://codeberg.org/DAWO/DAWO-Sextant",
+  "times_seen": 1,
+  "why_included": "A small-fleet operator vouched for a lesser-known NixOS management option."
+}

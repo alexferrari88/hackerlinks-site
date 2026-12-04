@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter explicitly recommended Egan\u2019s novel in a reply about fictional mind uploads.",
+  "evidence_sources": [
+    {
+      "author": "kristjan",
+      "comment_id": "50751250",
+      "comment_url": "https://news.ycombinator.com/item?id=50751250",
+      "excerpt": "Feels necessary to also recommend Permutation City by Greg Egan",
+      "kind": "recommendation",
+      "parent_comment_id": "50748683"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50745210",
+  "id": "2026-12-04:permutation-city:50745210",
+  "is_repeat": false,
+  "issue_id": "2026-12-04",
+  "item_id": "permutation-city",
+  "rank": 9,
+  "seen_at": "2026-12-04T05:17:31+01:00",
+  "source_story_id": "50745210",
+  "source_story_title": "Transferring Human Thoughts into Qwen"
+}

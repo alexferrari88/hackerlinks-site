@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-04T05:17:31+01:00",
+  "id": "boox-max-lumi",
+  "last_seen_at": "2026-12-04T05:17:31+01:00",
+  "latest_mention_id": "2026-12-04:boox-max-lumi:50705804",
+  "mention_ids": [
+    "2026-12-04:boox-max-lumi:50705804"
+  ],
+  "name": "BOOX Max Lumi",
+  "slug": "boox-max-lumi",
+  "summary": "Large E Ink tablet for reading full-page documents and writing with a stylus.",
+  "thing_url": "https://www.boox.com.hk/en/products/eink-android-tablet-max-lumi",
+  "times_seen": 1,
+  "why_included": "An owner described how they actually use a dedicated E Ink screen when stuck on a problem."
+}

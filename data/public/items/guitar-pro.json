@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-04T05:17:31+01:00",
+  "id": "guitar-pro",
+  "last_seen_at": "2026-12-04T05:17:31+01:00",
+  "latest_mention_id": "2026-12-04:guitar-pro:50735795",
+  "mention_ids": [
+    "2026-12-04:guitar-pro:50735795"
+  ],
+  "name": "Guitar Pro",
+  "slug": "guitar-pro",
+  "summary": "Guitar tablature editor and practice player with tempo controls and section looping.",
+  "thing_url": "https://www.guitar-pro.com/",
+  "times_seen": 1,
+  "why_included": "A competing guitar app\u2019s creator singled it out as the exception to disappointing tab editors."
+}

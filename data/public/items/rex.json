@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-04T05:17:31+01:00",
+  "id": "rex",
+  "last_seen_at": "2026-12-04T05:17:31+01:00",
+  "latest_mention_id": "2026-12-04:rex:50749139",
+  "mention_ids": [
+    "2026-12-04:rex:50749139"
+  ],
+  "name": "Rex",
+  "slug": "rex",
+  "summary": "Terminal multiplexer that lets you pick up a running session from your iPhone.",
+  "thing_url": "https://www.superlogical.com/rex",
+  "times_seen": 1,
+  "why_included": "A tmux user switched to Rex and singled out the iOS client."
+}
