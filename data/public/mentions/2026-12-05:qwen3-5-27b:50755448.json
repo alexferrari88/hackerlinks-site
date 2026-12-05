@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter reported using the FP16 version in internal products and praised its stable output quality and performance.",
+  "evidence_sources": [
+    {
+      "author": "ammo1662",
+      "comment_id": "50755787",
+      "comment_url": "https://news.ycombinator.com/item?id=50755787",
+      "context": "production_use",
+      "excerpt": "I've been using the full FP16 version of Qwen3.5 27B in internal products for a long time. It is quite stable in output quality and performance.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50755448",
+  "id": "2026-12-05:qwen3-5-27b:50755448",
+  "is_repeat": false,
+  "issue_id": "2026-12-05",
+  "item_id": "qwen3-5-27b",
+  "rank": 2,
+  "seen_at": "2026-12-05T05:17:04+01:00",
+  "source_story_id": "50755448",
+  "source_story_title": "Qwen4-35B-A3B"
+}

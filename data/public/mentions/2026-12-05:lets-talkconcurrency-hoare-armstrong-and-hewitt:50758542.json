@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter explicitly recommended the panel and called it a rare gem for bringing these three voices together.",
+  "evidence_sources": [
+    {
+      "author": "notpublic",
+      "comment_id": "50761360",
+      "comment_url": "https://news.ycombinator.com/item?id=50761360",
+      "excerpt": "The first one is a rare gem: a conversation among the creators of the foundational concurrency models. Carl Hewitt (Actor Model), Tony Hoare (CSP, Communicating Sequential Processes, which inspired Go's goroutines and channels), and Joe Armstrong (co-creator Erlang).",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50758542",
+  "id": "2026-12-05:lets-talkconcurrency-hoare-armstrong-and-hewitt:50758542",
+  "is_repeat": false,
+  "issue_id": "2026-12-05",
+  "item_id": "lets-talkconcurrency-hoare-armstrong-and-hewitt",
+  "rank": 9,
+  "seen_at": "2026-12-05T05:17:04+01:00",
+  "source_story_id": "50758542",
+  "source_story_title": "An OS with no threads: The Actor Model"
+}

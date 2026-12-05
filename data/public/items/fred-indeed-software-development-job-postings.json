@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-05T05:17:04+01:00",
+  "id": "fred-indeed-software-development-job-postings",
+  "last_seen_at": "2026-12-05T05:17:04+01:00",
+  "latest_mention_id": "2026-12-05:fred-indeed-software-development-job-postings:50762554",
+  "mention_ids": [
+    "2026-12-05:fred-indeed-software-development-job-postings:50762554"
+  ],
+  "name": "FRED: Indeed Software Development Job Postings",
+  "slug": "fred-indeed-software-development-job-postings",
+  "summary": "Seasonally adjusted index of US software development job ads on Indeed.",
+  "thing_url": "https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE",
+  "times_seen": 1,
+  "why_included": "It\u2019s a useful cross-check on job-market impressions drawn from HN alone."
+}

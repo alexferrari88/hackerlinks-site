@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended testssl.sh for checking private services and automating HTML or JSON reports.",
+  "evidence_sources": [
+    {
+      "author": "Bender",
+      "comment_id": "50761421",
+      "comment_url": "https://news.ycombinator.com/item?id=50761421",
+      "excerpt": "And if your site is not reachable from the internet one can test internally with testssl.sh [1] Also useful if a site blocks Qualys or if one wanted to script creating HTML or JSON reports on many sites.",
+      "kind": "recommendation",
+      "parent_comment_id": "50760834"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50759568",
+  "id": "2026-12-05:testssl-sh:50759568",
+  "is_repeat": false,
+  "issue_id": "2026-12-05",
+  "item_id": "testssl-sh",
+  "rank": 6,
+  "seen_at": "2026-12-05T05:17:04+01:00",
+  "source_story_id": "50759568",
+  "source_story_title": "Got PQC?"
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-05T05:17:04+01:00",
+  "id": "elliptic-curves-as-art",
+  "last_seen_at": "2026-12-05T05:17:04+01:00",
+  "latest_mention_id": "2026-12-05:elliptic-curves-as-art:50763308",
+  "mention_ids": [
+    "2026-12-05:elliptic-curves-as-art:50763308"
+  ],
+  "name": "Elliptic Curves as Art",
+  "slug": "elliptic-curves-as-art",
+  "summary": "Gallery of mathematical visualizations that inspired a pair of silver pins.",
+  "thing_url": "https://elliptic-curves.art/",
+  "times_seen": 1,
+  "why_included": "A commenter liked the project enough to turn its geometry into jewelry."
+}

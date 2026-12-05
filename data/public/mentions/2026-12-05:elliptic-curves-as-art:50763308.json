@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter said they were taken by Hajouji and Trettel\u2019s work and made sterling silver pins inspired by it.",
+  "evidence_sources": [
+    {
+      "author": "hturan",
+      "comment_id": "50764745",
+      "comment_url": "https://news.ycombinator.com/item?id=50764745",
+      "excerpt": "I was also taken by Hajouji and Trettel's work (https://elliptic-curves.art) when it came out last year, and ended up creating a pair of sterling silver pins from it (without the spheres for finite representation)",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50763308",
+  "id": "2026-12-05:elliptic-curves-as-art:50763308",
+  "is_repeat": false,
+  "issue_id": "2026-12-05",
+  "item_id": "elliptic-curves-as-art",
+  "rank": 8,
+  "seen_at": "2026-12-05T05:17:04+01:00",
+  "source_story_id": "50763308",
+  "source_story_title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)"
+}

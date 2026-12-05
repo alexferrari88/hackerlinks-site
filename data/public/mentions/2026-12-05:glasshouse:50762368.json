@@ -1,0 +1,31 @@
+{
+  "evidence": "One commenter praised Glasshouse Home and its dashboard; another reported a good experience after a month of using Glasshouse.",
+  "evidence_sources": [
+    {
+      "author": "nutcasey",
+      "comment_id": "50766614",
+      "comment_url": "https://news.ycombinator.com/item?id=50766614",
+      "excerpt": "For LG users, Glasshouse Home is a fantastic alternative. It even has a custom dashboard that's constantly being updated.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "jp191919",
+      "comment_id": "50764801",
+      "comment_url": "https://news.ycombinator.com/item?id=50764801",
+      "context": "first_hand_use",
+      "excerpt": "I've been using Glasshouse for about a month. It's been great!",
+      "kind": "recommendation",
+      "parent_comment_id": "50762889"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50762368",
+  "id": "2026-12-05:glasshouse:50762368",
+  "is_repeat": false,
+  "issue_id": "2026-12-05",
+  "item_id": "glasshouse",
+  "rank": 4,
+  "seen_at": "2026-12-05T05:17:04+01:00",
+  "source_story_id": "50762368",
+  "source_story_title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV"
+}

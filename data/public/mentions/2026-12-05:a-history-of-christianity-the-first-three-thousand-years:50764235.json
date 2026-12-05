@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter called themselves a big fan of the book while discussing the theology quiz.",
+  "evidence_sources": [
+    {
+      "author": "rao-v",
+      "comment_id": "50767748",
+      "comment_url": "https://news.ycombinator.com/item?id=50767748",
+      "excerpt": "As a big fan of the good book (viz. https://en.wikipedia.org/wiki/A_History_of_Christianity:_The...), I thought I'd do a lot better at this than I did!",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50764235",
+  "id": "2026-12-05:a-history-of-christianity-the-first-three-thousand-years:50764235",
+  "is_repeat": false,
+  "issue_id": "2026-12-05",
+  "item_id": "a-history-of-christianity-the-first-three-thousand-years",
+  "rank": 10,
+  "seen_at": "2026-12-05T05:17:04+01:00",
+  "source_story_id": "50764235",
+  "source_story_title": "Into which trinitarian heresy hath ye fallen?"
+}

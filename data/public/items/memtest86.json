@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-05T05:17:04+01:00",
+  "id": "memtest86",
+  "last_seen_at": "2026-12-05T05:17:04+01:00",
+  "latest_mention_id": "2026-12-05:memtest86:50756380",
+  "mention_ids": [
+    "2026-12-05:memtest86:50756380"
+  ],
+  "name": "Memtest86+",
+  "slug": "memtest86",
+  "summary": "Bootable RAM diagnostic with prebuilt ISO and network-boot images.",
+  "thing_url": "https://www.memtest.org/",
+  "times_seen": 1,
+  "why_included": "The commenter pointed to downloads that make it easy to start a memory test."
+}

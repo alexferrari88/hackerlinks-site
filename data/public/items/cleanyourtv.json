@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-05T05:17:04+01:00",
+  "id": "cleanyourtv",
+  "last_seen_at": "2026-12-05T05:17:04+01:00",
+  "latest_mention_id": "2026-12-05:cleanyourtv:50762368",
+  "mention_ids": [
+    "2026-12-05:cleanyourtv:50762368"
+  ],
+  "name": "CleanYourTV",
+  "slug": "cleanyourtv",
+  "summary": "Reversible Android TV debloater; one user noticed speedups on three devices.",
+  "thing_url": "https://cleanyour.tv/",
+  "times_seen": 1,
+  "why_included": "One commenter reported noticeable gains across several kinds of TV hardware."
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter who had tracked the series for five years said it broadly matched their impression of the tech market and preferred it to HN job counts.",
+  "evidence_sources": [
+    {
+      "author": "sixhobbits",
+      "comment_id": "50765660",
+      "comment_url": "https://news.ycombinator.com/item?id=50765660",
+      "context": "first_hand_use",
+      "excerpt": "Also not a perfect data source but I've been watching the \"FRED indeed software job postings\" graph for the last 5 years and it broadly tracks with my impression of how \"hot\" tech is (funding, jobs, making sales, general optimism). It's still far below the covid peak but has been steadily rising (check the 1 year version). I'd say it's at least a better model than HN jobs, maybe even a good one",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50762554",
+  "id": "2026-12-05:fred-indeed-software-development-job-postings:50762554",
+  "is_repeat": false,
+  "issue_id": "2026-12-05",
+  "item_id": "fred-indeed-software-development-job-postings",
+  "rank": 7,
+  "seen_at": "2026-12-05T05:17:04+01:00",
+  "source_story_id": "50762554",
+  "source_story_title": "HN Jobs Trends"
+}

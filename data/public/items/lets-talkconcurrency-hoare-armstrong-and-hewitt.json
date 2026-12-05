@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-05T05:17:04+01:00",
+  "id": "lets-talkconcurrency-hoare-armstrong-and-hewitt",
+  "last_seen_at": "2026-12-05T05:17:04+01:00",
+  "latest_mention_id": "2026-12-05:lets-talkconcurrency-hoare-armstrong-and-hewitt:50758542",
+  "mention_ids": [
+    "2026-12-05:lets-talkconcurrency-hoare-armstrong-and-hewitt:50758542"
+  ],
+  "name": "Let\u2019s #TalkConcurrency: Hoare, Armstrong, and Hewitt",
+  "slug": "lets-talkconcurrency-hoare-armstrong-and-hewitt",
+  "summary": "Panel on concurrency with the creators of CSP, Erlang, and the actor model.",
+  "thing_url": "https://www.youtube.com/watch?v=37wFVVVZlVU",
+  "times_seen": 1,
+  "why_included": "It\u2019s a chance to hear three influential concurrency approaches discussed by their originators."
+}

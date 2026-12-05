@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T05:17:04+01:00",
+  "headline": "10 interesting things surfaced from HN on 2026-12-05",
+  "id": "2026-12-05",
+  "mention_ids": [
+    "2026-12-05:hermes-conduit:50755448",
+    "2026-12-05:qwen3-5-27b:50755448",
+    "2026-12-05:cleanyourtv:50762368",
+    "2026-12-05:glasshouse:50762368",
+    "2026-12-05:memtest86:50756380",
+    "2026-12-05:testssl-sh:50759568",
+    "2026-12-05:fred-indeed-software-development-job-postings:50762554",
+    "2026-12-05:elliptic-curves-as-art:50763308",
+    "2026-12-05:lets-talkconcurrency-hoare-armstrong-and-hewitt:50758542",
+    "2026-12-05:a-history-of-christianity-the-first-three-thousand-years:50764235"
+  ],
+  "summary": {
+    "items_surfaced": 10,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

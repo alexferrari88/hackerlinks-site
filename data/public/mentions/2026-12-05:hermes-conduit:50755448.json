@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter called Conduit the best phone app they\u2019d found and said it kept them using Hermes.",
+  "evidence_sources": [
+    {
+      "author": "Grombobulous",
+      "comment_id": "50764500",
+      "comment_url": "https://news.ycombinator.com/item?id=50764500",
+      "context": "first_hand_use",
+      "excerpt": "This isn\u2019t something I\u2019d call a perfect setup but it\u2019s the best phone app I\u2019ve found so far so that\u2019s what has stuck me with Hermes for the time being.",
+      "kind": "recommendation",
+      "parent_comment_id": "50758526"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50755448",
+  "id": "2026-12-05:hermes-conduit:50755448",
+  "is_repeat": false,
+  "issue_id": "2026-12-05",
+  "item_id": "hermes-conduit",
+  "rank": 1,
+  "seen_at": "2026-12-05T05:17:04+01:00",
+  "source_story_id": "50755448",
+  "source_story_title": "Qwen4-35B-A3B"
+}

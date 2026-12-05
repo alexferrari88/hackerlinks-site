@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter highlighted the prebuilt ISOs and PXE binaries as useful for quick RAM checks.",
+  "evidence_sources": [
+    {
+      "author": "st_goliath",
+      "comment_id": "50761172",
+      "comment_url": "https://news.ycombinator.com/item?id=50761172",
+      "excerpt": "They have pre-built binaries on there (32/64 bit ISO images, PXE binaries, etc...) which are quite useful in the typical scenario where you'd want to quickly run a memory test on a machine.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50756380",
+  "id": "2026-12-05:memtest86:50756380",
+  "is_repeat": false,
+  "issue_id": "2026-12-05",
+  "item_id": "memtest86",
+  "rank": 5,
+  "seen_at": "2026-12-05T05:17:04+01:00",
+  "source_story_id": "50756380",
+  "source_story_title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers"
+}

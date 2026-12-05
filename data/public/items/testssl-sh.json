@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-05T05:17:04+01:00",
+  "id": "testssl-sh",
+  "last_seen_at": "2026-12-05T05:17:04+01:00",
+  "latest_mention_id": "2026-12-05:testssl-sh:50759568",
+  "mention_ids": [
+    "2026-12-05:testssl-sh:50759568"
+  ],
+  "name": "testssl.sh",
+  "slug": "testssl-sh",
+  "summary": "Command-line TLS checker for your own servers, including internal-only services.",
+  "thing_url": "https://testssl.sh/",
+  "times_seen": 1,
+  "why_included": "It solves the practical problem of auditing servers that public test sites can\u2019t reach."
+}

@@ -13663,6 +13663,66 @@
       "first_reported_at": "2026-12-04T05:17:31+01:00",
       "last_reported_at": "2026-12-04T05:17:31+01:00",
       "times_reported": 1
+    },
+    {
+      "name": "Hermes Conduit",
+      "first_reported_at": "2026-12-05T05:17:04+01:00",
+      "last_reported_at": "2026-12-05T05:17:04+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Qwen3.5-27B",
+      "first_reported_at": "2026-12-05T05:17:04+01:00",
+      "last_reported_at": "2026-12-05T05:17:04+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "CleanYourTV",
+      "first_reported_at": "2026-12-05T05:17:04+01:00",
+      "last_reported_at": "2026-12-05T05:17:04+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Glasshouse",
+      "first_reported_at": "2026-12-05T05:17:04+01:00",
+      "last_reported_at": "2026-12-05T05:17:04+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Memtest86+",
+      "first_reported_at": "2026-12-05T05:17:04+01:00",
+      "last_reported_at": "2026-12-05T05:17:04+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "testssl.sh",
+      "first_reported_at": "2026-12-05T05:17:04+01:00",
+      "last_reported_at": "2026-12-05T05:17:04+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "FRED: Indeed Software Development Job Postings",
+      "first_reported_at": "2026-12-05T05:17:04+01:00",
+      "last_reported_at": "2026-12-05T05:17:04+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Elliptic Curves as Art",
+      "first_reported_at": "2026-12-05T05:17:04+01:00",
+      "last_reported_at": "2026-12-05T05:17:04+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Let’s #TalkConcurrency: Hoare, Armstrong, and Hewitt",
+      "first_reported_at": "2026-12-05T05:17:04+01:00",
+      "last_reported_at": "2026-12-05T05:17:04+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "A History of Christianity: The First Three Thousand Years",
+      "first_reported_at": "2026-12-05T05:17:04+01:00",
+      "last_reported_at": "2026-12-05T05:17:04+01:00",
+      "times_reported": 1
     }
   ]
 }

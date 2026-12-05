@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-05T05:17:04+01:00",
+  "id": "qwen3-5-27b",
+  "last_seen_at": "2026-12-05T05:17:04+01:00",
+  "latest_mention_id": "2026-12-05:qwen3-5-27b:50755448",
+  "mention_ids": [
+    "2026-12-05:qwen3-5-27b:50755448"
+  ],
+  "name": "Qwen3.5-27B",
+  "slug": "qwen3-5-27b",
+  "summary": "Open-weight vision-language model; an HN user found FP16 output stable in internal products.",
+  "thing_url": "https://huggingface.co/Qwen/Qwen3.5-27B",
+  "times_seen": 1,
+  "why_included": "It\u2019s a firsthand account of sustained use rather than a launch benchmark."
+}

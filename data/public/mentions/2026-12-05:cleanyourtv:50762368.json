@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter noticed performance gains on an older Sony TV, an ONN device, and a Shield.",
+  "evidence_sources": [
+    {
+      "author": "Quick2822",
+      "comment_id": "50768252",
+      "comment_url": "https://news.ycombinator.com/item?id=50768252",
+      "context": "first_hand_use",
+      "excerpt": "I used this and the prompt on a 4 year old Sony TV, and the performance gains were really noticeable. I ran it then on my ONN device and Shield, and again saw noticeable improvements.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50762368",
+  "id": "2026-12-05:cleanyourtv:50762368",
+  "is_repeat": false,
+  "issue_id": "2026-12-05",
+  "item_id": "cleanyourtv",
+  "rank": 3,
+  "seen_at": "2026-12-05T05:17:04+01:00",
+  "source_story_id": "50762368",
+  "source_story_title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV"
+}

@@ -1,0 +1,154 @@
+{
+  "version": 2,
+  "run_date": "2026-12-05",
+  "generated_at": "2026-12-05T05:17:04+01:00",
+  "summary": "HN commenters recommend an iPhone client for self-hosted Hermes, two ways to declutter a smart TV, and a gallery of elliptic curves.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "10 items surfaced | 30/30 HN front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {
+    "frontpage_url": "https://news.ycombinator.com/front",
+    "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-05.json",
+    "sha256": "08b911458c2e6a8caa14c54d6ed28c4c6ebea47d45e72fcd2789071fe68e0fa1",
+    "bytes": 4641566,
+    "crawl_complete": true,
+    "story_count": 30,
+    "comment_count": 7344,
+    "fetched_item_count": 7374,
+    "fetch_error_count": 0
+  },
+  "items": [
+    {
+      "name": "Hermes Conduit",
+      "category": "AI & Local Models",
+      "thing_url": "https://hermesconduit.app/",
+      "hn_url": "https://news.ycombinator.com/item?id=50755448",
+      "source_story_title": "Qwen4-35B-A3B",
+      "summary": "iPhone client for self-hosted Hermes Agent, with Cloudflare Access support.",
+      "why_included": "A user singled it out as the phone app that kept them using Hermes.",
+      "evidence": "A commenter called Conduit the best phone app they’d found and said it kept them using Hermes.",
+      "evidence_sources": [
+        {"comment_id":"50764500","comment_url":"https://news.ycombinator.com/item?id=50764500","author":"Grombobulous","excerpt":"This isn’t something I’d call a perfect setup but it’s the best phone app I’ve found so far so that’s what has stuck me with Hermes for the time being.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50758526"}
+      ]
+    },
+    {
+      "name": "Qwen3.5-27B",
+      "category": "AI & Local Models",
+      "thing_url": "https://huggingface.co/Qwen/Qwen3.5-27B",
+      "hn_url": "https://news.ycombinator.com/item?id=50755448",
+      "source_story_title": "Qwen4-35B-A3B",
+      "summary": "Open-weight vision-language model; an HN user found FP16 output stable in internal products.",
+      "why_included": "It’s a firsthand account of sustained use rather than a launch benchmark.",
+      "evidence": "A commenter reported using the FP16 version in internal products and praised its stable output quality and performance.",
+      "evidence_sources": [
+        {"comment_id":"50755787","comment_url":"https://news.ycombinator.com/item?id=50755787","author":"ammo1662","excerpt":"I've been using the full FP16 version of Qwen3.5 27B in internal products for a long time. It is quite stable in output quality and performance.","kind":"recommendation","context":"production_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "CleanYourTV",
+      "category": "Hardware & Mobile",
+      "thing_url": "https://cleanyour.tv/",
+      "hn_url": "https://news.ycombinator.com/item?id=50762368",
+      "source_story_title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "summary": "Reversible Android TV debloater; one user noticed speedups on three devices.",
+      "why_included": "One commenter reported noticeable gains across several kinds of TV hardware.",
+      "evidence": "A commenter noticed performance gains on an older Sony TV, an ONN device, and a Shield.",
+      "evidence_sources": [
+        {"comment_id":"50768252","comment_url":"https://news.ycombinator.com/item?id=50768252","author":"Quick2822","excerpt":"I used this and the prompt on a 4 year old Sony TV, and the performance gains were really noticeable. I ran it then on my ONN device and Shield, and again saw noticeable improvements.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Glasshouse",
+      "category": "Hardware & Mobile",
+      "thing_url": "https://github.com/rorygallagher2024/glasshouse",
+      "hn_url": "https://news.ycombinator.com/item?id=50762368",
+      "source_story_title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "summary": "Replacement launcher and privacy dashboard for rooted LG webOS TVs.",
+      "why_included": "The Android TV thread turned up an endorsed option for LG owners.",
+      "evidence": "One commenter praised Glasshouse Home and its dashboard; another reported a good experience after a month of using Glasshouse.",
+      "evidence_sources": [
+        {"comment_id":"50766614","comment_url":"https://news.ycombinator.com/item?id=50766614","author":"nutcasey","excerpt":"For LG users, Glasshouse Home is a fantastic alternative. It even has a custom dashboard that's constantly being updated.","kind":"recommendation","parent_comment_id":null},
+        {"comment_id":"50764801","comment_url":"https://news.ycombinator.com/item?id=50764801","author":"jp191919","excerpt":"I've been using Glasshouse for about a month. It's been great!","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50762889"}
+      ]
+    },
+    {
+      "name": "Memtest86+",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://www.memtest.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=50756380",
+      "source_story_title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+      "summary": "Bootable RAM diagnostic with prebuilt ISO and network-boot images.",
+      "why_included": "The commenter pointed to downloads that make it easy to start a memory test.",
+      "evidence": "A commenter highlighted the prebuilt ISOs and PXE binaries as useful for quick RAM checks.",
+      "evidence_sources": [
+        {"comment_id":"50761172","comment_url":"https://news.ycombinator.com/item?id=50761172","author":"st_goliath","excerpt":"They have pre-built binaries on there (32/64 bit ISO images, PXE binaries, etc...) which are quite useful in the typical scenario where you'd want to quickly run a memory test on a machine.","kind":"recommendation","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "testssl.sh",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://testssl.sh/",
+      "hn_url": "https://news.ycombinator.com/item?id=50759568",
+      "source_story_title": "Got PQC?",
+      "summary": "Command-line TLS checker for your own servers, including internal-only services.",
+      "why_included": "It solves the practical problem of auditing servers that public test sites can’t reach.",
+      "evidence": "A commenter recommended testssl.sh for checking private services and automating HTML or JSON reports.",
+      "evidence_sources": [
+        {"comment_id":"50761421","comment_url":"https://news.ycombinator.com/item?id=50761421","author":"Bender","excerpt":"And if your site is not reachable from the internet one can test internally with testssl.sh [1] Also useful if a site blocks Qualys or if one wanted to script creating HTML or JSON reports on many sites.","kind":"recommendation","parent_comment_id":"50760834"}
+      ]
+    },
+    {
+      "name": "FRED: Indeed Software Development Job Postings",
+      "category": "Apps & Side Projects",
+      "thing_url": "https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE",
+      "hn_url": "https://news.ycombinator.com/item?id=50762554",
+      "source_story_title": "HN Jobs Trends",
+      "summary": "Seasonally adjusted index of US software development job ads on Indeed.",
+      "why_included": "It’s a useful cross-check on job-market impressions drawn from HN alone.",
+      "evidence": "A commenter who had tracked the series for five years said it broadly matched their impression of the tech market and preferred it to HN job counts.",
+      "evidence_sources": [
+        {"comment_id":"50765660","comment_url":"https://news.ycombinator.com/item?id=50765660","author":"sixhobbits","excerpt":"Also not a perfect data source but I've been watching the \"FRED indeed software job postings\" graph for the last 5 years and it broadly tracks with my impression of how \"hot\" tech is (funding, jobs, making sales, general optimism). It's still far below the covid peak but has been steadily rising (check the 1 year version). I'd say it's at least a better model than HN jobs, maybe even a good one","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Elliptic Curves as Art",
+      "category": "Watch & Learn",
+      "thing_url": "https://elliptic-curves.art/",
+      "hn_url": "https://news.ycombinator.com/item?id=50763308",
+      "source_story_title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "summary": "Gallery of mathematical visualizations that inspired a pair of silver pins.",
+      "why_included": "A commenter liked the project enough to turn its geometry into jewelry.",
+      "evidence": "A commenter said they were taken by Hajouji and Trettel’s work and made sterling silver pins inspired by it.",
+      "evidence_sources": [
+        {"comment_id":"50764745","comment_url":"https://news.ycombinator.com/item?id=50764745","author":"hturan","excerpt":"I was also taken by Hajouji and Trettel's work (https://elliptic-curves.art) when it came out last year, and ended up creating a pair of sterling silver pins from it (without the spheres for finite representation)","kind":"recommendation","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Let’s #TalkConcurrency: Hoare, Armstrong, and Hewitt",
+      "category": "Watch & Learn",
+      "thing_url": "https://www.youtube.com/watch?v=37wFVVVZlVU",
+      "hn_url": "https://news.ycombinator.com/item?id=50758542",
+      "source_story_title": "An OS with no threads: The Actor Model",
+      "summary": "Panel on concurrency with the creators of CSP, Erlang, and the actor model.",
+      "why_included": "It’s a chance to hear three influential concurrency approaches discussed by their originators.",
+      "evidence": "A commenter explicitly recommended the panel and called it a rare gem for bringing these three voices together.",
+      "evidence_sources": [
+        {"comment_id":"50761360","comment_url":"https://news.ycombinator.com/item?id=50761360","author":"notpublic","excerpt":"The first one is a rare gem: a conversation among the creators of the foundational concurrency models. Carl Hewitt (Actor Model), Tony Hoare (CSP, Communicating Sequential Processes, which inspired Go's goroutines and channels), and Joe Armstrong (co-creator Erlang).","kind":"recommendation","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "A History of Christianity: The First Three Thousand Years",
+      "category": "Watch & Learn",
+      "thing_url": "https://www.penguin.co.uk/books/55365/a-history-of-christianity-by-macculloch-diarmaid/9780141021898",
+      "hn_url": "https://news.ycombinator.com/item?id=50764235",
+      "source_story_title": "Into which trinitarian heresy hath ye fallen?",
+      "summary": "Diarmaid MacCulloch’s single-volume global history of Christianity and its roots.",
+      "why_included": "A theology quiz prompted an endorsement of a book that goes well beyond the quiz.",
+      "evidence": "A commenter called themselves a big fan of the book while discussing the theology quiz.",
+      "evidence_sources": [
+        {"comment_id":"50767748","comment_url":"https://news.ycombinator.com/item?id=50767748","author":"rao-v","excerpt":"As a big fan of the good book (viz. https://en.wikipedia.org/wiki/A_History_of_Christianity:_The...), I thought I'd do a lot better at this than I did!","kind":"recommendation","parent_comment_id":null}
+      ]
+    }
+  ]
+}

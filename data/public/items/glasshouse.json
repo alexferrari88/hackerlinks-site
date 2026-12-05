@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-05T05:17:04+01:00",
+  "id": "glasshouse",
+  "last_seen_at": "2026-12-05T05:17:04+01:00",
+  "latest_mention_id": "2026-12-05:glasshouse:50762368",
+  "mention_ids": [
+    "2026-12-05:glasshouse:50762368"
+  ],
+  "name": "Glasshouse",
+  "slug": "glasshouse",
+  "summary": "Replacement launcher and privacy dashboard for rooted LG webOS TVs.",
+  "thing_url": "https://github.com/rorygallagher2024/glasshouse",
+  "times_seen": 1,
+  "why_included": "The Android TV thread turned up an endorsed option for LG owners."
+}
