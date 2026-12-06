@@ -6401,8 +6401,8 @@
     {
       "name": "Mistral Vibe",
       "first_reported_at": "2026-06-21T21:07:25Z",
-      "last_reported_at": "2026-06-21T21:07:25Z",
-      "times_reported": 1
+      "last_reported_at": "2026-12-06T05:16:53+01:00",
+      "times_reported": 2
     },
     {
       "name": "mitsubishi2MQTT",
@@ -13722,6 +13722,54 @@
       "name": "A History of Christianity: The First Three Thousand Years",
       "first_reported_at": "2026-12-05T05:17:04+01:00",
       "last_reported_at": "2026-12-05T05:17:04+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Microsoft FreeHand",
+      "first_reported_at": "2026-12-06T05:16:53+01:00",
+      "last_reported_at": "2026-12-06T05:16:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Biome",
+      "first_reported_at": "2026-12-06T05:16:53+01:00",
+      "last_reported_at": "2026-12-06T05:16:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "zx",
+      "first_reported_at": "2026-12-06T05:16:53+01:00",
+      "last_reported_at": "2026-12-06T05:16:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "cargo-deny",
+      "first_reported_at": "2026-12-06T05:16:53+01:00",
+      "last_reported_at": "2026-12-06T05:16:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "DanB/RSS",
+      "first_reported_at": "2026-12-06T05:16:53+01:00",
+      "last_reported_at": "2026-12-06T05:16:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Slate Truck",
+      "first_reported_at": "2026-12-06T05:16:53+01:00",
+      "last_reported_at": "2026-12-06T05:16:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Using spaced repetition systems to see through a piece of mathematics",
+      "first_reported_at": "2026-12-06T05:16:53+01:00",
+      "last_reported_at": "2026-12-06T05:16:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Electric recycling of Portland cement at scale",
+      "first_reported_at": "2026-12-06T05:16:53+01:00",
+      "last_reported_at": "2026-12-06T05:16:53+01:00",
       "times_reported": 1
     }
   ]

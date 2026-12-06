@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-06T05:16:53+01:00",
+  "id": "danb-rss",
+  "last_seen_at": "2026-12-06T05:16:53+01:00",
+  "latest_mention_id": "2026-12-06:danb-rss:50778105",
+  "mention_ids": [
+    "2026-12-06:danb-rss:50778105"
+  ],
+  "name": "DanB/RSS",
+  "slug": "danb-rss",
+  "summary": "Self-hosted RSS and Atom reader with a single timeline and feed tags.",
+  "thing_url": "https://codeberg.org/danb/rss",
+  "times_seen": 1,
+  "why_included": "A reader\u2019s favorite offers a simpler alternative to feature-heavy feed readers."
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-06T05:16:53+01:00",
+  "id": "electric-recycling-of-portland-cement-at-scale",
+  "last_seen_at": "2026-12-06T05:16:53+01:00",
+  "latest_mention_id": "2026-12-06:electric-recycling-of-portland-cement-at-scale:50723145",
+  "mention_ids": [
+    "2026-12-06:electric-recycling-of-portland-cement-at-scale:50723145"
+  ],
+  "name": "Electric recycling of Portland cement at scale",
+  "slug": "electric-recycling-of-portland-cement-at-scale",
+  "summary": "Nature paper on recycling old cement in the same electric furnace as scrap steel.",
+  "thing_url": "https://www.nature.com/articles/s41586-024-07338-8",
+  "times_seen": 1,
+  "why_included": "The commenter pointed to a striking way to recycle two industrial materials together."
+}

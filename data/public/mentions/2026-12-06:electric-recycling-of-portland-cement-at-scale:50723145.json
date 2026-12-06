@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter called the joint cement-and-steel recycling process neat and linked to the paper for more detail.",
+  "evidence_sources": [
+    {
+      "author": "foota",
+      "comment_id": "50775474",
+      "comment_url": "https://news.ycombinator.com/item?id=50775474",
+      "excerpt": "There's a neat process to recycle cement and steel together in an electric arc furnace.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50723145",
+  "id": "2026-12-06:electric-recycling-of-portland-cement-at-scale:50723145",
+  "is_repeat": false,
+  "issue_id": "2026-12-06",
+  "item_id": "electric-recycling-of-portland-cement-at-scale",
+  "rank": 9,
+  "seen_at": "2026-12-06T05:16:53+01:00",
+  "source_story_id": "50723145",
+  "source_story_title": "Making cement in seconds just needs a big microwave"
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter said an initial switch removed roughly a thousand packages, from memory, and they went on to remove ESLint from every other project they controlled.",
+  "evidence_sources": [
+    {
+      "author": "load-bearing",
+      "comment_id": "50774008",
+      "comment_url": "https://news.ycombinator.com/item?id=50774008",
+      "context": "first_hand_use",
+      "excerpt": "biome too, I've been using it for years after removing eslint from one of the projects and seeing about a thousand packages gone (IIRC). Removed it from every other project I have any control over right after that.",
+      "kind": "recommendation",
+      "parent_comment_id": "50773508"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50773224",
+  "id": "2026-12-06:biome:50773224",
+  "is_repeat": false,
+  "issue_id": "2026-12-06",
+  "item_id": "biome",
+  "rank": 3,
+  "seen_at": "2026-12-06T05:16:53+01:00",
+  "source_story_id": "50773224",
+  "source_story_title": "Why not rewrite ESLint in Rust?"
+}

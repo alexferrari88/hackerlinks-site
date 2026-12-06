@@ -1,15 +1,16 @@
 {
   "first_seen_at": "2026-06-21T21:07:25Z",
   "id": "mistral-vibe",
-  "last_seen_at": "2026-06-21T21:07:25Z",
-  "latest_mention_id": "2026-06-21:mistral-vibe:48618455",
+  "last_seen_at": "2026-12-06T05:16:53+01:00",
+  "latest_mention_id": "2026-12-06:mistral-vibe:50774578",
   "mention_ids": [
-    "2026-06-21:mistral-vibe:48618455"
+    "2026-06-21:mistral-vibe:48618455",
+    "2026-12-06:mistral-vibe:50774578"
   ],
   "name": "Mistral Vibe",
   "slug": "mistral-vibe",
-  "summary": "Mistral's AI chat and coding agent \u2014 a commenter said it already beats Opus at writing.",
+  "summary": "Mistral\u2019s coding agent; one user found the free tier enough for occasional personal work.",
   "thing_url": "https://mistral.ai/products/vibe/",
-  "times_seen": 1,
-  "why_included": "Concrete alternative the thread surfaced for post-Claude workflows."
+  "times_seen": 2,
+  "why_included": "The first-hand account gives a concrete workload for which the free tier is useful."
 }

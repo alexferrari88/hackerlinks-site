@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-06T05:16:53+01:00",
+  "id": "slate-truck",
+  "last_seen_at": "2026-12-06T05:16:53+01:00",
+  "latest_mention_id": "2026-12-06:slate-truck:50770970",
+  "mention_ids": [
+    "2026-12-06:slate-truck:50770970"
+  ],
+  "name": "Slate Truck",
+  "slug": "slate-truck",
+  "summary": "Modular electric pickup without a built-in cellular modem in the base model.",
+  "thing_url": "https://www.slate.auto/en",
+  "times_seen": 1,
+  "why_included": "The endorsement singles out an unusual design choice: connectivity is optional."
+}

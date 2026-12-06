@@ -1,0 +1,23 @@
+{
+  "evidence": "After using FreeHand with DeepSeek Flash for tasks at home, a commenter said they preferred it to OpenCode.",
+  "evidence_sources": [
+    {
+      "author": "dcl",
+      "comment_id": "50779005",
+      "comment_url": "https://news.ycombinator.com/item?id=50779005",
+      "context": "first_hand_use",
+      "excerpt": "I've been using it for some tasks at home with DeepSeek Flash and I think I prefer it to OpenCode.",
+      "kind": "comparison",
+      "parent_comment_id": "50777920"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50774578",
+  "id": "2026-12-06:microsoft-freehand:50774578",
+  "is_repeat": false,
+  "issue_id": "2026-12-06",
+  "item_id": "microsoft-freehand",
+  "rank": 1,
+  "seen_at": "2026-12-06T05:16:53+01:00",
+  "source_story_id": "50774578",
+  "source_story_title": "Mistral Vibe: The coding agent for chonky codebases"
+}

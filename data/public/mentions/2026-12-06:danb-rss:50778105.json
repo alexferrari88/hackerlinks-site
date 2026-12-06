@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter called it their favorite RSS software and praised its simple configuration and one-page, tag-based view.",
+  "evidence_sources": [
+    {
+      "author": "6tree",
+      "comment_id": "50778378",
+      "comment_url": "https://news.ycombinator.com/item?id=50778378",
+      "excerpt": "I didn't see my favorite rss software listed. It's simply called rss https://codeberg.org/danb/rss Visually it looks like early versions of Google News and has a simple configuration file. Works very nicely if you just want to check one page and it will sort by tag.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50778105",
+  "id": "2026-12-06:danb-rss:50778105",
+  "is_repeat": false,
+  "issue_id": "2026-12-06",
+  "item_id": "danb-rss",
+  "rank": 6,
+  "seen_at": "2026-12-06T05:16:53+01:00",
+  "source_story_id": "50778105",
+  "source_story_title": "RSS Still Works"
+}

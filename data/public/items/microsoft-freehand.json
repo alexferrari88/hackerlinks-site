@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-06T05:16:53+01:00",
+  "id": "microsoft-freehand",
+  "last_seen_at": "2026-12-06T05:16:53+01:00",
+  "latest_mention_id": "2026-12-06:microsoft-freehand:50774578",
+  "mention_ids": [
+    "2026-12-06:microsoft-freehand:50774578"
+  ],
+  "name": "Microsoft FreeHand",
+  "slug": "microsoft-freehand",
+  "summary": "Minimal coding-agent harness with one shell tool and model-managed context.",
+  "thing_url": "https://github.com/microsoft/FreeHand",
+  "times_seen": 1,
+  "why_included": "A hands-on comparison gives a reason to try a much leaner agent harness."
+}

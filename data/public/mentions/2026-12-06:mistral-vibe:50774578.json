@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter found the free tier sufficient for personal use and a useful supplement, though it didn\u2019t always get things right.",
+  "evidence_sources": [
+    {
+      "author": "jamesrr39",
+      "comment_id": "50777528",
+      "comment_url": "https://news.ycombinator.com/item?id=50777528",
+      "context": "first_hand_use",
+      "excerpt": "Yes, I use the free tier with vibe. It provides me with enough usage for personal use. I still mostly enjoy writing code so I don't use the LLM loads, but just when I don't feel like writing code (or I'm in a rush). It does a pretty good job, but doesn't do everything/get everything right. It's basically a nice addition to the toolbox.",
+      "kind": "recommendation",
+      "parent_comment_id": "50775673"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50774578",
+  "id": "2026-12-06:mistral-vibe:50774578",
+  "is_repeat": true,
+  "issue_id": "2026-12-06",
+  "item_id": "mistral-vibe",
+  "rank": 2,
+  "seen_at": "2026-12-06T05:16:53+01:00",
+  "source_story_id": "50774578",
+  "source_story_title": "Mistral Vibe: The coding agent for chonky codebases"
+}

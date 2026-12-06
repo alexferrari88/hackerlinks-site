@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-06T05:16:53+01:00",
+  "id": "biome",
+  "last_seen_at": "2026-12-06T05:16:53+01:00",
+  "latest_mention_id": "2026-12-06:biome:50773224",
+  "mention_ids": [
+    "2026-12-06:biome:50773224"
+  ],
+  "name": "Biome",
+  "slug": "biome",
+  "summary": "Fast web-code formatter and linter; one user switched every project they controlled.",
+  "thing_url": "https://biomejs.dev/",
+  "times_seen": 1,
+  "why_included": "A long-time user described what made replacing ESLint worthwhile across projects."
+}

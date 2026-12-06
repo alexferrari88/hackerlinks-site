@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "run_date": "2026-12-06",
+  "generated_at": "2026-12-06T05:16:53+01:00",
+  "summary": "HN commenters recommend a lean coding-agent harness, a one-page RSS reader, and an electric pickup that makes cellular connectivity optional.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "9 items surfaced | 30/30 HN front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-06.json", "sha256": "9f19b5605f9ea608d7c6b9d92623ebeeee595cf336d3a7ba9acd3060fca2733a", "bytes": 3190711, "crawl_complete": true, "story_count": 30, "comment_count": 5395, "fetched_item_count": 5425, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "Microsoft FreeHand", "category": "AI & Agent Workflows", "thing_url": "https://github.com/microsoft/FreeHand", "hn_url": "https://news.ycombinator.com/item?id=50774578", "source_story_title": "Mistral Vibe: The coding agent for chonky codebases",
+      "summary": "Minimal coding-agent harness with one shell tool and model-managed context.", "why_included": "A hands-on comparison gives a reason to try a much leaner agent harness.", "evidence": "After using FreeHand with DeepSeek Flash for tasks at home, a commenter said they preferred it to OpenCode.",
+      "evidence_sources": [{"comment_id":"50779005","comment_url":"https://news.ycombinator.com/item?id=50779005","author":"dcl","excerpt":"I've been using it for some tasks at home with DeepSeek Flash and I think I prefer it to OpenCode.","kind":"comparison","context":"first_hand_use","parent_comment_id":"50777920"}]
+    },
+    {
+      "name": "Mistral Vibe", "category": "AI & Agent Workflows", "thing_url": "https://mistral.ai/products/vibe/", "hn_url": "https://news.ycombinator.com/item?id=50774578", "source_story_title": "Mistral Vibe: The coding agent for chonky codebases",
+      "summary": "Mistral’s coding agent; one user found the free tier enough for occasional personal work.", "why_included": "The first-hand account gives a concrete workload for which the free tier is useful.", "evidence": "A commenter found the free tier sufficient for personal use and a useful supplement, though it didn’t always get things right.",
+      "evidence_sources": [{"comment_id":"50777528","comment_url":"https://news.ycombinator.com/item?id=50777528","author":"jamesrr39","excerpt":"Yes, I use the free tier with vibe. It provides me with enough usage for personal use. I still mostly enjoy writing code so I don't use the LLM loads, but just when I don't feel like writing code (or I'm in a rush). It does a pretty good job, but doesn't do everything/get everything right. It's basically a nice addition to the toolbox.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50775673"}]
+    },
+    {
+      "name": "Biome", "category": "Dev Tools & Workflows", "thing_url": "https://biomejs.dev/", "hn_url": "https://news.ycombinator.com/item?id=50773224", "source_story_title": "Why not rewrite ESLint in Rust?",
+      "summary": "Fast web-code formatter and linter; one user switched every project they controlled.", "why_included": "A long-time user described what made replacing ESLint worthwhile across projects.", "evidence": "A commenter said an initial switch removed roughly a thousand packages, from memory, and they went on to remove ESLint from every other project they controlled.",
+      "evidence_sources": [{"comment_id":"50774008","comment_url":"https://news.ycombinator.com/item?id=50774008","author":"load-bearing","excerpt":"biome too, I've been using it for years after removing eslint from one of the projects and seeing about a thousand packages gone (IIRC). Removed it from every other project I have any control over right after that.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50773508"}]
+    },
+    {
+      "name": "zx", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/google/zx", "hn_url": "https://news.ycombinator.com/item?id=50773105", "source_story_title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "summary": "JavaScript toolkit for shell scripting, with argument escaping and subprocess helpers.", "why_included": "A hands-on endorsement points to a practical use inside agent scripting environments.", "evidence": "A commenter uses zx inside their agent’s code execution environment and praised it for scripting there.",
+      "evidence_sources": [{"comment_id":"50776429","comment_url":"https://news.ycombinator.com/item?id=50776429","author":"jauntywundrkind","excerpt":"scripting from within codemode; I have zx in my codemode and it's great!","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50775856"}]
+    },
+    {
+      "name": "cargo-deny", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/EmbarkStudios/cargo-deny", "hn_url": "https://news.ycombinator.com/item?id=50773105", "source_story_title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "summary": "Cargo plugin that checks Rust dependency trees against security and licensing policies.", "why_included": "It’s a concrete answer to how Rust teams can enforce dependency rules.", "evidence": "A commenter recommended it for setting dependency lint rules, specifically for security and licensing rather than package reputation.",
+      "evidence_sources": [{"comment_id":"50774745","comment_url":"https://news.ycombinator.com/item?id=50774745","author":"cmrdporcupine","excerpt":"For your specific question, you could look at cargo deny (https://github.com/EmbarkStudios/cargo-deny) which lets you set up rules to lint deps. But this is mostly about security and licensing. I'd like something that was more about \"reputation\" and \"cleanliness\"","kind":"recommendation","parent_comment_id":"50774623"}]
+    },
+    {
+      "name": "DanB/RSS", "category": "Apps & Side Projects", "thing_url": "https://codeberg.org/danb/rss", "hn_url": "https://news.ycombinator.com/item?id=50778105", "source_story_title": "RSS Still Works",
+      "summary": "Self-hosted RSS and Atom reader with a single timeline and feed tags.", "why_included": "A reader’s favorite offers a simpler alternative to feature-heavy feed readers.", "evidence": "A commenter called it their favorite RSS software and praised its simple configuration and one-page, tag-based view.",
+      "evidence_sources": [{"comment_id":"50778378","comment_url":"https://news.ycombinator.com/item?id=50778378","author":"6tree","excerpt":"I didn't see my favorite rss software listed. It's simply called rss https://codeberg.org/danb/rss Visually it looks like early versions of Google News and has a simple configuration file. Works very nicely if you just want to check one page and it will sort by tag.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Slate Truck", "category": "Hardware & Mobile", "thing_url": "https://www.slate.auto/en", "hn_url": "https://news.ycombinator.com/item?id=50770970", "source_story_title": "Google Play Integrity locks out alternative operating systems",
+      "summary": "Modular electric pickup without a built-in cellular modem in the base model.", "why_included": "The endorsement singles out an unusual design choice: connectivity is optional.", "evidence": "A commenter said the lack of a built-in modem was one of their favorite features and that the app wasn’t mandatory.",
+      "evidence_sources": [{"comment_id":"50774346","comment_url":"https://news.ycombinator.com/item?id=50774346","author":"rpdillon","excerpt":"One of my favorite features of the upcoming Slate truck is that it lacks any kind of cellular modem. There's still an app, but it isn't mandatory.","kind":"recommendation","parent_comment_id":"50773788"}]
+    },
+    {
+      "name": "Using spaced repetition systems to see through a piece of mathematics", "category": "Watch & Learn", "thing_url": "https://cognitivemedium.com/srs-mathematics", "hn_url": "https://news.ycombinator.com/item?id=50773386", "source_story_title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "summary": "Michael Nielsen’s essay on using flashcards to understand proofs, not just memorize them.", "why_included": "It gives a concrete learning technique for building intuition about a proof.", "evidence": "A commenter called the essay excellent and recommended it for using spaced repetition to understand complex subjects more deeply.",
+      "evidence_sources": [{"comment_id":"50776972","comment_url":"https://news.ycombinator.com/item?id=50776972","author":"andai","excerpt":"These two excellent articles on using spaced repetition systems to gain deeper insight into complex subjects. Using spaced repetition systems to see through a piece of mathematics","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Electric recycling of Portland cement at scale", "category": "Watch & Learn", "thing_url": "https://www.nature.com/articles/s41586-024-07338-8", "hn_url": "https://news.ycombinator.com/item?id=50723145", "source_story_title": "Making cement in seconds just needs a big microwave",
+      "summary": "Nature paper on recycling old cement in the same electric furnace as scrap steel.", "why_included": "The commenter pointed to a striking way to recycle two industrial materials together.", "evidence": "A commenter called the joint cement-and-steel recycling process neat and linked to the paper for more detail.",
+      "evidence_sources": [{"comment_id":"50775474","comment_url":"https://news.ycombinator.com/item?id=50775474","author":"foota","excerpt":"There's a neat process to recycle cement and steel together in an electric arc furnace.","kind":"recommendation","parent_comment_id":null}]
+    }
+  ]
+}

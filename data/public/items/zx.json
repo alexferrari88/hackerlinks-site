@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-06T05:16:53+01:00",
+  "id": "zx",
+  "last_seen_at": "2026-12-06T05:16:53+01:00",
+  "latest_mention_id": "2026-12-06:zx:50773105",
+  "mention_ids": [
+    "2026-12-06:zx:50773105"
+  ],
+  "name": "zx",
+  "slug": "zx",
+  "summary": "JavaScript toolkit for shell scripting, with argument escaping and subprocess helpers.",
+  "thing_url": "https://github.com/google/zx",
+  "times_seen": 1,
+  "why_included": "A hands-on endorsement points to a practical use inside agent scripting environments."
+}

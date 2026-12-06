@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter called the essay excellent and recommended it for using spaced repetition to understand complex subjects more deeply.",
+  "evidence_sources": [
+    {
+      "author": "andai",
+      "comment_id": "50776972",
+      "comment_url": "https://news.ycombinator.com/item?id=50776972",
+      "excerpt": "These two excellent articles on using spaced repetition systems to gain deeper insight into complex subjects. Using spaced repetition systems to see through a piece of mathematics",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50773386",
+  "id": "2026-12-06:using-spaced-repetition-systems-to-see-through-a-piece-of-mathematics:50773386",
+  "is_repeat": false,
+  "issue_id": "2026-12-06",
+  "item_id": "using-spaced-repetition-systems-to-see-through-a-piece-of-mathematics",
+  "rank": 8,
+  "seen_at": "2026-12-06T05:16:53+01:00",
+  "source_story_id": "50773386",
+  "source_story_title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)"
+}

@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended it for setting dependency lint rules, specifically for security and licensing rather than package reputation.",
+  "evidence_sources": [
+    {
+      "author": "cmrdporcupine",
+      "comment_id": "50774745",
+      "comment_url": "https://news.ycombinator.com/item?id=50774745",
+      "excerpt": "For your specific question, you could look at cargo deny (https://github.com/EmbarkStudios/cargo-deny) which lets you set up rules to lint deps. But this is mostly about security and licensing. I'd like something that was more about \"reputation\" and \"cleanliness\"",
+      "kind": "recommendation",
+      "parent_comment_id": "50774623"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50773105",
+  "id": "2026-12-06:cargo-deny:50773105",
+  "is_repeat": false,
+  "issue_id": "2026-12-06",
+  "item_id": "cargo-deny",
+  "rank": 5,
+  "seen_at": "2026-12-06T05:16:53+01:00",
+  "source_story_id": "50773105",
+  "source_story_title": "OpenAI mcpfs: MCP Filesystem Tools"
+}

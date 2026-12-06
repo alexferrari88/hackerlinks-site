@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter uses zx inside their agent\u2019s code execution environment and praised it for scripting there.",
+  "evidence_sources": [
+    {
+      "author": "jauntywundrkind",
+      "comment_id": "50776429",
+      "comment_url": "https://news.ycombinator.com/item?id=50776429",
+      "context": "first_hand_use",
+      "excerpt": "scripting from within codemode; I have zx in my codemode and it's great!",
+      "kind": "recommendation",
+      "parent_comment_id": "50775856"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50773105",
+  "id": "2026-12-06:zx:50773105",
+  "is_repeat": false,
+  "issue_id": "2026-12-06",
+  "item_id": "zx",
+  "rank": 4,
+  "seen_at": "2026-12-06T05:16:53+01:00",
+  "source_story_id": "50773105",
+  "source_story_title": "OpenAI mcpfs: MCP Filesystem Tools"
+}
