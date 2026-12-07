@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-07T05:17:45+01:00",
+  "id": "superpowers",
+  "last_seen_at": "2026-12-07T05:17:45+01:00",
+  "latest_mention_id": "2026-12-07:superpowers:50755200",
+  "mention_ids": [
+    "2026-12-07:superpowers:50755200"
+  ],
+  "name": "Superpowers",
+  "slug": "superpowers",
+  "summary": "Coding-agent skill pack for test-driven development and structured code review.",
+  "thing_url": "https://github.com/obra/superpowers",
+  "times_seen": 1,
+  "why_included": "The recommendation singles out testing and review rather than code generation."
+}

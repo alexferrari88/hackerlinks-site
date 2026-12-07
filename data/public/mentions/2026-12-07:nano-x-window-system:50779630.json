@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter praised Nano-X for running on a machine with just 4 MB of RAM and called it an excellent fit for the port.",
+  "evidence_sources": [
+    {
+      "author": "peter_d_sherman",
+      "comment_id": "50783747",
+      "comment_url": "https://news.ycombinator.com/item?id=50783747",
+      "excerpt": "The fact that Nano-X runs on a 4 MB ancient computer (that's 4 Megabytes (MB), NOT 4 Gigabytes (GB)!) is a testament to its great engineering! An excellent choice for this project!",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50779630",
+  "id": "2026-12-07:nano-x-window-system:50779630",
+  "is_repeat": false,
+  "issue_id": "2026-12-07",
+  "item_id": "nano-x-window-system",
+  "rank": 2,
+  "seen_at": "2026-12-07T05:17:45+01:00",
+  "source_story_id": "50779630",
+  "source_story_title": "Linux 7.3 on a stock 4 MB Macintosh Plus"
+}

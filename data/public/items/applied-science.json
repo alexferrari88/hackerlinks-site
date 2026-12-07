@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-07T05:17:45+01:00",
+  "id": "applied-science",
+  "last_seen_at": "2026-12-07T05:17:45+01:00",
+  "latest_mention_id": "2026-12-07:applied-science:50727227",
+  "mention_ids": [
+    "2026-12-07:applied-science:50727227"
+  ],
+  "name": "Applied Science",
+  "slug": "applied-science",
+  "summary": "Ben Krasnow\u2019s YouTube channel on building lab instruments and running hands-on experiments.",
+  "thing_url": "https://www.youtube.com/@AppliedScience",
+  "times_seen": 1,
+  "why_included": "The channel recommendation gives readers a way to explore beyond the microscope build."
+}

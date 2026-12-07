@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-07T05:17:45+01:00",
+  "id": "owls-in-towels",
+  "last_seen_at": "2026-12-07T05:17:45+01:00",
+  "latest_mention_id": "2026-12-07:owls-in-towels:50761662",
+  "mention_ids": [
+    "2026-12-07:owls-in-towels:50761662"
+  ],
+  "name": "Owls in Towels",
+  "slug": "owls-in-towels",
+  "summary": "Photo gallery of rescue owls wrapped in towels for weigh-ins and treatment.",
+  "thing_url": "https://owlsintowels.org/",
+  "times_seen": 1,
+  "why_included": "The gallery does exactly what its name promises, down to the footer pun."
+}

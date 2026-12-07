@@ -1,15 +1,16 @@
 {
   "first_seen_at": "2026-04-20T21:28:51Z",
   "id": "koreader",
-  "last_seen_at": "2026-04-20T21:28:51Z",
-  "latest_mention_id": "2026-04-20:koreader:47835775",
+  "last_seen_at": "2026-12-07T05:17:45+01:00",
+  "latest_mention_id": "2026-12-07:koreader:50785178",
   "mention_ids": [
-    "2026-04-20:koreader:47835775"
+    "2026-04-20:koreader:47835775",
+    "2026-12-07:koreader:50785178"
   ],
   "name": "KOReader",
   "slug": "koreader",
-  "summary": "Customizable ebook reader app for dedicated e-readers.",
+  "summary": "Open-source e-ink reader app for EPUBs and PDFs on Kindle and Kobo.",
   "thing_url": "https://koreader.rocks/",
-  "times_seen": 1,
-  "why_included": "Positive report on a concrete alternative reading app."
+  "times_seen": 2,
+  "why_included": "Daily use on an older Paperwhite makes a practical case for revisiting this reader."
 }

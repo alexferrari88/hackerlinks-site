@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter called the site delightful and singled out its owl-themed copyright pun.",
+  "evidence_sources": [
+    {
+      "author": "goose-",
+      "comment_id": "50780466",
+      "comment_url": "https://news.ycombinator.com/item?id=50780466",
+      "excerpt": "Delightful. Owl rights reserved is a nice touch :)",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50761662",
+  "id": "2026-12-07:owls-in-towels:50761662",
+  "is_repeat": false,
+  "issue_id": "2026-12-07",
+  "item_id": "owls-in-towels",
+  "rank": 5,
+  "seen_at": "2026-12-07T05:17:45+01:00",
+  "source_story_id": "50761662",
+  "source_story_title": "Owls in Towels"
+}

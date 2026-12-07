@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter said discovering the directory showed them how much variety they had missed and made it fun to seek out different apples.",
+  "evidence_sources": [
+    {
+      "author": "withinrafael",
+      "comment_id": "50787498",
+      "comment_url": "https://news.ycombinator.com/item?id=50787498",
+      "context": "first_hand_use",
+      "excerpt": "It wasn't until I stumbled on https://www.orangepippin.com/varieties/apples that I realized how wide the spectrum of apple varieties was and it was fun to hunt down and try as many as I could.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50716851",
+  "id": "2026-12-07:orange-pippin:50716851",
+  "is_repeat": false,
+  "issue_id": "2026-12-07",
+  "item_id": "orange-pippin",
+  "rank": 4,
+  "seen_at": "2026-12-07T05:17:45+01:00",
+  "source_story_id": "50716851",
+  "source_story_title": "I randomly started caring about coconut water"
+}

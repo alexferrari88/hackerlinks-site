@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-07T05:17:45+01:00",
+  "id": "platos-key",
+  "last_seen_at": "2026-12-07T05:17:45+01:00",
+  "latest_mention_id": "2026-12-07:platos-key:50780294",
+  "mention_ids": [
+    "2026-12-07:platos-key:50780294"
+  ],
+  "name": "Plato\u2019s Key",
+  "slug": "platos-key",
+  "summary": "Research write-up showing how a rotation and scale transfer factual recall between language models.",
+  "thing_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+  "times_seen": 1,
+  "why_included": "The post gives a concrete demonstration of what it means for models to share representations."
+}

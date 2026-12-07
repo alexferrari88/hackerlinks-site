@@ -5573,8 +5573,8 @@
     {
       "name": "KOReader",
       "first_reported_at": "2026-04-20T21:28:51Z",
-      "last_reported_at": "2026-04-20T21:28:51Z",
-      "times_reported": 1
+      "last_reported_at": "2026-12-07T05:17:45+01:00",
+      "times_reported": 2
     },
     {
       "name": "Kotlin Multiplatform",
@@ -13770,6 +13770,54 @@
       "name": "Electric recycling of Portland cement at scale",
       "first_reported_at": "2026-12-06T05:16:53+01:00",
       "last_reported_at": "2026-12-06T05:16:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Superpowers",
+      "first_reported_at": "2026-12-07T05:17:45+01:00",
+      "last_reported_at": "2026-12-07T05:17:45+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Nano-X Window System",
+      "first_reported_at": "2026-12-07T05:17:45+01:00",
+      "last_reported_at": "2026-12-07T05:17:45+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Orange Pippin",
+      "first_reported_at": "2026-12-07T05:17:45+01:00",
+      "last_reported_at": "2026-12-07T05:17:45+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Owls in Towels",
+      "first_reported_at": "2026-12-07T05:17:45+01:00",
+      "last_reported_at": "2026-12-07T05:17:45+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Plato’s Key",
+      "first_reported_at": "2026-12-07T05:17:45+01:00",
+      "last_reported_at": "2026-12-07T05:17:45+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Music Theory for the 21st-Century Classroom",
+      "first_reported_at": "2026-12-07T05:17:45+01:00",
+      "last_reported_at": "2026-12-07T05:17:45+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Applied Science",
+      "first_reported_at": "2026-12-07T05:17:45+01:00",
+      "last_reported_at": "2026-12-07T05:17:45+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Action Retro",
+      "first_reported_at": "2026-12-07T05:17:45+01:00",
+      "last_reported_at": "2026-12-07T05:17:45+01:00",
       "times_reported": 1
     }
   ]

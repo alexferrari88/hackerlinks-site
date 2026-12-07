@@ -1,0 +1,23 @@
+{
+  "evidence": "A daily Paperwhite user preferred KOReader to the stock interface, which they described as sluggish and ad-heavy.",
+  "evidence_sources": [
+    {
+      "author": "mik1998",
+      "comment_id": "50786075",
+      "comment_url": "https://news.ycombinator.com/item?id=50786075",
+      "context": "first_hand_use",
+      "excerpt": "I use a Kindle PW4 I bought in 2019 daily. I jailbroke it some 5 years ago and it's still my primary reader for text (I bought a Kobo Elipsa for PDFs with a larger screen size); KOReader is brutally superior to the default AD-ridden UI, which besides shoving ads into your face 24/7, is sluggish and takes much longer to render everything.",
+      "kind": "comparison",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50785178",
+  "id": "2026-12-07:koreader:50785178",
+  "is_repeat": true,
+  "issue_id": "2026-12-07",
+  "item_id": "koreader",
+  "rank": 3,
+  "seen_at": "2026-12-07T05:17:45+01:00",
+  "source_story_id": "50785178",
+  "source_story_title": "Using Kindle Paperwhite first gen (5th gen) in 2026"
+}

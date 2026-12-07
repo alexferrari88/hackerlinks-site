@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter praised the channel even while expressing little enthusiasm for AI-assisted porting projects.",
+  "evidence_sources": [
+    {
+      "author": "wasabinator",
+      "comment_id": "50780255",
+      "comment_url": "https://news.ycombinator.com/item?id=50780255",
+      "excerpt": "Love ActionRetro channel to bits, but find it hard to get excited about X runs on Y initiatives when they are all vibes.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50779630",
+  "id": "2026-12-07:action-retro:50779630",
+  "is_repeat": false,
+  "issue_id": "2026-12-07",
+  "item_id": "action-retro",
+  "rank": 9,
+  "seen_at": "2026-12-07T05:17:45+01:00",
+  "source_story_id": "50779630",
+  "source_story_title": "Linux 7.3 on a stock 4 MB Macintosh Plus"
+}

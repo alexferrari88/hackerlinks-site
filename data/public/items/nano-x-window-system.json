@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-07T05:17:45+01:00",
+  "id": "nano-x-window-system",
+  "last_seen_at": "2026-12-07T05:17:45+01:00",
+  "latest_mention_id": "2026-12-07:nano-x-window-system:50779630",
+  "mention_ids": [
+    "2026-12-07:nano-x-window-system:50779630"
+  ],
+  "name": "Nano-X Window System",
+  "slug": "nano-x-window-system",
+  "summary": "Lightweight window system small enough to run on a 4 MB Macintosh Plus.",
+  "thing_url": "https://github.com/ghaerr/microwindows",
+  "times_seen": 1,
+  "why_included": "The Macintosh Plus port gives a concrete example of how little memory the window system can work with."
+}

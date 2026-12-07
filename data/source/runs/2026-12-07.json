@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "run_date": "2026-12-07",
+  "generated_at": "2026-12-07T05:17:45+01:00",
+  "summary": "HN commenters recommend coding-agent review skills, a tiny window system, and an apple directory that turns shopping into a scavenger hunt.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "9 items surfaced | 30/30 HN front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-07.json", "sha256": "c47c586ef3b391ee89729cbbe6eb9a7158708a414ca2863a36fbed5f09924d24", "bytes": 2858701, "crawl_complete": true, "story_count": 30, "comment_count": 4683, "fetched_item_count": 4713, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "Superpowers", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/obra/superpowers", "hn_url": "https://news.ycombinator.com/item?id=50755200", "source_story_title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+      "summary": "Coding-agent skill pack for test-driven development and structured code review.", "why_included": "The recommendation singles out testing and review rather than code generation.", "evidence": "A commenter strongly recommended the plugin for its testing and code review capabilities.",
+      "evidence_sources": [{"comment_id":"50784696","comment_url":"https://news.ycombinator.com/item?id=50784696","author":"NinjaTrance","excerpt":"I strongly recommend the plugin `obra/superpowers` for the strong testing and code review capabilities:","kind":"recommendation","parent_comment_id":"50783939"}]
+    },
+    {
+      "name": "Nano-X Window System", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/ghaerr/microwindows", "hn_url": "https://news.ycombinator.com/item?id=50779630", "source_story_title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "summary": "Lightweight window system small enough to run on a 4 MB Macintosh Plus.", "why_included": "The Macintosh Plus port gives a concrete example of how little memory the window system can work with.", "evidence": "A commenter praised Nano-X for running on a machine with just 4 MB of RAM and called it an excellent fit for the port.",
+      "evidence_sources": [{"comment_id":"50783747","comment_url":"https://news.ycombinator.com/item?id=50783747","author":"peter_d_sherman","excerpt":"The fact that Nano-X runs on a 4 MB ancient computer (that's 4 Megabytes (MB), NOT 4 Gigabytes (GB)!) is a testament to its great engineering! An excellent choice for this project!","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "KOReader", "category": "Apps & Side Projects", "thing_url": "https://koreader.rocks/", "hn_url": "https://news.ycombinator.com/item?id=50785178", "source_story_title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "summary": "Open-source e-ink reader app for EPUBs and PDFs on Kindle and Kobo.", "why_included": "Daily use on an older Paperwhite makes a practical case for revisiting this reader.", "evidence": "A daily Paperwhite user preferred KOReader to the stock interface, which they described as sluggish and ad-heavy.",
+      "evidence_sources": [{"comment_id":"50786075","comment_url":"https://news.ycombinator.com/item?id=50786075","author":"mik1998","excerpt":"I use a Kindle PW4 I bought in 2019 daily. I jailbroke it some 5 years ago and it's still my primary reader for text (I bought a Kobo Elipsa for PDFs with a larger screen size); KOReader is brutally superior to the default AD-ridden UI, which besides shoving ads into your face 24/7, is sluggish and takes much longer to render everything.","kind":"comparison","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Orange Pippin", "category": "Apps & Side Projects", "thing_url": "https://www.orangepippin.com/varieties/apples", "hn_url": "https://news.ycombinator.com/item?id=50716851", "source_story_title": "I randomly started caring about coconut water",
+      "summary": "Apple variety directory with tasting notes and tips for identifying unfamiliar cultivars.", "why_included": "The directory turned an ordinary grocery choice into a tasting project for one reader.", "evidence": "A commenter said discovering the directory showed them how much variety they had missed and made it fun to seek out different apples.",
+      "evidence_sources": [{"comment_id":"50787498","comment_url":"https://news.ycombinator.com/item?id=50787498","author":"withinrafael","excerpt":"It wasn't until I stumbled on https://www.orangepippin.com/varieties/apples that I realized how wide the spectrum of apple varieties was and it was fun to hunt down and try as many as I could.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Owls in Towels", "category": "Apps & Side Projects", "thing_url": "https://owlsintowels.org/", "hn_url": "https://news.ycombinator.com/item?id=50761662", "source_story_title": "Owls in Towels",
+      "summary": "Photo gallery of rescue owls wrapped in towels for weigh-ins and treatment.", "why_included": "The gallery does exactly what its name promises, down to the footer pun.", "evidence": "A commenter called the site delightful and singled out its owl-themed copyright pun.",
+      "evidence_sources": [{"comment_id":"50780466","comment_url":"https://news.ycombinator.com/item?id=50780466","author":"goose-","excerpt":"Delightful. Owl rights reserved is a nice touch :)","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Plato’s Key", "category": "Watch & Learn", "thing_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key", "hn_url": "https://news.ycombinator.com/item?id=50780294", "source_story_title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "summary": "Research write-up showing how a rotation and scale transfer factual recall between language models.", "why_included": "The post gives a concrete demonstration of what it means for models to share representations.", "evidence": "A commenter found the knowledge transfer impressive and highlighted what it might suggest about shared representations.",
+      "evidence_sources": [{"comment_id":"50785041","comment_url":"https://news.ycombinator.com/item?id=50785041","author":"mentalgear","excerpt":"This is impressive. Not only regarding knowledge transfer between models, but the idea of a general concept of reality.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Music Theory for the 21st-Century Classroom", "category": "Watch & Learn", "thing_url": "https://musictheory.pugetsound.edu/mt21c/MusicTheory.html", "hn_url": "https://news.ycombinator.com/item?id=50780145", "source_story_title": "Open Music Theory",
+      "summary": "Free online textbook covering music theory fundamentals, harmony, form, and more.", "why_included": "A reader pointed to a specific textbook they found useful, not just a list of resources.", "evidence": "A commenter in the Open Music Theory thread said they had found this textbook useful.",
+      "evidence_sources": [{"comment_id":"50783874","comment_url":"https://news.ycombinator.com/item?id=50783874","author":"javcasas","excerpt":"I have found useful this one too:","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Applied Science", "category": "Watch & Learn", "thing_url": "https://www.youtube.com/@AppliedScience", "hn_url": "https://news.ycombinator.com/item?id=50727227", "source_story_title": "Two-Photon Mesoscope",
+      "summary": "Ben Krasnow’s YouTube channel on building lab instruments and running hands-on experiments.", "why_included": "The channel recommendation gives readers a way to explore beyond the microscope build.", "evidence": "A commenter called Applied Science one of the best channels on YouTube.",
+      "evidence_sources": [{"comment_id":"50782110","comment_url":"https://news.ycombinator.com/item?id=50782110","author":"UltraSane","excerpt":"His channel https://www.youtube.com/@AppliedScience is one of the best on YouTube.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Action Retro", "category": "Watch & Learn", "thing_url": "https://www.youtube.com/@ActionRetro", "hn_url": "https://news.ycombinator.com/item?id=50779630", "source_story_title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "summary": "YouTube channel about tinkering with vintage computers, especially classic Macs.", "why_included": "The endorsement was for the channel itself, independent of the Linux port.", "evidence": "A commenter praised the channel even while expressing little enthusiasm for AI-assisted porting projects.",
+      "evidence_sources": [{"comment_id":"50780255","comment_url":"https://news.ycombinator.com/item?id=50780255","author":"wasabinator","excerpt":"Love ActionRetro channel to bits, but find it hard to get excited about X runs on Y initiatives when they are all vibes.","kind":"recommendation","parent_comment_id":null}]
+    }
+  ]
+}

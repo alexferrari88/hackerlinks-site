@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-07T05:17:45+01:00",
+  "id": "orange-pippin",
+  "last_seen_at": "2026-12-07T05:17:45+01:00",
+  "latest_mention_id": "2026-12-07:orange-pippin:50716851",
+  "mention_ids": [
+    "2026-12-07:orange-pippin:50716851"
+  ],
+  "name": "Orange Pippin",
+  "slug": "orange-pippin",
+  "summary": "Apple variety directory with tasting notes and tips for identifying unfamiliar cultivars.",
+  "thing_url": "https://www.orangepippin.com/varieties/apples",
+  "times_seen": 1,
+  "why_included": "The directory turned an ordinary grocery choice into a tasting project for one reader."
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-07T05:17:45+01:00",
+  "id": "action-retro",
+  "last_seen_at": "2026-12-07T05:17:45+01:00",
+  "latest_mention_id": "2026-12-07:action-retro:50779630",
+  "mention_ids": [
+    "2026-12-07:action-retro:50779630"
+  ],
+  "name": "Action Retro",
+  "slug": "action-retro",
+  "summary": "YouTube channel about tinkering with vintage computers, especially classic Macs.",
+  "thing_url": "https://www.youtube.com/@ActionRetro",
+  "times_seen": 1,
+  "why_included": "The endorsement was for the channel itself, independent of the Linux port."
+}

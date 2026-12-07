@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter strongly recommended the plugin for its testing and code review capabilities.",
+  "evidence_sources": [
+    {
+      "author": "NinjaTrance",
+      "comment_id": "50784696",
+      "comment_url": "https://news.ycombinator.com/item?id=50784696",
+      "excerpt": "I strongly recommend the plugin `obra/superpowers` for the strong testing and code review capabilities:",
+      "kind": "recommendation",
+      "parent_comment_id": "50783939"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50755200",
+  "id": "2026-12-07:superpowers:50755200",
+  "is_repeat": false,
+  "issue_id": "2026-12-07",
+  "item_id": "superpowers",
+  "rank": 1,
+  "seen_at": "2026-12-07T05:17:45+01:00",
+  "source_story_id": "50755200",
+  "source_story_title": "Stanford Lecture: Dr. Don Knuth \u2013 Claude and the Art of Computer Programming"
+}

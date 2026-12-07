@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter in the Open Music Theory thread said they had found this textbook useful.",
+  "evidence_sources": [
+    {
+      "author": "javcasas",
+      "comment_id": "50783874",
+      "comment_url": "https://news.ycombinator.com/item?id=50783874",
+      "context": "first_hand_use",
+      "excerpt": "I have found useful this one too:",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50780145",
+  "id": "2026-12-07:music-theory-for-the-21st-century-classroom:50780145",
+  "is_repeat": false,
+  "issue_id": "2026-12-07",
+  "item_id": "music-theory-for-the-21st-century-classroom",
+  "rank": 7,
+  "seen_at": "2026-12-07T05:17:45+01:00",
+  "source_story_id": "50780145",
+  "source_story_title": "Open Music Theory"
+}
