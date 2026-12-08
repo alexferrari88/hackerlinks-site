@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-08T05:18:07+01:00",
+  "id": "solidcraft",
+  "last_seen_at": "2026-12-08T05:18:07+01:00",
+  "latest_mention_id": "2026-12-08:solidcraft:50790663",
+  "mention_ids": [
+    "2026-12-08:solidcraft:50790663"
+  ],
+  "name": "SolidCraft",
+  "slug": "solidcraft",
+  "summary": "Open-source parametric CAD for desktop and browser, with editable sketches and feature history.",
+  "thing_url": "https://solidcraft.io/",
+  "times_seen": 1,
+  "why_included": "A FreeCAD user made a concrete case for switching based on familiar modeling steps."
+}

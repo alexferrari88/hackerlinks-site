@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-08T05:18:07+01:00",
+  "id": "omnifocus",
+  "last_seen_at": "2026-12-08T05:18:07+01:00",
+  "latest_mention_id": "2026-12-08:omnifocus:50792816",
+  "mention_ids": [
+    "2026-12-08:omnifocus:50792816"
+  ],
+  "name": "OmniFocus",
+  "slug": "omnifocus",
+  "summary": "Task manager built around projects, tags, and custom views for Apple devices and the web.",
+  "thing_url": "https://www.omnigroup.com/omnifocus",
+  "times_seen": 1,
+  "why_included": "The recommendation comes from a paying user who clearly distinguishes the app from a home-built clone."
+}

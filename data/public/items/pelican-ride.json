@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-08T05:18:07+01:00",
+  "id": "pelican-ride",
+  "last_seen_at": "2026-12-08T05:18:07+01:00",
+  "latest_mention_id": "2026-12-08:pelican-ride:50790743",
+  "mention_ids": [
+    "2026-12-08:pelican-ride:50790743"
+  ],
+  "name": "Pelican Ride",
+  "slug": "pelican-ride",
+  "summary": "Interactive 3D ASCII animation of a bicycling pelican you can make squawk.",
+  "thing_url": "https://chetaslua.github.io/pelican-ride/",
+  "times_seen": 1,
+  "why_included": "The single-block rendering constraint makes for a playful browser demo."
+}

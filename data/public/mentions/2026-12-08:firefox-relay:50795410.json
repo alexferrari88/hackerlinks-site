@@ -1,0 +1,23 @@
+{
+  "evidence": "A user liked being able to block promotions while still getting transaction emails.",
+  "evidence_sources": [
+    {
+      "author": "abawany",
+      "comment_id": "50797818",
+      "comment_url": "https://news.ycombinator.com/item?id=50797818",
+      "context": "first_hand_use",
+      "excerpt": "I've been using the Firefox Relay service and have been happy with it. Its filters for disabling \"promos\" while allowing transaction-related emails to come through has been great.",
+      "kind": "recommendation",
+      "parent_comment_id": "50796527"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50795410",
+  "id": "2026-12-08:firefox-relay:50795410",
+  "is_repeat": false,
+  "issue_id": "2026-12-08",
+  "item_id": "firefox-relay",
+  "rank": 4,
+  "seen_at": "2026-12-08T05:18:07+01:00",
+  "source_story_id": "50795410",
+  "source_story_title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?"
+}

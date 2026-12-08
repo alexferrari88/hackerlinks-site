@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-08T05:18:07+01:00",
+  "id": "advanced-engineering-mathematics",
+  "last_seen_at": "2026-12-08T05:18:07+01:00",
+  "latest_mention_id": "2026-12-08:advanced-engineering-mathematics:50798828",
+  "mention_ids": [
+    "2026-12-08:advanced-engineering-mathematics:50798828"
+  ],
+  "name": "Advanced Engineering Mathematics",
+  "slug": "advanced-engineering-mathematics",
+  "summary": "Erwin Kreyszig\u2019s exercise-heavy textbook covering differential equations, linear algebra, and more.",
+  "thing_url": "https://www.wiley.com/en-us/shop/general-introductory-mathematics/advanced-engineering-mathematics-10th-edition-p-9781119446842",
+  "times_seen": 1,
+  "why_included": "The recommendation comes from someone who worked every exercise and could name what stuck."
+}

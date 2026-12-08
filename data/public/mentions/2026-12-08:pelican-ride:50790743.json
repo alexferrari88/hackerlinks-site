@@ -1,0 +1,30 @@
+{
+  "evidence": "Commenters praised the surprising animation and the engaging interactions.",
+  "evidence_sources": [
+    {
+      "author": "conkeisterdoor",
+      "comment_id": "50791290",
+      "comment_url": "https://news.ycombinator.com/item?id=50791290",
+      "excerpt": "I have to say, I don't know what I was expecting before clicking the link, but it definitely wasn't that. Very cool animation!",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "astrobiased",
+      "comment_id": "50792091",
+      "comment_url": "https://news.ycombinator.com/item?id=50792091",
+      "excerpt": "This is novel, very creative, and engaging interactions.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50790743",
+  "id": "2026-12-08:pelican-ride:50790743",
+  "is_repeat": false,
+  "issue_id": "2026-12-08",
+  "item_id": "pelican-ride",
+  "rank": 6,
+  "seen_at": "2026-12-08T05:18:07+01:00",
+  "source_story_id": "50790743",
+  "source_story_title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>"
+}

@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "run_date": "2026-12-08",
+  "generated_at": "2026-12-08T05:18:07+01:00",
+  "summary": "HN commenters recommend browser-based CAD, satellite links for remote sensors, and a surprisingly lively ASCII pelican.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "9 items surfaced | 30/30 HN front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-08.json", "sha256": "c6a0ca7e239fa291d8cb7fab496e7c71d64725abf21308878b78f33460aa9b74", "bytes": 3466181, "crawl_complete": true, "story_count": 30, "comment_count": 5604, "fetched_item_count": 5634, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "SolidCraft", "category": "Dev Tools & Workflows", "thing_url": "https://solidcraft.io/", "hn_url": "https://news.ycombinator.com/item?id=50790663", "source_story_title": "FreeCAD 26.3 released, moving to three releases a year",
+      "summary": "Open-source parametric CAD for desktop and browser, with editable sketches and feature history.", "why_included": "A FreeCAD user made a concrete case for switching based on familiar modeling steps.", "evidence": "A commenter found SolidCraft easier for tasks they repeatedly had to look up in FreeCAD and said they could follow Fusion 360 tutorials in it.",
+      "evidence_sources": [{"comment_id":"50800744","comment_url":"https://news.ycombinator.com/item?id=50800744","author":"tverbeure","excerpt":"SolidCraft is 2 months old and allows me to effortlessly create things that I had to research time and time again with FreeCAD (In the past 8 years, I must have spent more than 100 hours on and off with FreeCAD.) I can watch a Fusion360 tutorial video and with high confidence follow the same steps in SolidCraft.","kind":"comparison","context":"first_hand_use","parent_comment_id":"50795495"}]
+    },
+    {
+      "name": "Cohere Transcribe 2", "category": "AI & Local Models", "thing_url": "https://cohere.com/blog/transcribe-2", "hn_url": "https://news.ycombinator.com/item?id=50799662", "source_story_title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "summary": "Open-weight speech recognition model that one HN reader praised after transcribing a Greek video.", "why_included": "The Greek video is a concrete multilingual test rather than a benchmark claim.", "evidence": "A commenter reported a very good result on one professionally shot Greek video.",
+      "evidence_sources": [{"comment_id":"50803285","comment_url":"https://news.ycombinator.com/item?id=50803285","author":"stavros","excerpt":"I just transcribed a (professionally shot) Greek video with Cohere Transcribe 2, and it was very good. It's one datapoint, but yeah, no complaints.","kind":"recommendation","context":"evaluated","parent_comment_id":"50800331"}]
+    },
+    {
+      "name": "Lacuna Space", "category": "Privacy & Networking", "thing_url": "https://lacuna-space.com/", "hn_url": "https://news.ycombinator.com/item?id=50793627", "source_story_title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "summary": "Satellite network for sending small readings from battery-powered sensors beyond cell coverage.", "why_included": "A hands-on dev-kit recommendation points to an option where terrestrial networks do not reach.", "evidence": "A commenter called Lacuna their favorite company in the space and was impressed by the dev kit's ability to send data by satellite.",
+      "evidence_sources": [{"comment_id":"50797740","comment_url":"https://news.ycombinator.com/item?id=50797740","author":"dansitu","excerpt":"My favorite company in this area is Lacuna Space, who have a constellation of satellites that can communicate with LoRA nodes while still being ultra low power: https://lacuna-space.com/ I've played with their dev kit and it's mind blowing to be able to send data from anywhere on the planet for a few hundred bucks a year.","kind":"recommendation","context":"evaluated","parent_comment_id":null}]
+    },
+    {
+      "name": "Firefox Relay", "category": "Privacy & Networking", "thing_url": "https://relay.firefox.com/", "hn_url": "https://news.ycombinator.com/item?id=50795410", "source_story_title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "summary": "Mozilla email aliases that can block promotions while letting receipts through on Premium.", "why_included": "The endorsement names an everyday benefit beyond hiding your address.", "evidence": "A user liked being able to block promotions while still getting transaction emails.",
+      "evidence_sources": [{"comment_id":"50797818","comment_url":"https://news.ycombinator.com/item?id=50797818","author":"abawany","excerpt":"I've been using the Firefox Relay service and have been happy with it. Its filters for disabling \"promos\" while allowing transaction-related emails to come through has been great.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50796527"}]
+    },
+    {
+      "name": "OmniFocus", "category": "Apps & Side Projects", "thing_url": "https://www.omnigroup.com/omnifocus", "hn_url": "https://news.ycombinator.com/item?id=50792816", "source_story_title": "So all software is free as in money now?",
+      "summary": "Task manager built around projects, tags, and custom views for Apple devices and the web.", "why_included": "The recommendation comes from a paying user who clearly distinguishes the app from a home-built clone.", "evidence": "A desktop license holder called OmniFocus their favorite to-do app.",
+      "evidence_sources": [{"comment_id":"50796269","comment_url":"https://news.ycombinator.com/item?id=50796269","author":"tombert","excerpt":"My favorite organization/TODO application is OmniFocus. It's very good and I have a license to the desktop version, but it annoyingly only works on Mac and iOS.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Pelican Ride", "category": "Apps & Side Projects", "thing_url": "https://chetaslua.github.io/pelican-ride/", "hn_url": "https://news.ycombinator.com/item?id=50790743", "source_story_title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "summary": "Interactive 3D ASCII animation of a bicycling pelican you can make squawk.", "why_included": "The single-block rendering constraint makes for a playful browser demo.", "evidence": "Commenters praised the surprising animation and the engaging interactions.",
+      "evidence_sources": [{"comment_id":"50791290","comment_url":"https://news.ycombinator.com/item?id=50791290","author":"conkeisterdoor","excerpt":"I have to say, I don't know what I was expecting before clicking the link, but it definitely wasn't that. Very cool animation!","kind":"recommendation","parent_comment_id":null},{"comment_id":"50792091","comment_url":"https://news.ycombinator.com/item?id=50792091","author":"astrobiased","excerpt":"This is novel, very creative, and engaging interactions.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Signal and Power Integrity – Simplified", "category": "Watch & Learn", "thing_url": "https://www.pearson.com/en-us/subject-catalog/p/Bogatin-Signal-and-Power-Integrity-Simplified-3rd-Edition/P200000000140", "hn_url": "https://news.ycombinator.com/item?id=50753954", "source_story_title": "Electronic hardware design rules",
+      "summary": "Eric Bogatin’s guide to why circuit-board design rules work and when they don’t.", "why_included": "It answers the more useful question behind a design checklist: when does the rule apply?", "evidence": "A commenter strongly recommended Bogatin’s book for understanding when common design guidelines help or hurt.",
+      "evidence_sources": [{"comment_id":"50794827","comment_url":"https://news.ycombinator.com/item?id=50794827","author":"tonyarkles","excerpt":"I highly recommend Eric Bogatin's signal integrity book for really understanding the \"why\" of a lot of the guidelines and when they're helpful or harmful.","kind":"recommendation","parent_comment_id":"50791990"}]
+    },
+    {
+      "name": "Advanced Engineering Mathematics", "category": "Watch & Learn", "thing_url": "https://www.wiley.com/en-us/shop/general-introductory-mathematics/advanced-engineering-mathematics-10th-edition-p-9781119446842", "hn_url": "https://news.ycombinator.com/item?id=50798828", "source_story_title": "Thank You HN: Six Years of Mathematics",
+      "summary": "Erwin Kreyszig’s exercise-heavy textbook covering differential equations, linear algebra, and more.", "why_included": "The recommendation comes from someone who worked every exercise and could name what stuck.", "evidence": "A reader worked through the book cover to cover and credited it with building a foundation in differential equations, linear algebra, vector calculus, and complex analysis.",
+      "evidence_sources": [{"comment_id":"50800277","comment_url":"https://news.ycombinator.com/item?id=50800277","author":"susam","excerpt":"One thing I did well back then was to work through the book Advanced Engineering Mathematics by Erwin Kreyszig from cover to cover, solving every exercise problem along the way. That gave me a fairly good foundation in areas like differential equations, linear algebra, vector calculus and complex analysis.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50800062"}]
+    },
+    {
+      "name": "Times Tables Rock Stars", "category": "Watch & Learn", "thing_url": "https://ttrockstars.com/", "hn_url": "https://news.ycombinator.com/item?id=50724117", "source_story_title": "When your kids cut snowflakes this December, teach them prime factorization",
+      "summary": "Multiplication practice game that adapts questions to what each child needs to work on.", "why_included": "A parent’s account explains where adaptive practice helped: targeting weak spots without overload.", "evidence": "A parent praised the spaced practice for giving their child useful questions without overwhelming them.",
+      "evidence_sources": [{"comment_id":"50796642","comment_url":"https://news.ycombinator.com/item?id=50796642","author":"IanCal","excerpt":"we used times table rock stars which is basically spaced repetition and rewards, but it’s been great for how it keeps the questions so that the kid gets things they need to work on but not overwhelmed.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50794164"}]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter reported a very good result on one professionally shot Greek video.",
+  "evidence_sources": [
+    {
+      "author": "stavros",
+      "comment_id": "50803285",
+      "comment_url": "https://news.ycombinator.com/item?id=50803285",
+      "context": "evaluated",
+      "excerpt": "I just transcribed a (professionally shot) Greek video with Cohere Transcribe 2, and it was very good. It's one datapoint, but yeah, no complaints.",
+      "kind": "recommendation",
+      "parent_comment_id": "50800331"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50799662",
+  "id": "2026-12-08:cohere-transcribe-2:50799662",
+  "is_repeat": false,
+  "issue_id": "2026-12-08",
+  "item_id": "cohere-transcribe-2",
+  "rank": 2,
+  "seen_at": "2026-12-08T05:18:07+01:00",
+  "source_story_id": "50799662",
+  "source_story_title": "Cohere Transcribe 2: Open-Weight Speech Recognition"
+}

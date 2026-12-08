@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-08T05:18:07+01:00",
+  "id": "firefox-relay",
+  "last_seen_at": "2026-12-08T05:18:07+01:00",
+  "latest_mention_id": "2026-12-08:firefox-relay:50795410",
+  "mention_ids": [
+    "2026-12-08:firefox-relay:50795410"
+  ],
+  "name": "Firefox Relay",
+  "slug": "firefox-relay",
+  "summary": "Mozilla email aliases that can block promotions while letting receipts through on Premium.",
+  "thing_url": "https://relay.firefox.com/",
+  "times_seen": 1,
+  "why_included": "The endorsement names an everyday benefit beyond hiding your address."
+}

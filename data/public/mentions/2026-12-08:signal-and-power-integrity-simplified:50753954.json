@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter strongly recommended Bogatin\u2019s book for understanding when common design guidelines help or hurt.",
+  "evidence_sources": [
+    {
+      "author": "tonyarkles",
+      "comment_id": "50794827",
+      "comment_url": "https://news.ycombinator.com/item?id=50794827",
+      "excerpt": "I highly recommend Eric Bogatin's signal integrity book for really understanding the \"why\" of a lot of the guidelines and when they're helpful or harmful.",
+      "kind": "recommendation",
+      "parent_comment_id": "50791990"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50753954",
+  "id": "2026-12-08:signal-and-power-integrity-simplified:50753954",
+  "is_repeat": false,
+  "issue_id": "2026-12-08",
+  "item_id": "signal-and-power-integrity-simplified",
+  "rank": 7,
+  "seen_at": "2026-12-08T05:18:07+01:00",
+  "source_story_id": "50753954",
+  "source_story_title": "Electronic hardware design rules"
+}

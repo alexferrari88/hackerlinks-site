@@ -1,0 +1,23 @@
+{
+  "evidence": "A desktop license holder called OmniFocus their favorite to-do app.",
+  "evidence_sources": [
+    {
+      "author": "tombert",
+      "comment_id": "50796269",
+      "comment_url": "https://news.ycombinator.com/item?id=50796269",
+      "context": "first_hand_use",
+      "excerpt": "My favorite organization/TODO application is OmniFocus. It's very good and I have a license to the desktop version, but it annoyingly only works on Mac and iOS.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50792816",
+  "id": "2026-12-08:omnifocus:50792816",
+  "is_repeat": false,
+  "issue_id": "2026-12-08",
+  "item_id": "omnifocus",
+  "rank": 5,
+  "seen_at": "2026-12-08T05:18:07+01:00",
+  "source_story_id": "50792816",
+  "source_story_title": "So all software is free as in money now?"
+}

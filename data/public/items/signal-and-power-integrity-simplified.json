@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-08T05:18:07+01:00",
+  "id": "signal-and-power-integrity-simplified",
+  "last_seen_at": "2026-12-08T05:18:07+01:00",
+  "latest_mention_id": "2026-12-08:signal-and-power-integrity-simplified:50753954",
+  "mention_ids": [
+    "2026-12-08:signal-and-power-integrity-simplified:50753954"
+  ],
+  "name": "Signal and Power Integrity \u2013 Simplified",
+  "slug": "signal-and-power-integrity-simplified",
+  "summary": "Eric Bogatin\u2019s guide to why circuit-board design rules work and when they don\u2019t.",
+  "thing_url": "https://www.pearson.com/en-us/subject-catalog/p/Bogatin-Signal-and-Power-Integrity-Simplified-3rd-Edition/P200000000140",
+  "times_seen": 1,
+  "why_included": "It answers the more useful question behind a design checklist: when does the rule apply?"
+}

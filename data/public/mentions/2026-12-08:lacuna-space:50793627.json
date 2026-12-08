@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter called Lacuna their favorite company in the space and was impressed by the dev kit's ability to send data by satellite.",
+  "evidence_sources": [
+    {
+      "author": "dansitu",
+      "comment_id": "50797740",
+      "comment_url": "https://news.ycombinator.com/item?id=50797740",
+      "context": "evaluated",
+      "excerpt": "My favorite company in this area is Lacuna Space, who have a constellation of satellites that can communicate with LoRA nodes while still being ultra low power: https://lacuna-space.com/ I've played with their dev kit and it's mind blowing to be able to send data from anywhere on the planet for a few hundred bucks a year.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50793627",
+  "id": "2026-12-08:lacuna-space:50793627",
+  "is_repeat": false,
+  "issue_id": "2026-12-08",
+  "item_id": "lacuna-space",
+  "rank": 3,
+  "seen_at": "2026-12-08T05:18:07+01:00",
+  "source_story_id": "50793627",
+  "source_story_title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut"
+}

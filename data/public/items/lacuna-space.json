@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-08T05:18:07+01:00",
+  "id": "lacuna-space",
+  "last_seen_at": "2026-12-08T05:18:07+01:00",
+  "latest_mention_id": "2026-12-08:lacuna-space:50793627",
+  "mention_ids": [
+    "2026-12-08:lacuna-space:50793627"
+  ],
+  "name": "Lacuna Space",
+  "slug": "lacuna-space",
+  "summary": "Satellite network for sending small readings from battery-powered sensors beyond cell coverage.",
+  "thing_url": "https://lacuna-space.com/",
+  "times_seen": 1,
+  "why_included": "A hands-on dev-kit recommendation points to an option where terrestrial networks do not reach."
+}

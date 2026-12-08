@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter found SolidCraft easier for tasks they repeatedly had to look up in FreeCAD and said they could follow Fusion 360 tutorials in it.",
+  "evidence_sources": [
+    {
+      "author": "tverbeure",
+      "comment_id": "50800744",
+      "comment_url": "https://news.ycombinator.com/item?id=50800744",
+      "context": "first_hand_use",
+      "excerpt": "SolidCraft is 2 months old and allows me to effortlessly create things that I had to research time and time again with FreeCAD (In the past 8 years, I must have spent more than 100 hours on and off with FreeCAD.) I can watch a Fusion360 tutorial video and with high confidence follow the same steps in SolidCraft.",
+      "kind": "comparison",
+      "parent_comment_id": "50795495"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50790663",
+  "id": "2026-12-08:solidcraft:50790663",
+  "is_repeat": false,
+  "issue_id": "2026-12-08",
+  "item_id": "solidcraft",
+  "rank": 1,
+  "seen_at": "2026-12-08T05:18:07+01:00",
+  "source_story_id": "50790663",
+  "source_story_title": "FreeCAD 26.3 released, moving to three releases a year"
+}

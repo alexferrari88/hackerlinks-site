@@ -1,0 +1,23 @@
+{
+  "evidence": "A reader worked through the book cover to cover and credited it with building a foundation in differential equations, linear algebra, vector calculus, and complex analysis.",
+  "evidence_sources": [
+    {
+      "author": "susam",
+      "comment_id": "50800277",
+      "comment_url": "https://news.ycombinator.com/item?id=50800277",
+      "context": "first_hand_use",
+      "excerpt": "One thing I did well back then was to work through the book Advanced Engineering Mathematics by Erwin Kreyszig from cover to cover, solving every exercise problem along the way. That gave me a fairly good foundation in areas like differential equations, linear algebra, vector calculus and complex analysis.",
+      "kind": "recommendation",
+      "parent_comment_id": "50800062"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50798828",
+  "id": "2026-12-08:advanced-engineering-mathematics:50798828",
+  "is_repeat": false,
+  "issue_id": "2026-12-08",
+  "item_id": "advanced-engineering-mathematics",
+  "rank": 8,
+  "seen_at": "2026-12-08T05:18:07+01:00",
+  "source_story_id": "50798828",
+  "source_story_title": "Thank You HN: Six Years of Mathematics"
+}
