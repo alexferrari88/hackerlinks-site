@@ -1,0 +1,23 @@
+{
+  "evidence": "A self-described user strongly recommended the free series over paid meditation apps.",
+  "evidence_sources": [
+    {
+      "author": "croissant17",
+      "comment_id": "50816142",
+      "comment_url": "https://news.ycombinator.com/item?id=50816142",
+      "context": "first_hand_use",
+      "excerpt": "I highly recommend this introduction to meditation playlist on AudioDharma. Its completely free, local to the bay area, and arguable better than any app you could pay for!",
+      "kind": "recommendation",
+      "parent_comment_id": "50815683"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50810573",
+  "id": "2026-12-09:audiodharma-introduction-to-meditation:50810573",
+  "is_repeat": false,
+  "issue_id": "2026-12-09",
+  "item_id": "audiodharma-introduction-to-meditation",
+  "rank": 8,
+  "seen_at": "2026-12-09T05:17:33+01:00",
+  "source_story_id": "50810573",
+  "source_story_title": "Life has seven secrets but I can only remember one at a time"
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-09T05:17:33+01:00",
+  "id": "neural-deformable-optimizer",
+  "last_seen_at": "2026-12-09T05:17:33+01:00",
+  "latest_mention_id": "2026-12-09:neural-deformable-optimizer:50803387",
+  "mention_ids": [
+    "2026-12-09:neural-deformable-optimizer:50803387"
+  ],
+  "name": "Neural Deformable Optimizer",
+  "slug": "neural-deformable-optimizer",
+  "summary": "Cloth simulation research combining a learned optimizer with a physics solver.",
+  "thing_url": "https://zhoujingyu.com/nedo/",
+  "times_seen": 1,
+  "why_included": "The project demos make it easy to see what the hybrid approach produces."
+}

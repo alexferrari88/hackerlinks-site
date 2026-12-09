@@ -1,0 +1,23 @@
+{
+  "evidence": "A player praised the series\u2019 version of the mountain course and said they worked to finish it in under 17 minutes.",
+  "evidence_sources": [
+    {
+      "author": "nosebear",
+      "comment_id": "50805279",
+      "comment_url": "https://news.ycombinator.com/item?id=50805279",
+      "context": "first_hand_use",
+      "excerpt": "The best version of Snaefell Mountain Course would probably be in the TT Isle of Man: Ride on the Edge series of games, which is probably Gran Turismo tier in terms of realism. I tried (and succeeded) quite a while to beat the course in under 17 minutes! :)",
+      "kind": "recommendation",
+      "parent_comment_id": "50804652"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50767286",
+  "id": "2026-12-09:tt-isle-of-man-ride-on-the-edge:50767286",
+  "is_repeat": false,
+  "issue_id": "2026-12-09",
+  "item_id": "tt-isle-of-man-ride-on-the-edge",
+  "rank": 5,
+  "seen_at": "2026-12-09T05:17:33+01:00",
+  "source_story_id": "50767286",
+  "source_story_title": "Real Tracks Are Becoming Too Expensive for Racing Games"
+}

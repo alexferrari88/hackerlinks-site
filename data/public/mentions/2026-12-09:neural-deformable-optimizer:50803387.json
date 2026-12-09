@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter found the results visually impressive and asked how performance compares with conventional solvers.",
+  "evidence_sources": [
+    {
+      "author": "foota",
+      "comment_id": "50807011",
+      "comment_url": "https://news.ycombinator.com/item?id=50807011",
+      "excerpt": "The results look really impressive. How does this compare in performance to programmatic solvers?",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50803387",
+  "id": "2026-12-09:neural-deformable-optimizer:50803387",
+  "is_repeat": false,
+  "issue_id": "2026-12-09",
+  "item_id": "neural-deformable-optimizer",
+  "rank": 2,
+  "seen_at": "2026-12-09T05:17:33+01:00",
+  "source_story_id": "50803387",
+  "source_story_title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation"
+}

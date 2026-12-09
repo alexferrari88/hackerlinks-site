@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-09T05:17:33+01:00",
+  "id": "anglerfish-feeding-footage",
+  "last_seen_at": "2026-12-09T05:17:33+01:00",
+  "latest_mention_id": "2026-12-09:anglerfish-feeding-footage:50780079",
+  "mention_ids": [
+    "2026-12-09:anglerfish-feeding-footage:50780079"
+  ],
+  "name": "Anglerfish Feeding Footage",
+  "slug": "anglerfish-feeding-footage",
+  "summary": "Short video of an anglerfish gulping down prey and bouncing like a Muppet.",
+  "thing_url": "https://www.cbc.ca/player/play/video/9.7446798",
+  "times_seen": 1,
+  "why_included": "The recommendation makes a case for watching the clip itself, not just reading the headline."
+}

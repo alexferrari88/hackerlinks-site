@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-09T05:17:33+01:00",
+  "id": "owasp-cheat-sheet-series",
+  "last_seen_at": "2026-12-09T05:17:33+01:00",
+  "latest_mention_id": "2026-12-09:owasp-cheat-sheet-series:50807594",
+  "mention_ids": [
+    "2026-12-09:owasp-cheat-sheet-series:50807594"
+  ],
+  "name": "OWASP Cheat Sheet Series",
+  "slug": "owasp-cheat-sheet-series",
+  "summary": "Practical web application security guides covering authentication, input validation, and more.",
+  "thing_url": "https://cheatsheetseries.owasp.org/index.html",
+  "times_seen": 1,
+  "why_included": "A small team asking where to start with security got a concrete reference."
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "An owner called it an inexpensive way to learn the gestures and noted MIDI support, while distinguishing it from a traditional theremin.",
+  "evidence_sources": [
+    {
+      "author": "musicthinker",
+      "comment_id": "50806692",
+      "comment_url": "https://news.ycombinator.com/item?id=50806692",
+      "context": "first_hand_use",
+      "excerpt": "I bought a Theremini from Moog a few years ago. It is not 'the real thing' but a cheap way to learn the hand gestures, and you can play with Midi as well.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50802312",
+  "id": "2026-12-09:moog-theremini:50802312",
+  "is_repeat": false,
+  "issue_id": "2026-12-09",
+  "item_id": "moog-theremini",
+  "rank": 4,
+  "seen_at": "2026-12-09T05:17:33+01:00",
+  "source_story_id": "50802312",
+  "source_story_title": "Let's Make a Theremin"
+}

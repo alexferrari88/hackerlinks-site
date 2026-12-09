@@ -1,0 +1,30 @@
+{
+  "evidence": "Commenters praised how the wings show off the lighting and how much detail the scan captures.",
+  "evidence_sources": [
+    {
+      "author": "neomantra",
+      "comment_id": "50808631",
+      "comment_url": "https://news.ycombinator.com/item?id=50808631",
+      "excerpt": "The wings are an excellent display of the power of Spherical Harmonic Lighting! Sweet rig!",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "andrewbacon",
+      "comment_id": "50812205",
+      "comment_url": "https://news.ycombinator.com/item?id=50812205",
+      "excerpt": "This is so cool. Makes me want to revisit this whole workflow cause the detail on this is just incredible.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50807506",
+  "id": "2026-12-09:gaussian-splat-of-a-blue-morpho-didius:50807506",
+  "is_repeat": false,
+  "issue_id": "2026-12-09",
+  "item_id": "gaussian-splat-of-a-blue-morpho-didius",
+  "rank": 9,
+  "seen_at": "2026-12-09T05:17:33+01:00",
+  "source_story_id": "50807506",
+  "source_story_title": "Show HN: Gaussian Splat of a Blue Morpho Didius"
+}

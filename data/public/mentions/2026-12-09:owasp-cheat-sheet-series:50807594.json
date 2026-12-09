@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended OWASP and linked directly to its cheat sheets.",
+  "evidence_sources": [
+    {
+      "author": "jonny2811",
+      "comment_id": "50815028",
+      "comment_url": "https://news.ycombinator.com/item?id=50815028",
+      "excerpt": "OWASP is a great resource https://cheatsheetseries.owasp.org/index.html",
+      "kind": "recommendation",
+      "parent_comment_id": "50808109"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50807594",
+  "id": "2026-12-09:owasp-cheat-sheet-series:50807594",
+  "is_repeat": false,
+  "issue_id": "2026-12-09",
+  "item_id": "owasp-cheat-sheet-series",
+  "rank": 1,
+  "seen_at": "2026-12-09T05:17:33+01:00",
+  "source_story_id": "50807594",
+  "source_story_title": "Security Update Regarding HashiCorp CI Systems"
+}

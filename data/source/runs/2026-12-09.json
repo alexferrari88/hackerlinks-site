@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "run_date": "2026-12-09",
+  "generated_at": "2026-12-09T05:17:33+01:00",
+  "summary": "HN commenters recommend a Raspberry Pi effects rig, a motorcycle racing sim series, and a 3D scan of an iridescent butterfly.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "10 items surfaced | 30/30 HN front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-09.json", "sha256": "16643068a35fd7a7af3ce143938a3511c3199059ec6be6cb333dcc1270a1301b", "bytes": 4734955, "crawl_complete": true, "story_count": 30, "comment_count": 7191, "fetched_item_count": 7221, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "OWASP Cheat Sheet Series", "category": "Dev Tools & Workflows", "thing_url": "https://cheatsheetseries.owasp.org/index.html", "hn_url": "https://news.ycombinator.com/item?id=50807594", "source_story_title": "Security Update Regarding HashiCorp CI Systems",
+      "summary": "Practical web application security guides covering authentication, input validation, and more.", "why_included": "A small team asking where to start with security got a concrete reference.", "evidence": "A commenter recommended OWASP and linked directly to its cheat sheets.",
+      "evidence_sources": [{"comment_id":"50815028","comment_url":"https://news.ycombinator.com/item?id=50815028","author":"jonny2811","excerpt":"OWASP is a great resource https://cheatsheetseries.owasp.org/index.html","kind":"recommendation","parent_comment_id":"50808109"}]
+    },
+    {
+      "name": "Neural Deformable Optimizer", "category": "Dev Tools & Workflows", "thing_url": "https://zhoujingyu.com/nedo/", "hn_url": "https://news.ycombinator.com/item?id=50803387", "source_story_title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "summary": "Cloth simulation research combining a learned optimizer with a physics solver.", "why_included": "The project demos make it easy to see what the hybrid approach produces.", "evidence": "A commenter found the results visually impressive and asked how performance compares with conventional solvers.",
+      "evidence_sources": [{"comment_id":"50807011","comment_url":"https://news.ycombinator.com/item?id=50807011","author":"foota","excerpt":"The results look really impressive. How does this compare in performance to programmatic solvers?","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "PiPedal", "category": "Apps & Side Projects", "thing_url": "https://rerdavies.github.io/pipedal/", "hn_url": "https://news.ycombinator.com/item?id=50802312", "source_story_title": "Let's Make a Theremin",
+      "summary": "Raspberry Pi guitar effects processor controlled from a phone or browser.", "why_included": "The hands-on example takes a guitar effects tool beyond the usual pedalboard.", "evidence": "A commenter enjoyed using PiPedal for convolution reverb in a MIDI-controlled effects chain played with an infrared remote.",
+      "evidence_sources": [{"comment_id":"50809036","comment_url":"https://news.ycombinator.com/item?id=50809036","author":"_spduchamp","excerpt":"Recently I've been digging playing using just an infrared remote control into midi controlled effects chain with convolution reverbs using PiPedal.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Moog Theremini", "category": "Apps & Side Projects", "thing_url": "https://www.moogmusic.com/synthesizers/theremini/", "hn_url": "https://news.ycombinator.com/item?id=50802312", "source_story_title": "Let's Make a Theremin",
+      "summary": "Touchless synthesizer for learning theremin hand gestures, with adjustable pitch correction and MIDI.", "why_included": "An owner identified a specific reason to choose it: practicing the gestures without buying a traditional theremin.", "evidence": "An owner called it an inexpensive way to learn the gestures and noted MIDI support, while distinguishing it from a traditional theremin.",
+      "evidence_sources": [{"comment_id":"50806692","comment_url":"https://news.ycombinator.com/item?id=50806692","author":"musicthinker","excerpt":"I bought a Theremini from Moog a few years ago. It is not 'the real thing' but a cheap way to learn the hand gestures, and you can play with Midi as well.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "TT Isle of Man: Ride on the Edge", "category": "Games & Systems", "thing_url": "https://racewardstudio.com/games/ttiom-ride-on-the-edge-3/", "hn_url": "https://news.ycombinator.com/item?id=50767286", "source_story_title": "Real Tracks Are Becoming Too Expensive for Racing Games",
+      "summary": "Motorcycle racing sim series with a realistic recreation of the Snaefell Mountain Course.", "why_included": "A player singled out the series for a particular course, not just for general realism.", "evidence": "A player praised the series’ version of the mountain course and said they worked to finish it in under 17 minutes.",
+      "evidence_sources": [{"comment_id":"50805279","comment_url":"https://news.ycombinator.com/item?id=50805279","author":"nosebear","excerpt":"The best version of Snaefell Mountain Course would probably be in the TT Isle of Man: Ride on the Edge series of games, which is probably Gran Turismo tier in terms of realism. I tried (and succeeded) quite a while to beat the course in under 17 minutes! :)","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50804652"}]
+    },
+    {
+      "name": "Hard Boiled", "category": "Watch & Learn", "thing_url": "https://www.darkhorse.com/books/3010-193/hard-boiled-tpb-second-edition", "hn_url": "https://news.ycombinator.com/item?id=50811152", "source_story_title": "Frank Miller has died",
+      "summary": "Dystopian sci-fi comic by Frank Miller and Geof Darrow about an insurance investigator with a hidden identity.", "why_included": "A reader singled it out as a standout beyond Miller’s better-known Batman work.", "evidence": "A commenter called Hard Boiled one of the most amazing comics they had read and credited Darrow as the illustrator.",
+      "evidence_sources": [{"comment_id":"50813205","comment_url":"https://news.ycombinator.com/item?id=50813205","author":"abetusk","excerpt":"Agreed on complicated but also the writer of one of the most amazing comics I've read, Hard Boiled [0], illustrated by Geof Darrow.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50811956"}]
+    },
+    {
+      "name": "Reading Frank Miller’s Batman: The Dark Knight Returns", "category": "Watch & Learn", "thing_url": "https://bigother.com/2010/01/23/reading-frank-millers-batman-the-dark-knight-returns-part-1/", "hn_url": "https://news.ycombinator.com/item?id=50811152", "source_story_title": "Frank Miller has died",
+      "summary": "An eight-part close reading of Frank Miller’s landmark Batman comic.", "why_included": "It’s a substantial reading companion rather than a retrospective or plot recap.", "evidence": "A commenter singled out the linked essay as excellent analysis of The Dark Knight Returns.",
+      "evidence_sources": [{"comment_id":"50816734","comment_url":"https://news.ycombinator.com/item?id=50816734","author":"magarnicle","excerpt":"Excellent analysis of The Dark Knight Returns:","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "AudioDharma: Introduction to Meditation", "category": "Watch & Learn", "thing_url": "https://www.audiodharma.org/series/introduction", "hn_url": "https://news.ycombinator.com/item?id=50810573", "source_story_title": "Life has seven secrets but I can only remember one at a time",
+      "summary": "Free audio series for beginners learning how to meditate.", "why_included": "It’s a specific, free starting point for anyone who doesn’t want a subscription app.", "evidence": "A self-described user strongly recommended the free series over paid meditation apps.",
+      "evidence_sources": [{"comment_id":"50816142","comment_url":"https://news.ycombinator.com/item?id=50816142","author":"croissant17","excerpt":"I highly recommend this introduction to meditation playlist on AudioDharma. Its completely free, local to the bay area, and arguable better than any app you could pay for!","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50815683"}]
+    },
+    {
+      "name": "Gaussian Splat of a Blue Morpho Didius", "category": "Watch & Learn", "thing_url": "https://superspl.at/scene/5a0f9818", "hn_url": "https://news.ycombinator.com/item?id=50807506", "source_story_title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "summary": "Interactive 3D butterfly scan that shows the iridescent wings from different angles.", "why_included": "A butterfly’s shifting wing color makes for a particularly good interactive scan.", "evidence": "Commenters praised how the wings show off the lighting and how much detail the scan captures.",
+      "evidence_sources": [{"comment_id":"50808631","comment_url":"https://news.ycombinator.com/item?id=50808631","author":"neomantra","excerpt":"The wings are an excellent display of the power of Spherical Harmonic Lighting! Sweet rig!","kind":"recommendation","parent_comment_id":null},{"comment_id":"50812205","comment_url":"https://news.ycombinator.com/item?id=50812205","author":"andrewbacon","excerpt":"This is so cool. Makes me want to revisit this whole workflow cause the detail on this is just incredible.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Anglerfish Feeding Footage", "category": "Watch & Learn", "thing_url": "https://www.cbc.ca/player/play/video/9.7446798", "hn_url": "https://news.ycombinator.com/item?id=50780079", "source_story_title": "First footage of an anglerfish sucking prey into its toothed maw",
+      "summary": "Short video of an anglerfish gulping down prey and bouncing like a Muppet.", "why_included": "The recommendation makes a case for watching the clip itself, not just reading the headline.", "evidence": "A commenter recommended the short clip and compared the anglerfish’s bouncing movement to a Jim Henson creature.",
+      "evidence_sources": [{"comment_id":"50807933","comment_url":"https://news.ycombinator.com/item?id=50807933","author":"rjmill","excerpt":"I think the video is still worth watching. It's short and to the point. I like how the anglerfish looks like it bounced straight out of a Jim Henson movie.","kind":"recommendation","parent_comment_id":"50802748"}]
+    }
+  ]
+}

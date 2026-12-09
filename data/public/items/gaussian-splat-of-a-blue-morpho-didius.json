@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-09T05:17:33+01:00",
+  "id": "gaussian-splat-of-a-blue-morpho-didius",
+  "last_seen_at": "2026-12-09T05:17:33+01:00",
+  "latest_mention_id": "2026-12-09:gaussian-splat-of-a-blue-morpho-didius:50807506",
+  "mention_ids": [
+    "2026-12-09:gaussian-splat-of-a-blue-morpho-didius:50807506"
+  ],
+  "name": "Gaussian Splat of a Blue Morpho Didius",
+  "slug": "gaussian-splat-of-a-blue-morpho-didius",
+  "summary": "Interactive 3D butterfly scan that shows the iridescent wings from different angles.",
+  "thing_url": "https://superspl.at/scene/5a0f9818",
+  "times_seen": 1,
+  "why_included": "A butterfly\u2019s shifting wing color makes for a particularly good interactive scan."
+}

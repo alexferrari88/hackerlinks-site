@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter called Hard Boiled one of the most amazing comics they had read and credited Darrow as the illustrator.",
+  "evidence_sources": [
+    {
+      "author": "abetusk",
+      "comment_id": "50813205",
+      "comment_url": "https://news.ycombinator.com/item?id=50813205",
+      "context": "first_hand_use",
+      "excerpt": "Agreed on complicated but also the writer of one of the most amazing comics I've read, Hard Boiled [0], illustrated by Geof Darrow.",
+      "kind": "recommendation",
+      "parent_comment_id": "50811956"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50811152",
+  "id": "2026-12-09:hard-boiled:50811152",
+  "is_repeat": false,
+  "issue_id": "2026-12-09",
+  "item_id": "hard-boiled",
+  "rank": 6,
+  "seen_at": "2026-12-09T05:17:33+01:00",
+  "source_story_id": "50811152",
+  "source_story_title": "Frank Miller has died"
+}

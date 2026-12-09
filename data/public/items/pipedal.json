@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-09T05:17:33+01:00",
+  "id": "pipedal",
+  "last_seen_at": "2026-12-09T05:17:33+01:00",
+  "latest_mention_id": "2026-12-09:pipedal:50802312",
+  "mention_ids": [
+    "2026-12-09:pipedal:50802312"
+  ],
+  "name": "PiPedal",
+  "slug": "pipedal",
+  "summary": "Raspberry Pi guitar effects processor controlled from a phone or browser.",
+  "thing_url": "https://rerdavies.github.io/pipedal/",
+  "times_seen": 1,
+  "why_included": "The hands-on example takes a guitar effects tool beyond the usual pedalboard."
+}

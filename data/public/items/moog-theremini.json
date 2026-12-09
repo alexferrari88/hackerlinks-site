@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-09T05:17:33+01:00",
+  "id": "moog-theremini",
+  "last_seen_at": "2026-12-09T05:17:33+01:00",
+  "latest_mention_id": "2026-12-09:moog-theremini:50802312",
+  "mention_ids": [
+    "2026-12-09:moog-theremini:50802312"
+  ],
+  "name": "Moog Theremini",
+  "slug": "moog-theremini",
+  "summary": "Touchless synthesizer for learning theremin hand gestures, with adjustable pitch correction and MIDI.",
+  "thing_url": "https://www.moogmusic.com/synthesizers/theremini/",
+  "times_seen": 1,
+  "why_included": "An owner identified a specific reason to choose it: practicing the gestures without buying a traditional theremin."
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-09T05:17:33+01:00",
+  "id": "audiodharma-introduction-to-meditation",
+  "last_seen_at": "2026-12-09T05:17:33+01:00",
+  "latest_mention_id": "2026-12-09:audiodharma-introduction-to-meditation:50810573",
+  "mention_ids": [
+    "2026-12-09:audiodharma-introduction-to-meditation:50810573"
+  ],
+  "name": "AudioDharma: Introduction to Meditation",
+  "slug": "audiodharma-introduction-to-meditation",
+  "summary": "Free audio series for beginners learning how to meditate.",
+  "thing_url": "https://www.audiodharma.org/series/introduction",
+  "times_seen": 1,
+  "why_included": "It\u2019s a specific, free starting point for anyone who doesn\u2019t want a subscription app."
+}
