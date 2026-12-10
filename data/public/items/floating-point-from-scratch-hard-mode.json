@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-10T05:18:10+01:00",
+  "id": "floating-point-from-scratch-hard-mode",
+  "last_seen_at": "2026-12-10T05:18:10+01:00",
+  "latest_mention_id": "2026-12-10:floating-point-from-scratch-hard-mode:50818230",
+  "mention_ids": [
+    "2026-12-10:floating-point-from-scratch-hard-mode:50818230"
+  ],
+  "name": "Floating point from scratch: Hard Mode",
+  "slug": "floating-point-from-scratch-hard-mode",
+  "summary": "An illustrated engineering write-up on implementing floating-point arithmetic from scratch.",
+  "thing_url": "https://essenceia.github.io/projects/floating_dragon/",
+  "times_seen": 1,
+  "why_included": "It's a readable detour from a switch-chip build into the design decisions behind floating point."
+}

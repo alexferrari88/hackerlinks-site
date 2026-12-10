@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter praised the manual's illustrations and pointed to its blunt explanation of what happens when wings are overloaded.",
+  "evidence_sources": [
+    {
+      "author": "GarnetFloride",
+      "comment_id": "50831625",
+      "comment_url": "https://news.ycombinator.com/item?id=50831625",
+      "excerpt": "It has some of the most beautiful illustrations I've ever seen in non-art instructional material. And it says things like Wing load is important because if you over-load it; you rip your wings off. Talk about getting to the point.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50820868",
+  "id": "2026-12-10:flight-thru-instruments:50820868",
+  "is_repeat": false,
+  "issue_id": "2026-12-10",
+  "item_id": "flight-thru-instruments",
+  "rank": 10,
+  "seen_at": "2026-12-10T05:18:10+01:00",
+  "source_story_id": "50820868",
+  "source_story_title": "Ask HN: What are the best resources/examples for writing well?"
+}

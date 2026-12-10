@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-10T05:18:10+01:00",
+  "id": "teensy",
+  "last_seen_at": "2026-12-10T05:18:10+01:00",
+  "latest_mention_id": "2026-12-10:teensy:50819142",
+  "mention_ids": [
+    "2026-12-10:teensy:50819142"
+  ],
+  "name": "Teensy",
+  "slug": "teensy",
+  "summary": "Compact USB microcontroller boards with well-regarded libraries and documentation.",
+  "thing_url": "https://www.pjrc.com/teensy/",
+  "times_seen": 1,
+  "why_included": "The recommendation singles out the parts that make hobby projects easier to finish: libraries and docs."
+}

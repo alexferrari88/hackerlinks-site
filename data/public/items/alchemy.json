@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-10T05:18:10+01:00",
+  "id": "alchemy",
+  "last_seen_at": "2026-12-10T05:18:10+01:00",
+  "latest_mention_id": "2026-12-10:alchemy:50814250",
+  "mention_ids": [
+    "2026-12-10:alchemy:50814250"
+  ],
+  "name": "Alchemy",
+  "slug": "alchemy",
+  "summary": "A TypeScript infrastructure-as-code tool that can provision Cloudflare resources.",
+  "thing_url": "https://alchemy.run/",
+  "times_seen": 1,
+  "why_included": "It fills a different job from the CLI: declaring infrastructure rather than inspecting it."
+}

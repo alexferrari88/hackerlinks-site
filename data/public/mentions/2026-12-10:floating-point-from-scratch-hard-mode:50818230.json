@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended the author's floating-point article as a fun read.",
+  "evidence_sources": [
+    {
+      "author": "dmitrygr",
+      "comment_id": "50827083",
+      "comment_url": "https://news.ycombinator.com/item?id=50827083",
+      "excerpt": "This one is a fun read: https://essenceia.github.io/projects/floating_dragon/",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50818230",
+  "id": "2026-12-10:floating-point-from-scratch-hard-mode:50818230",
+  "is_repeat": false,
+  "issue_id": "2026-12-10",
+  "item_id": "floating-point-from-scratch-hard-mode",
+  "rank": 8,
+  "seen_at": "2026-12-10T05:18:10+01:00",
+  "source_story_id": "50818230",
+  "source_story_title": "Building a networking switch ASIC chip"
+}

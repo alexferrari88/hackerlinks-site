@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-10T05:18:10+01:00",
+  "id": "fossa-magna-museum",
+  "last_seen_at": "2026-12-10T05:18:10+01:00",
+  "latest_mention_id": "2026-12-10:fossa-magna-museum:50782476",
+  "mention_ids": [
+    "2026-12-10:fossa-magna-museum:50782476"
+  ],
+  "name": "Fossa Magna Museum",
+  "slug": "fossa-magna-museum",
+  "summary": "A geology museum in Itoigawa, Japan, with an online virtual tour.",
+  "thing_url": "https://fmm.geo-itoigawa.com/en/",
+  "times_seen": 1,
+  "why_included": "The mineral discovery led to a place you can explore online or visit in person."
+}

@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter called The Book of Shaders their previous favorite introduction to shaders and described it as fantastic.",
+  "evidence_sources": [
+    {
+      "author": "quaffcode",
+      "comment_id": "50825106",
+      "comment_url": "https://news.ycombinator.com/item?id=50825106",
+      "excerpt": "Previously, my best intro was the Book of Shaders, which is also fantastic.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50780575",
+  "id": "2026-12-10:the-book-of-shaders:50780575",
+  "is_repeat": false,
+  "issue_id": "2026-12-10",
+  "item_id": "the-book-of-shaders",
+  "rank": 7,
+  "seen_at": "2026-12-10T05:18:10+01:00",
+  "source_story_id": "50780575",
+  "source_story_title": "The 10 Levels of Shader Math"
+}

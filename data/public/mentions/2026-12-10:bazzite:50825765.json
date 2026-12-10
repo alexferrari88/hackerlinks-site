@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter tried Bazzite on an 8 GB XPS 13 and was surprised by how well it ran Skyrim.",
+  "evidence_sources": [
+    {
+      "author": "havaloc",
+      "comment_id": "50826977",
+      "comment_url": "https://news.ycombinator.com/item?id=50826977",
+      "context": "first_hand_use",
+      "excerpt": "I bought a 8gb XPS 13 for $499 on a whim to look into \"the year of Linux on the desktop\". On Windows 11, the performance at 8gb was ok, but with Bazzite it's pretty impressive, it even runs Skyrim surprisingly well.",
+      "kind": "recommendation",
+      "parent_comment_id": "50826501"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50825765",
+  "id": "2026-12-10:bazzite:50825765",
+  "is_repeat": false,
+  "issue_id": "2026-12-10",
+  "item_id": "bazzite",
+  "rank": 5,
+  "seen_at": "2026-12-10T05:18:10+01:00",
+  "source_story_id": "50825765",
+  "source_story_title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them"
+}

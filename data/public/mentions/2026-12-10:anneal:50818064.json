@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter praised Anneal and said they had been using it since it lived in the zero-copy repository.",
+  "evidence_sources": [
+    {
+      "author": "causalmodels",
+      "comment_id": "50818208",
+      "comment_url": "https://news.ycombinator.com/item?id=50818208",
+      "context": "first_hand_use",
+      "excerpt": "I've been using this since it was a sub dir in the zero copy repo. It is really nice!",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50818064",
+  "id": "2026-12-10:anneal:50818064",
+  "is_repeat": false,
+  "issue_id": "2026-12-10",
+  "item_id": "anneal",
+  "rank": 1,
+  "seen_at": "2026-12-10T05:18:10+01:00",
+  "source_story_id": "50818064",
+  "source_story_title": "Anneal \u2013 Formal verification for Rust programs in Lean 4"
+}

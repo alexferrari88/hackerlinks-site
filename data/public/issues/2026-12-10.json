@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T05:18:10+01:00",
+  "headline": "11 interesting things surfaced from HN on 2026-12-10",
+  "id": "2026-12-10",
+  "mention_ids": [
+    "2026-12-10:anneal:50818064",
+    "2026-12-10:alchemy:50814250",
+    "2026-12-10:rtlplayground-firmware:50818230",
+    "2026-12-10:teensy:50819142",
+    "2026-12-10:bazzite:50825765",
+    "2026-12-10:pirate-solitaire:50825765",
+    "2026-12-10:the-book-of-shaders:50780575",
+    "2026-12-10:floating-point-from-scratch-hard-mode:50818230",
+    "2026-12-10:style-lessons-in-clarity-and-grace:50820868",
+    "2026-12-10:flight-thru-instruments:50820868",
+    "2026-12-10:fossa-magna-museum:50782476"
+  ],
+  "summary": {
+    "items_surfaced": 11,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

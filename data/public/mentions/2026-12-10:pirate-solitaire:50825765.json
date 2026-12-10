@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter discovered Pirate Solitaire on F-Droid, got hooked, and linked to the desktop version.",
+  "evidence_sources": [
+    {
+      "author": "hiccuphippo",
+      "comment_id": "50827052",
+      "comment_url": "https://news.ycombinator.com/item?id=50827052",
+      "context": "first_hand_use",
+      "excerpt": "I found Pirate Solitaire in f-droid and got hooked. There's also a desktop version",
+      "kind": "recommendation",
+      "parent_comment_id": "50826763"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50825765",
+  "id": "2026-12-10:pirate-solitaire:50825765",
+  "is_repeat": false,
+  "issue_id": "2026-12-10",
+  "item_id": "pirate-solitaire",
+  "rank": 6,
+  "seen_at": "2026-12-10T05:18:10+01:00",
+  "source_story_id": "50825765",
+  "source_story_title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them"
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-10T05:18:10+01:00",
+  "id": "anneal",
+  "last_seen_at": "2026-12-10T05:18:10+01:00",
+  "latest_mention_id": "2026-12-10:anneal:50818064",
+  "mention_ids": [
+    "2026-12-10:anneal:50818064"
+  ],
+  "name": "Anneal",
+  "slug": "anneal",
+  "summary": "A toolkit for formally verifying Rust programs in Lean 4.",
+  "thing_url": "https://github.com/google/anneal",
+  "times_seen": 1,
+  "why_included": "The standalone release got a thumbs-up from someone already using the code."
+}

@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter explicitly recommended the book in an Ask HN thread about improving one's writing.",
+  "evidence_sources": [
+    {
+      "author": "maCDzP",
+      "comment_id": "50821357",
+      "comment_url": "https://news.ycombinator.com/item?id=50821357",
+      "excerpt": "A book I can recommend is \u201cStyle, lessons in clarity and grace\u201d.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50820868",
+  "id": "2026-12-10:style-lessons-in-clarity-and-grace:50820868",
+  "is_repeat": false,
+  "issue_id": "2026-12-10",
+  "item_id": "style-lessons-in-clarity-and-grace",
+  "rank": 9,
+  "seen_at": "2026-12-10T05:18:10+01:00",
+  "source_story_id": "50820868",
+  "source_story_title": "Ask HN: What are the best resources/examples for writing well?"
+}

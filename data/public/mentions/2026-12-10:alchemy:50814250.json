@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended Alchemy specifically for Cloudflare infrastructure as code.",
+  "evidence_sources": [
+    {
+      "author": "luisrudge",
+      "comment_id": "50818706",
+      "comment_url": "https://news.ycombinator.com/item?id=50818706",
+      "excerpt": "if you're looking for IaC (and much much more) for Cloudflare, you need to use https://alchemy.run",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50814250",
+  "id": "2026-12-10:alchemy:50814250",
+  "is_repeat": false,
+  "issue_id": "2026-12-10",
+  "item_id": "alchemy",
+  "rank": 2,
+  "seen_at": "2026-12-10T05:18:10+01:00",
+  "source_story_id": "50814250",
+  "source_story_title": "Cloudflare CLI (cf) 1.0 is now generally available"
+}

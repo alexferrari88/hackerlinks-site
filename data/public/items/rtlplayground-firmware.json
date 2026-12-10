@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-10T05:18:10+01:00",
+  "id": "rtlplayground-firmware",
+  "last_seen_at": "2026-12-10T05:18:10+01:00",
+  "latest_mention_id": "2026-12-10:rtlplayground-firmware:50818230",
+  "mention_ids": [
+    "2026-12-10:rtlplayground-firmware:50818230"
+  ],
+  "name": "RTLPlayground Firmware",
+  "slug": "rtlplayground-firmware",
+  "summary": "Open-source firmware that adds web management to compatible budget 2.5 GbE switches.",
+  "thing_url": "https://github.com/RTLPlayground/firmware",
+  "times_seen": 1,
+  "why_included": "It gives homelab builders a concrete way to get management features on compatible low-cost hardware."
+}

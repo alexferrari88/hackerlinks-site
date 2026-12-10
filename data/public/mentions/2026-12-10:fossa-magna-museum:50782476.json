@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter said the museum was worth visiting if you're in the area.",
+  "evidence_sources": [
+    {
+      "author": "freetime2",
+      "comment_id": "50820930",
+      "comment_url": "https://news.ycombinator.com/item?id=50820930",
+      "excerpt": "The Fossa Magna museum [1] is a nice museum that is worth a visit if you\u2019re in the area.",
+      "kind": "recommendation",
+      "parent_comment_id": "50820173"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50782476",
+  "id": "2026-12-10:fossa-magna-museum:50782476",
+  "is_repeat": false,
+  "issue_id": "2026-12-10",
+  "item_id": "fossa-magna-museum",
+  "rank": 11,
+  "seen_at": "2026-12-10T05:18:10+01:00",
+  "source_story_id": "50782476",
+  "source_story_title": "Lapis Lazuli Found in Japan for First Time in Niigata"
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-10T05:18:10+01:00",
+  "id": "the-book-of-shaders",
+  "last_seen_at": "2026-12-10T05:18:10+01:00",
+  "latest_mention_id": "2026-12-10:the-book-of-shaders:50780575",
+  "mention_ids": [
+    "2026-12-10:the-book-of-shaders:50780575"
+  ],
+  "name": "The Book of Shaders",
+  "slug": "the-book-of-shaders",
+  "summary": "An online guide that teaches fragment shaders through small visual examples.",
+  "thing_url": "https://thebookofshaders.com/",
+  "times_seen": 1,
+  "why_included": "It's a concrete starting point for anyone intrigued but intimidated by shader math."
+}

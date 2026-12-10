@@ -1,0 +1,68 @@
+{
+  "version": 2,
+  "run_date": "2026-12-10",
+  "generated_at": "2026-12-10T05:18:10+01:00",
+  "summary": "HN commenters recommend Rust verification in Lean, replacement firmware for budget switches, and a WWII manual as an example of clear technical writing.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "11 items surfaced | 30/30 HN front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-10.json", "sha256": "a1520af6b0d9895a2b8cfd491554e0ef59bbf8fe7d2037a8047b0dc424dec689", "bytes": 4202564, "crawl_complete": true, "story_count": 30, "comment_count": 6582, "fetched_item_count": 6612, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "Anneal", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/google/anneal", "hn_url": "https://news.ycombinator.com/item?id=50818064", "source_story_title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "summary": "A toolkit for formally verifying Rust programs in Lean 4.", "why_included": "The standalone release got a thumbs-up from someone already using the code.", "evidence": "A commenter praised Anneal and said they had been using it since it lived in the zero-copy repository.",
+      "evidence_sources": [{"comment_id":"50818208","comment_url":"https://news.ycombinator.com/item?id=50818208","author":"causalmodels","excerpt":"I've been using this since it was a sub dir in the zero copy repo. It is really nice!","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Alchemy", "category": "Dev Tools & Workflows", "thing_url": "https://alchemy.run/", "hn_url": "https://news.ycombinator.com/item?id=50814250", "source_story_title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "summary": "A TypeScript infrastructure-as-code tool that can provision Cloudflare resources.", "why_included": "It fills a different job from the CLI: declaring infrastructure rather than inspecting it.", "evidence": "A commenter recommended Alchemy specifically for Cloudflare infrastructure as code.",
+      "evidence_sources": [{"comment_id":"50818706","comment_url":"https://news.ycombinator.com/item?id=50818706","author":"luisrudge","excerpt":"if you're looking for IaC (and much much more) for Cloudflare, you need to use https://alchemy.run","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "RTLPlayground Firmware", "category": "Hardware & Mobile", "thing_url": "https://github.com/RTLPlayground/firmware", "hn_url": "https://news.ycombinator.com/item?id=50818230", "source_story_title": "Building a networking switch ASIC chip",
+      "summary": "Open-source firmware that adds web management to compatible budget 2.5 GbE switches.", "why_included": "It gives homelab builders a concrete way to get management features on compatible low-cost hardware.", "evidence": "A commenter called it a reliable replacement on cheap 2.5 GbE switches and noted that flashing unmanaged models can require an EEPROM programmer.",
+      "evidence_sources": [{"comment_id":"50820639","comment_url":"https://news.ycombinator.com/item?id=50820639","author":"blutack","excerpt":"RTLplayground has been for me a very reliable replacement for the firmware on cheap generic 2.5G switches available for very low cost from AliExpress/Amazon. The Sodola/KeepLinks etc. Even the unmanaged models can be flashed to managed (w/web UI) if you have an spi eeprom programmer!","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Teensy", "category": "Hardware & Mobile", "thing_url": "https://www.pjrc.com/teensy/", "hn_url": "https://news.ycombinator.com/item?id=50819142", "source_story_title": "The Intel 8087 chip: logarithm algorithms",
+      "summary": "Compact USB microcontroller boards with well-regarded libraries and documentation.", "why_included": "The recommendation singles out the parts that make hobby projects easier to finish: libraries and docs.", "evidence": "A commenter praised Teensy's libraries and documentation and called it the least troublesome hobby microcontroller framework they had used.",
+      "evidence_sources": [{"comment_id":"50829550","comment_url":"https://news.ycombinator.com/item?id=50829550","author":"alnwlsn","excerpt":"I'll put in another good word for Teensy. Paul S. has put a ton of work into polishing the built in libraries and documentation in a way that Arduino lacks. It's the most \"it just works\" of any hobby microcontroller framework I've used.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50819795"}]
+    },
+    {
+      "name": "Bazzite", "category": "Games & Systems", "thing_url": "https://bazzite.gg/", "hn_url": "https://news.ycombinator.com/item?id=50825765", "source_story_title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "summary": "A gaming-focused Linux distribution that ran Skyrim surprisingly well on one 8 GB laptop.", "why_included": "The report comes from an ordinary laptop, not a purpose-built gaming rig.", "evidence": "A commenter tried Bazzite on an 8 GB XPS 13 and was surprised by how well it ran Skyrim.",
+      "evidence_sources": [{"comment_id":"50826977","comment_url":"https://news.ycombinator.com/item?id=50826977","author":"havaloc","excerpt":"I bought a 8gb XPS 13 for $499 on a whim to look into \"the year of Linux on the desktop\". On Windows 11, the performance at 8gb was ok, but with Bazzite it's pretty impressive, it even runs Skyrim surprisingly well.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50826501"}]
+    },
+    {
+      "name": "Pirate Solitaire", "category": "Games & Systems", "thing_url": "https://victor-pernet.itch.io/pirate-solitaire", "hn_url": "https://news.ycombinator.com/item?id=50825765", "source_story_title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "summary": "An ad-free FreeCell variant with pirate pixel art and its own rules.", "why_included": "It's a genuinely different card game, not just Windows Solitaire without the ads.", "evidence": "A commenter discovered Pirate Solitaire on F-Droid, got hooked, and linked to the desktop version.",
+      "evidence_sources": [{"comment_id":"50827052","comment_url":"https://news.ycombinator.com/item?id=50827052","author":"hiccuphippo","excerpt":"I found Pirate Solitaire in f-droid and got hooked. There's also a desktop version","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50826763"}]
+    },
+    {
+      "name": "The Book of Shaders", "category": "Watch & Learn", "thing_url": "https://thebookofshaders.com/", "hn_url": "https://news.ycombinator.com/item?id=50780575", "source_story_title": "The 10 Levels of Shader Math",
+      "summary": "An online guide that teaches fragment shaders through small visual examples.", "why_included": "It's a concrete starting point for anyone intrigued but intimidated by shader math.", "evidence": "A commenter called The Book of Shaders their previous favorite introduction to shaders and described it as fantastic.",
+      "evidence_sources": [{"comment_id":"50825106","comment_url":"https://news.ycombinator.com/item?id=50825106","author":"quaffcode","excerpt":"Previously, my best intro was the Book of Shaders, which is also fantastic.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Floating point from scratch: Hard Mode", "category": "Watch & Learn", "thing_url": "https://essenceia.github.io/projects/floating_dragon/", "hn_url": "https://news.ycombinator.com/item?id=50818230", "source_story_title": "Building a networking switch ASIC chip",
+      "summary": "An illustrated engineering write-up on implementing floating-point arithmetic from scratch.", "why_included": "It's a readable detour from a switch-chip build into the design decisions behind floating point.", "evidence": "A commenter recommended the author's floating-point article as a fun read.",
+      "evidence_sources": [{"comment_id":"50827083","comment_url":"https://news.ycombinator.com/item?id=50827083","author":"dmitrygr","excerpt":"This one is a fun read: https://essenceia.github.io/projects/floating_dragon/","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Style: Lessons in Clarity and Grace", "category": "Watch & Learn", "thing_url": "https://www.pearson.com/en-us/subject-catalog/p/style-lessons-in-clarity-and-grace/P200000002140", "hn_url": "https://news.ycombinator.com/item?id=50820868", "source_story_title": "Ask HN: What are the best resources/examples for writing well?",
+      "summary": "A writing guide to clearer sentences, stronger emphasis, and more coherent paragraphs.", "why_included": "It offers specific revision techniques instead of generic advice to write more clearly.", "evidence": "A commenter explicitly recommended the book in an Ask HN thread about improving one's writing.",
+      "evidence_sources": [{"comment_id":"50821357","comment_url":"https://news.ycombinator.com/item?id=50821357","author":"maCDzP","excerpt":"A book I can recommend is “Style, lessons in clarity and grace”.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Flight Thru Instruments", "category": "Watch & Learn", "thing_url": "https://catalog.hathitrust.org/Record/102956279", "hn_url": "https://news.ycombinator.com/item?id=50820868", "source_story_title": "Ask HN: What are the best resources/examples for writing well?",
+      "summary": "An illustrated 1945 instrument-flying manual singled out for its direct technical writing.", "why_included": "It's a concrete example of pairing precise prose with illustrations in a technical manual.", "evidence": "A commenter praised the manual's illustrations and pointed to its blunt explanation of what happens when wings are overloaded.",
+      "evidence_sources": [{"comment_id":"50831625","comment_url":"https://news.ycombinator.com/item?id=50831625","author":"GarnetFloride","excerpt":"It has some of the most beautiful illustrations I've ever seen in non-art instructional material. And it says things like Wing load is important because if you over-load it; you rip your wings off. Talk about getting to the point.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Fossa Magna Museum", "category": "Watch & Learn", "thing_url": "https://fmm.geo-itoigawa.com/en/", "hn_url": "https://news.ycombinator.com/item?id=50782476", "source_story_title": "Lapis Lazuli Found in Japan for First Time in Niigata",
+      "summary": "A geology museum in Itoigawa, Japan, with an online virtual tour.", "why_included": "The mineral discovery led to a place you can explore online or visit in person.", "evidence": "A commenter said the museum was worth visiting if you're in the area.",
+      "evidence_sources": [{"comment_id":"50820930","comment_url":"https://news.ycombinator.com/item?id=50820930","author":"freetime2","excerpt":"The Fossa Magna museum [1] is a nice museum that is worth a visit if you’re in the area.","kind":"recommendation","parent_comment_id":"50820173"}]
+    }
+  ]
+}

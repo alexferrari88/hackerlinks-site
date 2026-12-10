@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-10T05:18:10+01:00",
+  "id": "flight-thru-instruments",
+  "last_seen_at": "2026-12-10T05:18:10+01:00",
+  "latest_mention_id": "2026-12-10:flight-thru-instruments:50820868",
+  "mention_ids": [
+    "2026-12-10:flight-thru-instruments:50820868"
+  ],
+  "name": "Flight Thru Instruments",
+  "slug": "flight-thru-instruments",
+  "summary": "An illustrated 1945 instrument-flying manual singled out for its direct technical writing.",
+  "thing_url": "https://catalog.hathitrust.org/Record/102956279",
+  "times_seen": 1,
+  "why_included": "It's a concrete example of pairing precise prose with illustrations in a technical manual."
+}

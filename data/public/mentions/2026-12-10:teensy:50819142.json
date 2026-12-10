@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter praised Teensy's libraries and documentation and called it the least troublesome hobby microcontroller framework they had used.",
+  "evidence_sources": [
+    {
+      "author": "alnwlsn",
+      "comment_id": "50829550",
+      "comment_url": "https://news.ycombinator.com/item?id=50829550",
+      "context": "first_hand_use",
+      "excerpt": "I'll put in another good word for Teensy. Paul S. has put a ton of work into polishing the built in libraries and documentation in a way that Arduino lacks. It's the most \"it just works\" of any hobby microcontroller framework I've used.",
+      "kind": "recommendation",
+      "parent_comment_id": "50819795"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50819142",
+  "id": "2026-12-10:teensy:50819142",
+  "is_repeat": false,
+  "issue_id": "2026-12-10",
+  "item_id": "teensy",
+  "rank": 4,
+  "seen_at": "2026-12-10T05:18:10+01:00",
+  "source_story_id": "50819142",
+  "source_story_title": "The Intel 8087 chip: logarithm algorithms"
+}

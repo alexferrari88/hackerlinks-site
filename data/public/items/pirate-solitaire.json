@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-10T05:18:10+01:00",
+  "id": "pirate-solitaire",
+  "last_seen_at": "2026-12-10T05:18:10+01:00",
+  "latest_mention_id": "2026-12-10:pirate-solitaire:50825765",
+  "mention_ids": [
+    "2026-12-10:pirate-solitaire:50825765"
+  ],
+  "name": "Pirate Solitaire",
+  "slug": "pirate-solitaire",
+  "summary": "An ad-free FreeCell variant with pirate pixel art and its own rules.",
+  "thing_url": "https://victor-pernet.itch.io/pirate-solitaire",
+  "times_seen": 1,
+  "why_included": "It's a genuinely different card game, not just Windows Solitaire without the ads."
+}

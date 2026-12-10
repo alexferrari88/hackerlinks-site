@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter called it a reliable replacement on cheap 2.5 GbE switches and noted that flashing unmanaged models can require an EEPROM programmer.",
+  "evidence_sources": [
+    {
+      "author": "blutack",
+      "comment_id": "50820639",
+      "comment_url": "https://news.ycombinator.com/item?id=50820639",
+      "context": "first_hand_use",
+      "excerpt": "RTLplayground has been for me a very reliable replacement for the firmware on cheap generic 2.5G switches available for very low cost from AliExpress/Amazon. The Sodola/KeepLinks etc. Even the unmanaged models can be flashed to managed (w/web UI) if you have an spi eeprom programmer!",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50818230",
+  "id": "2026-12-10:rtlplayground-firmware:50818230",
+  "is_repeat": false,
+  "issue_id": "2026-12-10",
+  "item_id": "rtlplayground-firmware",
+  "rank": 3,
+  "seen_at": "2026-12-10T05:18:10+01:00",
+  "source_story_id": "50818230",
+  "source_story_title": "Building a networking switch ASIC chip"
+}
