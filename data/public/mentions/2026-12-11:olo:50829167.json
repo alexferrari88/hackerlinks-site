@@ -1,0 +1,23 @@
+{
+  "evidence": "An Arch user adapted Olo to their system, submitted a mouse-stutter fix, and praised how well the desktop worked.",
+  "evidence_sources": [
+    {
+      "author": "akka47",
+      "comment_id": "50831460",
+      "comment_url": "https://news.ycombinator.com/item?id=50831460",
+      "context": "first_hand_use",
+      "excerpt": "adapt it so I can use it in my system (arch) - fix a mouse stuttering issue that was very annoying (I made a PR for this) so far it's great! it's everything I dreamed of tbh, it works very well",
+      "kind": "recommendation",
+      "parent_comment_id": "50830955"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50829167",
+  "id": "2026-12-11:olo:50829167",
+  "is_repeat": false,
+  "issue_id": "2026-12-11",
+  "item_id": "olo",
+  "rank": 1,
+  "seen_at": "2026-12-11T05:17:21+01:00",
+  "source_story_id": "50829167",
+  "source_story_title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS"
+}

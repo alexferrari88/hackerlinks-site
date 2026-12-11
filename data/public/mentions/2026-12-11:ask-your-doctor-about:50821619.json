@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommends the episode for going beyond the article into the surprising constraints on drug names.",
+  "evidence_sources": [
+    {
+      "author": "GLGirty",
+      "comment_id": "50844339",
+      "comment_url": "https://news.ycombinator.com/item?id=50844339",
+      "excerpt": "There are more constraints than what is cited in article. 99pi has a good episode [1] that interviews one of these women, they get into the nitty gritty about all the surprising constraints.",
+      "kind": "recommendation",
+      "parent_comment_id": "50840044"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50821619",
+  "id": "2026-12-11:ask-your-doctor-about:50821619",
+  "is_repeat": false,
+  "issue_id": "2026-12-11",
+  "item_id": "ask-your-doctor-about",
+  "rank": 10,
+  "seen_at": "2026-12-11T05:17:21+01:00",
+  "source_story_id": "50821619",
+  "source_story_title": "Generic drug names come from two women in Chicago (2019)"
+}

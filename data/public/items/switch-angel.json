@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-11T05:17:21+01:00",
+  "id": "switch-angel",
+  "last_seen_at": "2026-12-11T05:17:21+01:00",
+  "latest_mention_id": "2026-12-11:switch-angel:50804005",
+  "mention_ids": [
+    "2026-12-11:switch-angel:50804005"
+  ],
+  "name": "Switch Angel",
+  "slug": "switch-angel",
+  "summary": "A live-coding music channel with narrated sessions on building electronic tracks in code.",
+  "thing_url": "https://www.youtube.com/@Switch-Angel",
+  "times_seen": 1,
+  "why_included": "The narrated sessions offer a way into live coding for people new to the format."
+}

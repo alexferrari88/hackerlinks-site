@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter repeatedly revisits the presentation and recommends it as eye-opening for newcomers.",
+  "evidence_sources": [
+    {
+      "author": "chrisweekly",
+      "comment_id": "50840858",
+      "comment_url": "https://news.ycombinator.com/item?id=50840858",
+      "context": "first_hand_use",
+      "excerpt": "I always refer back to Sarah Dresner's amazing preso^1. It's 9(!) years old but still maybe eye-opening for the uninitiated.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50837516",
+  "id": "2026-12-11:svg-can-do-that:50837516",
+  "is_repeat": false,
+  "issue_id": "2026-12-11",
+  "item_id": "svg-can-do-that",
+  "rank": 7,
+  "seen_at": "2026-12-11T05:17:21+01:00",
+  "source_story_id": "50837516",
+  "source_story_title": "Qwen-SVG"
+}

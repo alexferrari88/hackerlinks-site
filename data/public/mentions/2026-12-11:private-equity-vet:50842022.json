@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter thanked the creator after confirming their suspicions about their vet, but noted some other clinics were missing.",
+  "evidence_sources": [
+    {
+      "author": "baby_souffle",
+      "comment_id": "50847254",
+      "comment_url": "https://news.ycombinator.com/item?id=50847254",
+      "context": "first_hand_use",
+      "excerpt": "Thank you for this service! Just learned about it today and looked up my vet and ... suspicions confirmed. I checked a few other locations / vets that I know of and not all were listed",
+      "kind": "recommendation",
+      "parent_comment_id": "50843227"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50842022",
+  "id": "2026-12-11:private-equity-vet:50842022",
+  "is_repeat": false,
+  "issue_id": "2026-12-11",
+  "item_id": "private-equity-vet",
+  "rank": 5,
+  "seen_at": "2026-12-11T05:17:21+01:00",
+  "source_story_id": "50842022",
+  "source_story_title": "Private equity is making pet care worse, vets and owners say"
+}

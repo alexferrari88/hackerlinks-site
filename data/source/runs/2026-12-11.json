@@ -1,0 +1,90 @@
+{
+  "version": 2,
+  "run_date": "2026-12-11",
+  "generated_at": "2026-12-11T05:17:21+01:00",
+  "summary": "Eleven HN comment recommendations spanning Linux desktops, database tooling, independent websites, and media.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "11 items surfaced | 30/30 HN past front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-11.json", "sha256": "f30f86e17cc86ce6fd70254a37c44c1df9e4c2c4dba65e4e6d32c07b0c342869", "bytes": 4011844, "crawl_complete": true, "story_count": 30, "comment_count": 6786, "fetched_item_count": 6816, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "Olo", "category": "Dev Tools & Workflows", "thing_url": "https://olo-desktop.com/", "hn_url": "https://news.ycombinator.com/item?id=50829167", "source_story_title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "summary": "A BeOS-inspired Linux desktop that an Arch user got working with a few patches.",
+      "why_included": "An independent tester liked it enough to submit a fix for mouse stuttering.",
+      "evidence": "An Arch user adapted Olo to their system, submitted a mouse-stutter fix, and praised how well the desktop worked.",
+      "evidence_sources": [{"comment_id": "50831460", "comment_url": "https://news.ycombinator.com/item?id=50831460", "author": "akka47", "excerpt": "adapt it so I can use it in my system (arch) - fix a mouse stuttering issue that was very annoying (I made a PR for this) so far it's great! it's everything I dreamed of tbh, it works very well", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": "50830955"}]
+    },
+    {
+      "name": "Chicago95", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/grassmunk/chicago95", "hn_url": "https://news.ycombinator.com/item?id=50829167", "source_story_title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "summary": "A Windows 95-style Xfce theme that works well on monochrome e-ink.",
+      "why_included": "The monochrome display use case makes this more than a nostalgia pick.",
+      "evidence": "A Boox Mira user liked the retro look and found the theme well suited to black-and-white e-ink.",
+      "evidence_sources": [{"comment_id": "50833319", "comment_url": "https://news.ycombinator.com/item?id=50833319", "author": "jazzyjackson", "excerpt": "I like Chicago95 to relive the good old days. It also happens to be very compatible with black and white eink display (I use a boox mira)", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": "50830793"}]
+    },
+    {
+      "name": "zram", "category": "Dev Tools & Workflows", "thing_url": "https://www.kernel.org/doc/html/latest/admin-guide/blockdev/zram.html", "hn_url": "https://news.ycombinator.com/item?id=50807851", "source_story_title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "summary": "A Linux kernel module that lets you use compressed RAM as swap.",
+      "why_included": "A commenter found it useful enough to keep using on both servers and desktops.",
+      "evidence": "A commenter runs zram on servers and desktops and says it helps with the memory bloat of running software.",
+      "evidence_sources": [{"comment_id": "50834906", "comment_url": "https://news.ycombinator.com/item?id=50834906", "author": "mischief6", "excerpt": "i use it now on my machines at 1/8th of ram on my servers and 1/4 on desktops. it does help a lot, but even considering my past job, it was really only combating the bloat of what was running.", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": null}]
+    },
+    {
+      "name": "SQL Server Data Tools", "category": "Dev Tools & Workflows", "thing_url": "https://learn.microsoft.com/en-us/sql/ssdt/sql-server-data-tools", "hn_url": "https://news.ycombinator.com/item?id=50828804", "source_story_title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "summary": "Microsoft tooling for versioning SQL Server schemas and packaging them as CI artifacts.",
+      "why_included": "It gave one team a way to version schemas without forcing DBAs to change deployment tools.",
+      "evidence": "A commenter found SSDT useful for generating database packages in CI that DBAs could open in their existing tools.",
+      "evidence_sources": [{"comment_id": "50841169", "comment_url": "https://news.ycombinator.com/item?id=50841169", "author": "WorldMaker", "excerpt": "The ability to generate a dacpac (and then bacpac) in SSDT as a CI artifact helped a lot and the most fussy DBAs that didn't trust continuous deployment options for those artifacts at least could use them in SSMS and (awful) RedGate tools they already trusted", "kind": "recommendation", "context": "production_use", "parent_comment_id": "50840979"}]
+    },
+    {
+      "name": "Private Equity Vet", "category": "Apps & Side Projects", "thing_url": "https://privateequityvet.org/vet-list/", "hn_url": "https://news.ycombinator.com/item?id=50842022", "source_story_title": "Private equity is making pet care worse, vets and owners say",
+      "summary": "A searchable map and directory showing who owns U.S. veterinary clinics.",
+      "why_included": "It helped a pet owner check a familiar clinic’s ownership directly.",
+      "evidence": "A commenter thanked the creator after confirming their suspicions about their vet, but noted some other clinics were missing.",
+      "evidence_sources": [{"comment_id": "50847254", "comment_url": "https://news.ycombinator.com/item?id=50847254", "author": "baby_souffle", "excerpt": "Thank you for this service! Just learned about it today and looked up my vet and ... suspicions confirmed. I checked a few other locations / vets that I know of and not all were listed", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": "50843227"}]
+    },
+    {
+      "name": "human.json", "category": "Apps & Side Projects", "thing_url": "https://codeberg.org/robida/human.json", "hn_url": "https://news.ycombinator.com/item?id=50835309", "source_story_title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "summary": "A protocol for marking human-authored sites and sharing links to sites they vouch for.",
+      "why_included": "Following vouches is a concrete way to discover personal blogs outside search and feeds.",
+      "evidence": "A commenter recommends following the protocol’s vouch links to find human-written blogs and uses it on their own links page.",
+      "evidence_sources": [{"comment_id": "50836787", "comment_url": "https://news.ycombinator.com/item?id=50836787", "author": "krapp", "excerpt": "One way is following the human.json protocol[0,1] which marks a site as being human authored. A site using the protocol will often have a list of vouched sites and a recursive search of these can build a decent list. I use that on my blog for the links page.", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": "50836720"}]
+    },
+    {
+      "name": "SVG can do THAT?!", "category": "Watch & Learn", "thing_url": "https://slides.com/sdrasner/svg-can-do-that", "hn_url": "https://news.ycombinator.com/item?id=50837516", "source_story_title": "Qwen-SVG",
+      "summary": "Sarah Drasner’s slide deck on responsive, animated, and accessible SVG beyond static icons.",
+      "why_included": "A reader still goes back to the deck years later.",
+      "evidence": "A commenter repeatedly revisits the presentation and recommends it as eye-opening for newcomers.",
+      "evidence_sources": [{"comment_id": "50840858", "comment_url": "https://news.ycombinator.com/item?id=50840858", "author": "chrisweekly", "excerpt": "I always refer back to Sarah Dresner's amazing preso^1. It's 9(!) years old but still maybe eye-opening for the uninitiated.", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": null}]
+    },
+    {
+      "name": "Switch Angel", "category": "Watch & Learn", "thing_url": "https://www.youtube.com/@Switch-Angel", "hn_url": "https://news.ycombinator.com/item?id=50804005", "source_story_title": "Toaster – Turns whatever’s playing into live Strudel code",
+      "summary": "A live-coding music channel with narrated sessions on building electronic tracks in code.",
+      "why_included": "The narrated sessions offer a way into live coding for people new to the format.",
+      "evidence": "A commenter strongly recommends Switch Angel’s videos and singles out the narrated ones.",
+      "evidence_sources": [{"comment_id": "50839006", "comment_url": "https://news.ycombinator.com/item?id=50839006", "author": "jttnr", "excerpt": "Switch Angel is awesome! I love all of her videos, the narrated ones are the best. Absoloutly recommend.", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": "50836900"}]
+    },
+    {
+      "name": "Bosch Automotive Handbook", "category": "Watch & Learn", "thing_url": "https://www.wiley.com/en-us/automotive-handbook-11th-edition-p-9781119911913", "hn_url": "https://news.ycombinator.com/item?id=50837498", "source_story_title": "Programming Vehicles in Games",
+      "summary": "An illustrated automotive engineering reference for understanding the equations behind vehicle physics.",
+      "why_included": "It gives game developers a route from a simulation tutorial to the underlying engineering.",
+      "evidence": "A commenter strongly recommends the handbook for the equations in the game-physics article, praising its concise explanations and diagrams.",
+      "evidence_sources": [{"comment_id": "50842263", "comment_url": "https://news.ycombinator.com/item?id=50842263", "author": "polyteron", "excerpt": "For anyone who wants to know more about many of the equations used here, I would strongly recommend the Bosch Automotive Handbook. It covers many of the concepts here and then some with concise explanations, diagrams and graphs.", "kind": "recommendation", "parent_comment_id": null}]
+    },
+    {
+      "name": "Ask Your Doctor About", "category": "Watch & Learn", "thing_url": "https://99percentinvisible.org/episode/667-ask-your-doctor-about/", "hn_url": "https://news.ycombinator.com/item?id=50821619", "source_story_title": "Generic drug names come from two women in Chicago (2019)",
+      "summary": "A 99% Invisible episode on why prescription drug brand names sound so strange.",
+      "why_included": "It explains the safety constraints behind a naming process that can look random from the outside.",
+      "evidence": "A commenter recommends the episode for going beyond the article into the surprising constraints on drug names.",
+      "evidence_sources": [{"comment_id": "50844339", "comment_url": "https://news.ycombinator.com/item?id=50844339", "author": "GLGirty", "excerpt": "There are more constraints than what is cited in article. 99pi has a good episode [1] that interviews one of these women, they get into the nitty gritty about all the surprising constraints.", "kind": "recommendation", "parent_comment_id": "50840044"}]
+    },
+    {
+      "name": "Are We Really Engineers?", "category": "Watch & Learn", "thing_url": "https://www.hillelwayne.com/post/are-we-really-engineers/", "hn_url": "https://news.ycombinator.com/item?id=50842801", "source_story_title": "The vulnerability flood is 40 years of technical debt [pdf]",
+      "summary": "Hillel Wayne’s essay on software engineering, based on interviews with engineers who switched disciplines.",
+      "why_included": "It grounds a familiar argument in the experiences of engineers who have worked in both worlds.",
+      "evidence": "A commenter found the essay enlightening and says it shifted how they saw the question.",
+      "evidence_sources": [{"comment_id": "50845346", "comment_url": "https://news.ycombinator.com/item?id=50845346", "author": "luipugs", "excerpt": "I used to think like you, but this was an enlightening read for me. Other engineers consider us engineers as well:", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": "50843852"}]
+    }
+  ]
+}

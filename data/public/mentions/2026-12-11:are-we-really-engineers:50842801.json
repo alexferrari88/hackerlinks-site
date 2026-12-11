@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter found the essay enlightening and says it shifted how they saw the question.",
+  "evidence_sources": [
+    {
+      "author": "luipugs",
+      "comment_id": "50845346",
+      "comment_url": "https://news.ycombinator.com/item?id=50845346",
+      "context": "first_hand_use",
+      "excerpt": "I used to think like you, but this was an enlightening read for me. Other engineers consider us engineers as well:",
+      "kind": "recommendation",
+      "parent_comment_id": "50843852"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50842801",
+  "id": "2026-12-11:are-we-really-engineers:50842801",
+  "is_repeat": false,
+  "issue_id": "2026-12-11",
+  "item_id": "are-we-really-engineers",
+  "rank": 11,
+  "seen_at": "2026-12-11T05:17:21+01:00",
+  "source_story_id": "50842801",
+  "source_story_title": "The vulnerability flood is 40 years of technical debt [pdf]"
+}

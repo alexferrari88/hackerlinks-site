@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter found SSDT useful for generating database packages in CI that DBAs could open in their existing tools.",
+  "evidence_sources": [
+    {
+      "author": "WorldMaker",
+      "comment_id": "50841169",
+      "comment_url": "https://news.ycombinator.com/item?id=50841169",
+      "context": "production_use",
+      "excerpt": "The ability to generate a dacpac (and then bacpac) in SSDT as a CI artifact helped a lot and the most fussy DBAs that didn't trust continuous deployment options for those artifacts at least could use them in SSMS and (awful) RedGate tools they already trusted",
+      "kind": "recommendation",
+      "parent_comment_id": "50840979"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50828804",
+  "id": "2026-12-11:sql-server-data-tools:50828804",
+  "is_repeat": false,
+  "issue_id": "2026-12-11",
+  "item_id": "sql-server-data-tools",
+  "rank": 4,
+  "seen_at": "2026-12-11T05:17:21+01:00",
+  "source_story_id": "50828804",
+  "source_story_title": ".NET Framework flaw lets unauthenticated attackers run code"
+}

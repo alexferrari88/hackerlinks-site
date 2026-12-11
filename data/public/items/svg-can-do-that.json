@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-11T05:17:21+01:00",
+  "id": "svg-can-do-that",
+  "last_seen_at": "2026-12-11T05:17:21+01:00",
+  "latest_mention_id": "2026-12-11:svg-can-do-that:50837516",
+  "mention_ids": [
+    "2026-12-11:svg-can-do-that:50837516"
+  ],
+  "name": "SVG can do THAT?!",
+  "slug": "svg-can-do-that",
+  "summary": "Sarah Drasner\u2019s slide deck on responsive, animated, and accessible SVG beyond static icons.",
+  "thing_url": "https://slides.com/sdrasner/svg-can-do-that",
+  "times_seen": 1,
+  "why_included": "A reader still goes back to the deck years later."
+}

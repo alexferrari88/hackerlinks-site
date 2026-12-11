@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-11T05:17:21+01:00",
+  "id": "zram",
+  "last_seen_at": "2026-12-11T05:17:21+01:00",
+  "latest_mention_id": "2026-12-11:zram:50807851",
+  "mention_ids": [
+    "2026-12-11:zram:50807851"
+  ],
+  "name": "zram",
+  "slug": "zram",
+  "summary": "A Linux kernel module that lets you use compressed RAM as swap.",
+  "thing_url": "https://www.kernel.org/doc/html/latest/admin-guide/blockdev/zram.html",
+  "times_seen": 1,
+  "why_included": "A commenter found it useful enough to keep using on both servers and desktops."
+}

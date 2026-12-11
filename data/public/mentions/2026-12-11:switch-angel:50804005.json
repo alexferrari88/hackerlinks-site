@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter strongly recommends Switch Angel\u2019s videos and singles out the narrated ones.",
+  "evidence_sources": [
+    {
+      "author": "jttnr",
+      "comment_id": "50839006",
+      "comment_url": "https://news.ycombinator.com/item?id=50839006",
+      "context": "first_hand_use",
+      "excerpt": "Switch Angel is awesome! I love all of her videos, the narrated ones are the best. Absoloutly recommend.",
+      "kind": "recommendation",
+      "parent_comment_id": "50836900"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50804005",
+  "id": "2026-12-11:switch-angel:50804005",
+  "is_repeat": false,
+  "issue_id": "2026-12-11",
+  "item_id": "switch-angel",
+  "rank": 8,
+  "seen_at": "2026-12-11T05:17:21+01:00",
+  "source_story_id": "50804005",
+  "source_story_title": "Toaster \u2013 Turns whatever\u2019s playing into live Strudel code"
+}

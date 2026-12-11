@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-11T05:17:21+01:00",
+  "id": "olo",
+  "last_seen_at": "2026-12-11T05:17:21+01:00",
+  "latest_mention_id": "2026-12-11:olo:50829167",
+  "mention_ids": [
+    "2026-12-11:olo:50829167"
+  ],
+  "name": "Olo",
+  "slug": "olo",
+  "summary": "A BeOS-inspired Linux desktop that an Arch user got working with a few patches.",
+  "thing_url": "https://olo-desktop.com/",
+  "times_seen": 1,
+  "why_included": "An independent tester liked it enough to submit a fix for mouse stuttering."
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-11T05:17:21+01:00",
+  "id": "private-equity-vet",
+  "last_seen_at": "2026-12-11T05:17:21+01:00",
+  "latest_mention_id": "2026-12-11:private-equity-vet:50842022",
+  "mention_ids": [
+    "2026-12-11:private-equity-vet:50842022"
+  ],
+  "name": "Private Equity Vet",
+  "slug": "private-equity-vet",
+  "summary": "A searchable map and directory showing who owns U.S. veterinary clinics.",
+  "thing_url": "https://privateequityvet.org/vet-list/",
+  "times_seen": 1,
+  "why_included": "It helped a pet owner check a familiar clinic\u2019s ownership directly."
+}

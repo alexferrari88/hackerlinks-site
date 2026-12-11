@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-11T05:17:21+01:00",
+  "id": "chicago95",
+  "last_seen_at": "2026-12-11T05:17:21+01:00",
+  "latest_mention_id": "2026-12-11:chicago95:50829167",
+  "mention_ids": [
+    "2026-12-11:chicago95:50829167"
+  ],
+  "name": "Chicago95",
+  "slug": "chicago95",
+  "summary": "A Windows 95-style Xfce theme that works well on monochrome e-ink.",
+  "thing_url": "https://github.com/grassmunk/chicago95",
+  "times_seen": 1,
+  "why_included": "The monochrome display use case makes this more than a nostalgia pick."
+}

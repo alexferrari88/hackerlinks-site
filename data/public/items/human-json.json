@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-11T05:17:21+01:00",
+  "id": "human-json",
+  "last_seen_at": "2026-12-11T05:17:21+01:00",
+  "latest_mention_id": "2026-12-11:human-json:50835309",
+  "mention_ids": [
+    "2026-12-11:human-json:50835309"
+  ],
+  "name": "human.json",
+  "slug": "human-json",
+  "summary": "A protocol for marking human-authored sites and sharing links to sites they vouch for.",
+  "thing_url": "https://codeberg.org/robida/human.json",
+  "times_seen": 1,
+  "why_included": "Following vouches is a concrete way to discover personal blogs outside search and feeds."
+}

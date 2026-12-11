@@ -1,0 +1,23 @@
+{
+  "evidence": "A Boox Mira user liked the retro look and found the theme well suited to black-and-white e-ink.",
+  "evidence_sources": [
+    {
+      "author": "jazzyjackson",
+      "comment_id": "50833319",
+      "comment_url": "https://news.ycombinator.com/item?id=50833319",
+      "context": "first_hand_use",
+      "excerpt": "I like Chicago95 to relive the good old days. It also happens to be very compatible with black and white eink display (I use a boox mira)",
+      "kind": "recommendation",
+      "parent_comment_id": "50830793"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50829167",
+  "id": "2026-12-11:chicago95:50829167",
+  "is_repeat": false,
+  "issue_id": "2026-12-11",
+  "item_id": "chicago95",
+  "rank": 2,
+  "seen_at": "2026-12-11T05:17:21+01:00",
+  "source_story_id": "50829167",
+  "source_story_title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS"
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-11T05:17:21+01:00",
+  "id": "are-we-really-engineers",
+  "last_seen_at": "2026-12-11T05:17:21+01:00",
+  "latest_mention_id": "2026-12-11:are-we-really-engineers:50842801",
+  "mention_ids": [
+    "2026-12-11:are-we-really-engineers:50842801"
+  ],
+  "name": "Are We Really Engineers?",
+  "slug": "are-we-really-engineers",
+  "summary": "Hillel Wayne\u2019s essay on software engineering, based on interviews with engineers who switched disciplines.",
+  "thing_url": "https://www.hillelwayne.com/post/are-we-really-engineers/",
+  "times_seen": 1,
+  "why_included": "It grounds a familiar argument in the experiences of engineers who have worked in both worlds."
+}

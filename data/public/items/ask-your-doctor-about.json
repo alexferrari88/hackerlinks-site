@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-11T05:17:21+01:00",
+  "id": "ask-your-doctor-about",
+  "last_seen_at": "2026-12-11T05:17:21+01:00",
+  "latest_mention_id": "2026-12-11:ask-your-doctor-about:50821619",
+  "mention_ids": [
+    "2026-12-11:ask-your-doctor-about:50821619"
+  ],
+  "name": "Ask Your Doctor About",
+  "slug": "ask-your-doctor-about",
+  "summary": "A 99% Invisible episode on why prescription drug brand names sound so strange.",
+  "thing_url": "https://99percentinvisible.org/episode/667-ask-your-doctor-about/",
+  "times_seen": 1,
+  "why_included": "It explains the safety constraints behind a naming process that can look random from the outside."
+}

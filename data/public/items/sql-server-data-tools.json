@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-11T05:17:21+01:00",
+  "id": "sql-server-data-tools",
+  "last_seen_at": "2026-12-11T05:17:21+01:00",
+  "latest_mention_id": "2026-12-11:sql-server-data-tools:50828804",
+  "mention_ids": [
+    "2026-12-11:sql-server-data-tools:50828804"
+  ],
+  "name": "SQL Server Data Tools",
+  "slug": "sql-server-data-tools",
+  "summary": "Microsoft tooling for versioning SQL Server schemas and packaging them as CI artifacts.",
+  "thing_url": "https://learn.microsoft.com/en-us/sql/ssdt/sql-server-data-tools",
+  "times_seen": 1,
+  "why_included": "It gave one team a way to version schemas without forcing DBAs to change deployment tools."
+}

@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter strongly recommends the handbook for the equations in the game-physics article, praising its concise explanations and diagrams.",
+  "evidence_sources": [
+    {
+      "author": "polyteron",
+      "comment_id": "50842263",
+      "comment_url": "https://news.ycombinator.com/item?id=50842263",
+      "excerpt": "For anyone who wants to know more about many of the equations used here, I would strongly recommend the Bosch Automotive Handbook. It covers many of the concepts here and then some with concise explanations, diagrams and graphs.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50837498",
+  "id": "2026-12-11:bosch-automotive-handbook:50837498",
+  "is_repeat": false,
+  "issue_id": "2026-12-11",
+  "item_id": "bosch-automotive-handbook",
+  "rank": 9,
+  "seen_at": "2026-12-11T05:17:21+01:00",
+  "source_story_id": "50837498",
+  "source_story_title": "Programming Vehicles in Games"
+}

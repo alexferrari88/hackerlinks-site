@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter recommends following the protocol\u2019s vouch links to find human-written blogs and uses it on their own links page.",
+  "evidence_sources": [
+    {
+      "author": "krapp",
+      "comment_id": "50836787",
+      "comment_url": "https://news.ycombinator.com/item?id=50836787",
+      "context": "first_hand_use",
+      "excerpt": "One way is following the human.json protocol[0,1] which marks a site as being human authored. A site using the protocol will often have a list of vouched sites and a recursive search of these can build a decent list. I use that on my blog for the links page.",
+      "kind": "recommendation",
+      "parent_comment_id": "50836720"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50835309",
+  "id": "2026-12-11:human-json:50835309",
+  "is_repeat": false,
+  "issue_id": "2026-12-11",
+  "item_id": "human-json",
+  "rank": 6,
+  "seen_at": "2026-12-11T05:17:21+01:00",
+  "source_story_id": "50835309",
+  "source_story_title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall"
+}
