@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-12T05:17:37+01:00",
+  "id": "openbao",
+  "last_seen_at": "2026-12-12T05:17:37+01:00",
+  "latest_mention_id": "2026-12-12:openbao:50858627",
+  "mention_ids": [
+    "2026-12-12:openbao:50858627"
+  ],
+  "name": "OpenBao",
+  "slug": "openbao",
+  "summary": "An open-source secrets manager for encrypted storage, dynamic credentials, and key management.",
+  "thing_url": "https://openbao.org/",
+  "times_seen": 1,
+  "why_included": "It gives Vault users a concrete alternative to evaluate on licensing grounds."
+}

@@ -1,0 +1,104 @@
+{
+  "version": 2,
+  "run_date": "2026-12-12",
+  "generated_at": "2026-12-12T05:17:37+01:00",
+  "summary": "Nine HN recommendations spanning developer tools, portable hardware, interface design, and technical talks.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "9 items surfaced | 30/30 HN past front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {
+    "frontpage_url": "https://news.ycombinator.com/front",
+    "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-12.json",
+    "sha256": "4094b72173ab92942ee9dd65ab820233d0cced399a0d416d937db9fb861c6996",
+    "bytes": 4304636,
+    "crawl_complete": true,
+    "story_count": 30,
+    "comment_count": 7380,
+    "fetched_item_count": 7410,
+    "fetch_error_count": 0
+  },
+  "items": [
+    {
+      "name": "Crush", "category": "Dev Tools & Workflows",
+      "thing_url": "https://github.com/charmbracelet/crush", "hn_url": "https://news.ycombinator.com/item?id=50856699",
+      "source_story_title": "Crush v1.0",
+      "summary": "A terminal coding agent praised for its interface and modest memory use.",
+      "why_included": "A two-month user gave concrete feedback on the interface, bugs, and memory use.",
+      "evidence": "After two months, a user praised the terminal UI and reported fewer bugs than with Claude Code or OpenCode, plus lower memory use than some alternatives.",
+      "evidence_sources": [{"comment_id":"50859223","comment_url":"https://news.ycombinator.com/item?id=50859223","author":"analog_daddy","excerpt":"Here’s my experience over two months. 1. Their TUI is absolutely amazing. I have experienced significantly fewer bugs compared to claude code and opencode. 2. Performance: It doesn’t gobble up my RAM as some of the other options do.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50857304"}]
+    },
+    {
+      "name": "OpenBao", "category": "Dev Tools & Workflows",
+      "thing_url": "https://openbao.org/", "hn_url": "https://news.ycombinator.com/item?id=50858627",
+      "source_story_title": "IBM banning communications about HashiCorp incident",
+      "summary": "An open-source secrets manager for encrypted storage, dynamic credentials, and key management.",
+      "why_included": "It gives Vault users a concrete alternative to evaluate on licensing grounds.",
+      "evidence": "A commenter called OpenBao a solid Vault alternative and specifically preferred its license.",
+      "evidence_sources": [{"comment_id":"50859172","comment_url":"https://news.ycombinator.com/item?id=50859172","author":"rdl","excerpt":"Thankfully OpenBao is a solid alternative to Vault, and far better license.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "repocapsule", "category": "Dev Tools & Workflows",
+      "thing_url": "https://github.com/ertug/repocapsule", "hn_url": "https://news.ycombinator.com/item?id=50851912",
+      "source_story_title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "summary": "A local Git server that syncs private repos as encrypted files through existing cloud storage.",
+      "why_included": "One encrypted file per repo is a distinctive approach to offline-friendly personal Git hosting.",
+      "evidence": "The creator says the setup works offline and that they’re happy using it for their own projects.",
+      "evidence_sources": [{"comment_id":"50853582","comment_url":"https://news.ycombinator.com/item?id=50853582","author":"sparsesignal","excerpt":"Every repo is on every machine and everything works offline. It also plays well with sandboxed agents. I use it for my projects and I'm happy with it:","kind":"recommendation","context":"author_or_maintainer","parent_comment_id":"50852489"}]
+    },
+    {
+      "name": "ProtoArc XK01 Plus", "category": "Hardware & Mobile",
+      "thing_url": "https://www.protoarc.com/products/xk01-plus-backlit-foldable-keyboard", "hn_url": "https://news.ycombinator.com/item?id=50844197",
+      "source_story_title": "Bring back netbooks please",
+      "summary": "A full-size folding Bluetooth keyboard that one iPad mini user carries in a vest.",
+      "why_included": "The commenter tested a genuinely pocketable coding setup and named its main ergonomic trade-off.",
+      "evidence": "A fan carries it with an iPad mini and has used the setup for basic LLM development, but says it needs a table.",
+      "evidence_sources": [{"comment_id":"50845181","comment_url":"https://news.ycombinator.com/item?id=50845181","author":"sxp","excerpt":"I'm a fan of https://www.protoarc.com/products/xk01-plus-backlit-foldable... which fits into my vest along with an iPad mini + standing case. It requires a table rather than working as a laptop, but I've used it for basic LLM dev since I can access a terminal + web browser.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50844537"}]
+    },
+    {
+      "name": "CircuitPlan", "category": "Hardware & Mobile",
+      "thing_url": "https://circuitplan.com/", "hn_url": "https://news.ycombinator.com/item?id=50818495",
+      "source_story_title": "CircuitPlan – paper schematics in, step-by-step breadboard guide out",
+      "summary": "An open-source app that turns a schematic photo into step-by-step breadboard placement instructions.",
+      "why_included": "An electronics beginner immediately recognized the gap between a clean schematic and a messy physical build.",
+      "evidence": "An electronics beginner reacted positively because breadboard layout had been one of their biggest frustrations.",
+      "evidence_sources": [{"comment_id":"50852384","comment_url":"https://news.ycombinator.com/item?id=50852384","author":"cliche","excerpt":"This looks really cool and comes at just the right time for me. I’ve just started getting into electronics and breadboard layout has been on of the biggest pains.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Evangelion Title Card Generator", "category": "Apps & Side Projects",
+      "thing_url": "https://kychou.net/eva-title/", "hn_url": "https://news.ycombinator.com/item?id=50842081",
+      "source_story_title": "Evangelion UI",
+      "summary": "A browser tool for making downloadable title cards in the style of Evangelion.",
+      "why_included": "A small, single-purpose web toy has earned repeat use over several years.",
+      "evidence": "One commenter shared the generator as the version they had been using for a few years.",
+      "evidence_sources": [{"comment_id":"50850307","comment_url":"https://news.ycombinator.com/item?id=50850307","author":"andai","excerpt":"I've been using this one for a few years: https://kychou.net/eva-title/","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50847982"}]
+    },
+    {
+      "name": "Refactoring UI", "category": "Watch & Learn",
+      "thing_url": "https://refactoringui.com/", "hn_url": "https://news.ycombinator.com/item?id=50850418",
+      "source_story_title": "OpenFace – A permanent archive for open-source AI models",
+      "summary": "A practical interface design book written for developers without a design background.",
+      "why_included": "It was recommended in response to a concrete design problem: recognizing that a UI is too dense without knowing how to fix it.",
+      "evidence": "A commenter pointed to Refactoring UI as a good starting point.",
+      "evidence_sources": [{"comment_id":"50855083","comment_url":"https://news.ycombinator.com/item?id=50855083","author":"H1Supreme","excerpt":"This is probably a good place to start: https://refactoringui.com/","kind":"recommendation","parent_comment_id":"50854651"}]
+    },
+    {
+      "name": "Breadboarding tips", "category": "Watch & Learn",
+      "thing_url": "https://www.youtube.com/watch?v=PE-_rJqvDhQ", "hn_url": "https://news.ycombinator.com/item?id=50818495",
+      "source_story_title": "CircuitPlan – paper schematics in, step-by-step breadboard guide out",
+      "summary": "Ben Eater’s video walkthrough of practical techniques for cleaner breadboard wiring.",
+      "why_included": "It gives a hands-on answer to the messy breadboard layouts discussed in the thread.",
+      "evidence": "A commenter specifically recommended Ben Eater’s video in a reply about breadboard layout.",
+      "evidence_sources": [{"comment_id":"50852793","comment_url":"https://news.ycombinator.com/item?id=50852793","author":"tonyedgecombe","excerpt":"Ben Eater has a good video on this: https://www.youtube.com/watch?v=PE-_rJqvDhQ","kind":"recommendation","parent_comment_id":"50852384"}]
+    },
+    {
+      "name": "Would you believe it's jank?", "category": "Watch & Learn",
+      "thing_url": "https://www.youtube.com/watch?v=tHgApFhevrQ", "hn_url": "https://news.ycombinator.com/item?id=50857365",
+      "source_story_title": "Jank is being renamed to ClojureNative",
+      "summary": "A conference talk on native Clojure compilation, C++ interoperability, and embedding.",
+      "why_included": "The creator’s talk explains what the dialect can do beyond the rename announcement.",
+      "evidence": "A commenter urged anyone interested in ClojureNative to watch this specific talk.",
+      "evidence_sources": [{"comment_id":"50860672","comment_url":"https://news.ycombinator.com/item?id=50860672","author":"aquariusDue","excerpt":"I also urge anybody interested in ClojureNative to check out this talk: https://www.youtube.com/watch?v=tHgApFhevrQ","kind":"recommendation","parent_comment_id":null}]
+    }
+  ]
+}

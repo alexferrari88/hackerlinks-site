@@ -1,0 +1,23 @@
+{
+  "evidence": "A fan carries it with an iPad mini and has used the setup for basic LLM development, but says it needs a table.",
+  "evidence_sources": [
+    {
+      "author": "sxp",
+      "comment_id": "50845181",
+      "comment_url": "https://news.ycombinator.com/item?id=50845181",
+      "context": "first_hand_use",
+      "excerpt": "I'm a fan of https://www.protoarc.com/products/xk01-plus-backlit-foldable... which fits into my vest along with an iPad mini + standing case. It requires a table rather than working as a laptop, but I've used it for basic LLM dev since I can access a terminal + web browser.",
+      "kind": "recommendation",
+      "parent_comment_id": "50844537"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50844197",
+  "id": "2026-12-12:protoarc-xk01-plus:50844197",
+  "is_repeat": false,
+  "issue_id": "2026-12-12",
+  "item_id": "protoarc-xk01-plus",
+  "rank": 4,
+  "seen_at": "2026-12-12T05:17:37+01:00",
+  "source_story_id": "50844197",
+  "source_story_title": "Bring back netbooks please"
+}

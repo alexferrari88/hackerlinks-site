@@ -1,0 +1,23 @@
+{
+  "evidence": "The creator says the setup works offline and that they\u2019re happy using it for their own projects.",
+  "evidence_sources": [
+    {
+      "author": "sparsesignal",
+      "comment_id": "50853582",
+      "comment_url": "https://news.ycombinator.com/item?id=50853582",
+      "context": "author_or_maintainer",
+      "excerpt": "Every repo is on every machine and everything works offline. It also plays well with sandboxed agents. I use it for my projects and I'm happy with it:",
+      "kind": "recommendation",
+      "parent_comment_id": "50852489"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50851912",
+  "id": "2026-12-12:repocapsule:50851912",
+  "is_repeat": false,
+  "issue_id": "2026-12-12",
+  "item_id": "repocapsule",
+  "rank": 3,
+  "seen_at": "2026-12-12T05:17:37+01:00",
+  "source_story_id": "50851912",
+  "source_story_title": "Whoops We All Relied on Microsoft and Got Burned Again"
+}

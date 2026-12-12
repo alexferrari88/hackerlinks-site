@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-12T05:17:37+01:00",
+  "id": "would-you-believe-it-s-jank",
+  "last_seen_at": "2026-12-12T05:17:37+01:00",
+  "latest_mention_id": "2026-12-12:would-you-believe-it-s-jank:50857365",
+  "mention_ids": [
+    "2026-12-12:would-you-believe-it-s-jank:50857365"
+  ],
+  "name": "Would you believe it's jank?",
+  "slug": "would-you-believe-it-s-jank",
+  "summary": "A conference talk on native Clojure compilation, C++ interoperability, and embedding.",
+  "thing_url": "https://www.youtube.com/watch?v=tHgApFhevrQ",
+  "times_seen": 1,
+  "why_included": "The creator\u2019s talk explains what the dialect can do beyond the rename announcement."
+}

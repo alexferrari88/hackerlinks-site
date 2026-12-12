@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter urged anyone interested in ClojureNative to watch this specific talk.",
+  "evidence_sources": [
+    {
+      "author": "aquariusDue",
+      "comment_id": "50860672",
+      "comment_url": "https://news.ycombinator.com/item?id=50860672",
+      "excerpt": "I also urge anybody interested in ClojureNative to check out this talk: https://www.youtube.com/watch?v=tHgApFhevrQ",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50857365",
+  "id": "2026-12-12:would-you-believe-it-s-jank:50857365",
+  "is_repeat": false,
+  "issue_id": "2026-12-12",
+  "item_id": "would-you-believe-it-s-jank",
+  "rank": 9,
+  "seen_at": "2026-12-12T05:17:37+01:00",
+  "source_story_id": "50857365",
+  "source_story_title": "Jank is being renamed to ClojureNative"
+}

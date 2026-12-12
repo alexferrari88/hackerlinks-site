@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-12T05:17:37+01:00",
+  "id": "breadboarding-tips",
+  "last_seen_at": "2026-12-12T05:17:37+01:00",
+  "latest_mention_id": "2026-12-12:breadboarding-tips:50818495",
+  "mention_ids": [
+    "2026-12-12:breadboarding-tips:50818495"
+  ],
+  "name": "Breadboarding tips",
+  "slug": "breadboarding-tips",
+  "summary": "Ben Eater\u2019s video walkthrough of practical techniques for cleaner breadboard wiring.",
+  "thing_url": "https://www.youtube.com/watch?v=PE-_rJqvDhQ",
+  "times_seen": 1,
+  "why_included": "It gives a hands-on answer to the messy breadboard layouts discussed in the thread."
+}

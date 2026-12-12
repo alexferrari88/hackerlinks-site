@@ -1,0 +1,23 @@
+{
+  "evidence": "One commenter shared the generator as the version they had been using for a few years.",
+  "evidence_sources": [
+    {
+      "author": "andai",
+      "comment_id": "50850307",
+      "comment_url": "https://news.ycombinator.com/item?id=50850307",
+      "context": "first_hand_use",
+      "excerpt": "I've been using this one for a few years: https://kychou.net/eva-title/",
+      "kind": "recommendation",
+      "parent_comment_id": "50847982"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50842081",
+  "id": "2026-12-12:evangelion-title-card-generator:50842081",
+  "is_repeat": false,
+  "issue_id": "2026-12-12",
+  "item_id": "evangelion-title-card-generator",
+  "rank": 6,
+  "seen_at": "2026-12-12T05:17:37+01:00",
+  "source_story_id": "50842081",
+  "source_story_title": "Evangelion UI"
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-12T05:17:37+01:00",
+  "id": "protoarc-xk01-plus",
+  "last_seen_at": "2026-12-12T05:17:37+01:00",
+  "latest_mention_id": "2026-12-12:protoarc-xk01-plus:50844197",
+  "mention_ids": [
+    "2026-12-12:protoarc-xk01-plus:50844197"
+  ],
+  "name": "ProtoArc XK01 Plus",
+  "slug": "protoarc-xk01-plus",
+  "summary": "A full-size folding Bluetooth keyboard that one iPad mini user carries in a vest.",
+  "thing_url": "https://www.protoarc.com/products/xk01-plus-backlit-foldable-keyboard",
+  "times_seen": 1,
+  "why_included": "The commenter tested a genuinely pocketable coding setup and named its main ergonomic trade-off."
+}

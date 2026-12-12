@@ -1,0 +1,23 @@
+{
+  "evidence": "After two months, a user praised the terminal UI and reported fewer bugs than with Claude Code or OpenCode, plus lower memory use than some alternatives.",
+  "evidence_sources": [
+    {
+      "author": "analog_daddy",
+      "comment_id": "50859223",
+      "comment_url": "https://news.ycombinator.com/item?id=50859223",
+      "context": "first_hand_use",
+      "excerpt": "Here\u2019s my experience over two months. 1. Their TUI is absolutely amazing. I have experienced significantly fewer bugs compared to claude code and opencode. 2. Performance: It doesn\u2019t gobble up my RAM as some of the other options do.",
+      "kind": "recommendation",
+      "parent_comment_id": "50857304"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50856699",
+  "id": "2026-12-12:crush:50856699",
+  "is_repeat": false,
+  "issue_id": "2026-12-12",
+  "item_id": "crush",
+  "rank": 1,
+  "seen_at": "2026-12-12T05:17:37+01:00",
+  "source_story_id": "50856699",
+  "source_story_title": "Crush v1.0"
+}

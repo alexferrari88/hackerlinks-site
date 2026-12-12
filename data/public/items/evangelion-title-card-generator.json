@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-12T05:17:37+01:00",
+  "id": "evangelion-title-card-generator",
+  "last_seen_at": "2026-12-12T05:17:37+01:00",
+  "latest_mention_id": "2026-12-12:evangelion-title-card-generator:50842081",
+  "mention_ids": [
+    "2026-12-12:evangelion-title-card-generator:50842081"
+  ],
+  "name": "Evangelion Title Card Generator",
+  "slug": "evangelion-title-card-generator",
+  "summary": "A browser tool for making downloadable title cards in the style of Evangelion.",
+  "thing_url": "https://kychou.net/eva-title/",
+  "times_seen": 1,
+  "why_included": "A small, single-purpose web toy has earned repeat use over several years."
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-12T05:17:37+01:00",
+  "id": "circuitplan",
+  "last_seen_at": "2026-12-12T05:17:37+01:00",
+  "latest_mention_id": "2026-12-12:circuitplan:50818495",
+  "mention_ids": [
+    "2026-12-12:circuitplan:50818495"
+  ],
+  "name": "CircuitPlan",
+  "slug": "circuitplan",
+  "summary": "An open-source app that turns a schematic photo into step-by-step breadboard placement instructions.",
+  "thing_url": "https://circuitplan.com/",
+  "times_seen": 1,
+  "why_included": "An electronics beginner immediately recognized the gap between a clean schematic and a messy physical build."
+}

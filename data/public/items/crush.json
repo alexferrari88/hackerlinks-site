@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-12T05:17:37+01:00",
+  "id": "crush",
+  "last_seen_at": "2026-12-12T05:17:37+01:00",
+  "latest_mention_id": "2026-12-12:crush:50856699",
+  "mention_ids": [
+    "2026-12-12:crush:50856699"
+  ],
+  "name": "Crush",
+  "slug": "crush",
+  "summary": "A terminal coding agent praised for its interface and modest memory use.",
+  "thing_url": "https://github.com/charmbracelet/crush",
+  "times_seen": 1,
+  "why_included": "A two-month user gave concrete feedback on the interface, bugs, and memory use."
+}

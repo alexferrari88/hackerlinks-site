@@ -1,0 +1,22 @@
+{
+  "evidence": "An electronics beginner reacted positively because breadboard layout had been one of their biggest frustrations.",
+  "evidence_sources": [
+    {
+      "author": "cliche",
+      "comment_id": "50852384",
+      "comment_url": "https://news.ycombinator.com/item?id=50852384",
+      "excerpt": "This looks really cool and comes at just the right time for me. I\u2019ve just started getting into electronics and breadboard layout has been on of the biggest pains.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50818495",
+  "id": "2026-12-12:circuitplan:50818495",
+  "is_repeat": false,
+  "issue_id": "2026-12-12",
+  "item_id": "circuitplan",
+  "rank": 5,
+  "seen_at": "2026-12-12T05:17:37+01:00",
+  "source_story_id": "50818495",
+  "source_story_title": "CircuitPlan \u2013 paper schematics in, step-by-step breadboard guide out"
+}

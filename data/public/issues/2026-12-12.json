@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T05:17:37+01:00",
+  "headline": "9 interesting things surfaced from HN on 2026-12-12",
+  "id": "2026-12-12",
+  "mention_ids": [
+    "2026-12-12:crush:50856699",
+    "2026-12-12:openbao:50858627",
+    "2026-12-12:repocapsule:50851912",
+    "2026-12-12:protoarc-xk01-plus:50844197",
+    "2026-12-12:circuitplan:50818495",
+    "2026-12-12:evangelion-title-card-generator:50842081",
+    "2026-12-12:refactoring-ui:50850418",
+    "2026-12-12:breadboarding-tips:50818495",
+    "2026-12-12:would-you-believe-it-s-jank:50857365"
+  ],
+  "summary": {
+    "items_surfaced": 9,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

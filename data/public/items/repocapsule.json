@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-12T05:17:37+01:00",
+  "id": "repocapsule",
+  "last_seen_at": "2026-12-12T05:17:37+01:00",
+  "latest_mention_id": "2026-12-12:repocapsule:50851912",
+  "mention_ids": [
+    "2026-12-12:repocapsule:50851912"
+  ],
+  "name": "repocapsule",
+  "slug": "repocapsule",
+  "summary": "A local Git server that syncs private repos as encrypted files through existing cloud storage.",
+  "thing_url": "https://github.com/ertug/repocapsule",
+  "times_seen": 1,
+  "why_included": "One encrypted file per repo is a distinctive approach to offline-friendly personal Git hosting."
+}

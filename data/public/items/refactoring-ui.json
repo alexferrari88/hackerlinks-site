@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-12T05:17:37+01:00",
+  "id": "refactoring-ui",
+  "last_seen_at": "2026-12-12T05:17:37+01:00",
+  "latest_mention_id": "2026-12-12:refactoring-ui:50850418",
+  "mention_ids": [
+    "2026-12-12:refactoring-ui:50850418"
+  ],
+  "name": "Refactoring UI",
+  "slug": "refactoring-ui",
+  "summary": "A practical interface design book written for developers without a design background.",
+  "thing_url": "https://refactoringui.com/",
+  "times_seen": 1,
+  "why_included": "It was recommended in response to a concrete design problem: recognizing that a UI is too dense without knowing how to fix it."
+}

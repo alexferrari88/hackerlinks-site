@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter pointed to Refactoring UI as a good starting point.",
+  "evidence_sources": [
+    {
+      "author": "H1Supreme",
+      "comment_id": "50855083",
+      "comment_url": "https://news.ycombinator.com/item?id=50855083",
+      "excerpt": "This is probably a good place to start: https://refactoringui.com/",
+      "kind": "recommendation",
+      "parent_comment_id": "50854651"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50850418",
+  "id": "2026-12-12:refactoring-ui:50850418",
+  "is_repeat": false,
+  "issue_id": "2026-12-12",
+  "item_id": "refactoring-ui",
+  "rank": 7,
+  "seen_at": "2026-12-12T05:17:37+01:00",
+  "source_story_id": "50850418",
+  "source_story_title": "OpenFace \u2013 A permanent archive for open-source AI models"
+}

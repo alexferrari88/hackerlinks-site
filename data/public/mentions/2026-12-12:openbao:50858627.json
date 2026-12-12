@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter called OpenBao a solid Vault alternative and specifically preferred its license.",
+  "evidence_sources": [
+    {
+      "author": "rdl",
+      "comment_id": "50859172",
+      "comment_url": "https://news.ycombinator.com/item?id=50859172",
+      "excerpt": "Thankfully OpenBao is a solid alternative to Vault, and far better license.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50858627",
+  "id": "2026-12-12:openbao:50858627",
+  "is_repeat": false,
+  "issue_id": "2026-12-12",
+  "item_id": "openbao",
+  "rank": 2,
+  "seen_at": "2026-12-12T05:17:37+01:00",
+  "source_story_id": "50858627",
+  "source_story_title": "IBM banning communications about HashiCorp incident"
+}
