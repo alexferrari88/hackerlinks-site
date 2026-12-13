@@ -1,0 +1,23 @@
+{
+  "evidence": "A reader synced a Nextcloud calendar over Wi-Fi and reported weeks to months per charge with infrequent refreshes.",
+  "evidence_sources": [
+    {
+      "author": "zubspace",
+      "comment_id": "50864080",
+      "comment_url": "https://news.ycombinator.com/item?id=50864080",
+      "context": "first_hand_use",
+      "excerpt": "which periodically syncs a nextcloud calendar through wifi and shows it on the screen. The touch input/refresh takes 2-4 seconds, but the one charge lasts weeks up to months if you don't refresh too often.",
+      "kind": "recommendation",
+      "parent_comment_id": "50863857"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50863119",
+  "id": "2026-12-13:reterminal-e1003:50863119",
+  "is_repeat": false,
+  "issue_id": "2026-12-13",
+  "item_id": "reterminal-e1003",
+  "rank": 1,
+  "seen_at": "2026-12-13T05:17:53+01:00",
+  "source_story_id": "50863119",
+  "source_story_title": "Show HN: Turning an old iPad into an always-on wall dashboard"
+}

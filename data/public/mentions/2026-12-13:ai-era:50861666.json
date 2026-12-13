@@ -1,0 +1,22 @@
+{
+  "evidence": "The maintainer of another timeline praised AI Era as inspiration for their own site.",
+  "evidence_sources": [
+    {
+      "author": "thedreammachine",
+      "comment_id": "50862662",
+      "comment_url": "https://news.ycombinator.com/item?id=50862662",
+      "excerpt": "This is really good, good inspiration for a similar site I maintain:",
+      "kind": "recommendation",
+      "parent_comment_id": "50861724"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50861666",
+  "id": "2026-12-13:ai-era:50861666",
+  "is_repeat": false,
+  "issue_id": "2026-12-13",
+  "item_id": "ai-era",
+  "rank": 7,
+  "seen_at": "2026-12-13T05:17:53+01:00",
+  "source_story_id": "50861666",
+  "source_story_title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700"
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-13T05:17:53+01:00",
+  "id": "home-assistant-green",
+  "last_seen_at": "2026-12-13T05:17:53+01:00",
+  "latest_mention_id": "2026-12-13:home-assistant-green:50867211",
+  "mention_ids": [
+    "2026-12-13:home-assistant-green:50867211"
+  ],
+  "name": "Home Assistant Green",
+  "slug": "home-assistant-green",
+  "summary": "A plug-and-play Home Assistant hub that a former NixOS user found smoother to run.",
+  "thing_url": "https://www.home-assistant.io/green/",
+  "times_seen": 1,
+  "why_included": "The recommendation comes from someone who switched from managing their own installation."
+}

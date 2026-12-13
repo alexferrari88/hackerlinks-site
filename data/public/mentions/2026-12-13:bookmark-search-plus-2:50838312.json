@@ -1,0 +1,23 @@
+{
+  "evidence": "A reader said they use the add-on to make Firefox bookmarks easier to find.",
+  "evidence_sources": [
+    {
+      "author": "tezza",
+      "comment_id": "50866780",
+      "comment_url": "https://news.ycombinator.com/item?id=50866780",
+      "context": "first_hand_use",
+      "excerpt": "If you want to find them better I use \"Bookmark search plus 2\" which improves it a bit.",
+      "kind": "recommendation",
+      "parent_comment_id": "50866563"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50838312",
+  "id": "2026-12-13:bookmark-search-plus-2:50838312",
+  "is_repeat": false,
+  "issue_id": "2026-12-13",
+  "item_id": "bookmark-search-plus-2",
+  "rank": 4,
+  "seen_at": "2026-12-13T05:17:53+01:00",
+  "source_story_id": "50838312",
+  "source_story_title": "The Swamp of Brilliant Ideas"
+}

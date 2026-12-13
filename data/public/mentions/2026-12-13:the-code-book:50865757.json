@@ -1,0 +1,23 @@
+{
+  "evidence": "A reader called it excellent and still owns the copy they bought for class 25 years ago.",
+  "evidence_sources": [
+    {
+      "author": "trentnix",
+      "comment_id": "50866864",
+      "comment_url": "https://news.ycombinator.com/item?id=50866864",
+      "context": "first_hand_use",
+      "excerpt": "The Code Book is excellent and was assigned reading when I took Cryptography 25 years ago. I\u2019ve still got my copy I bought for the class.",
+      "kind": "recommendation",
+      "parent_comment_id": "50866420"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50865757",
+  "id": "2026-12-13:the-code-book:50865757",
+  "is_repeat": false,
+  "issue_id": "2026-12-13",
+  "item_id": "the-code-book",
+  "rank": 9,
+  "seen_at": "2026-12-13T05:17:53+01:00",
+  "source_story_id": "50865757",
+  "source_story_title": "Ask HN: What are your favorite niche books?"
+}

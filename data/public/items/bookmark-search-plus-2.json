@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-13T05:17:53+01:00",
+  "id": "bookmark-search-plus-2",
+  "last_seen_at": "2026-12-13T05:17:53+01:00",
+  "latest_mention_id": "2026-12-13:bookmark-search-plus-2:50838312",
+  "mention_ids": [
+    "2026-12-13:bookmark-search-plus-2:50838312"
+  ],
+  "name": "Bookmark Search Plus 2",
+  "slug": "bookmark-search-plus-2",
+  "summary": "A Firefox add-on that searches bookmarks and shows which folder each match lives in.",
+  "thing_url": "https://addons.mozilla.org/firefox/addon/bookmark-search-plus-2/",
+  "times_seen": 1,
+  "why_included": "It solves the small but recurring problem of finding something you already saved."
+}

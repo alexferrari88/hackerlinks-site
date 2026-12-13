@@ -14119,6 +14119,66 @@
       "first_reported_at": "2026-12-12T05:17:37+01:00",
       "last_reported_at": "2026-12-12T05:17:37+01:00",
       "times_reported": 1
+    },
+    {
+      "name": "reTerminal E1003",
+      "first_reported_at": "2026-12-13T05:17:53+01:00",
+      "last_reported_at": "2026-12-13T05:17:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Home Assistant Green",
+      "first_reported_at": "2026-12-13T05:17:53+01:00",
+      "last_reported_at": "2026-12-13T05:17:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "SONOFF AirGuard CO₂",
+      "first_reported_at": "2026-12-13T05:17:53+01:00",
+      "last_reported_at": "2026-12-13T05:17:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Bookmark Search Plus 2",
+      "first_reported_at": "2026-12-13T05:17:53+01:00",
+      "last_reported_at": "2026-12-13T05:17:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Keras",
+      "first_reported_at": "2026-12-13T05:17:53+01:00",
+      "last_reported_at": "2026-12-13T05:17:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Where We Live, and Where We Don’t",
+      "first_reported_at": "2026-12-13T05:17:53+01:00",
+      "last_reported_at": "2026-12-13T05:17:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "AI Era",
+      "first_reported_at": "2026-12-13T05:17:53+01:00",
+      "last_reported_at": "2026-12-13T05:17:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Micro Men",
+      "first_reported_at": "2026-12-13T05:17:53+01:00",
+      "last_reported_at": "2026-12-13T05:17:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "The Code Book",
+      "first_reported_at": "2026-12-13T05:17:53+01:00",
+      "last_reported_at": "2026-12-13T05:17:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "The Devotion of Suspect X",
+      "first_reported_at": "2026-12-13T05:17:53+01:00",
+      "last_reported_at": "2026-12-13T05:17:53+01:00",
+      "times_reported": 1
     }
   ]
 }

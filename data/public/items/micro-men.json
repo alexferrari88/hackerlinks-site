@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-13T05:17:53+01:00",
+  "id": "micro-men",
+  "last_seen_at": "2026-12-13T05:17:53+01:00",
+  "latest_mention_id": "2026-12-13:micro-men:50861722",
+  "mention_ids": [
+    "2026-12-13:micro-men:50861722"
+  ],
+  "name": "Micro Men",
+  "slug": "micro-men",
+  "summary": "A BBC drama about Acorn and Sinclair\u2019s race to put computers into British homes.",
+  "thing_url": "https://www.bbc.co.uk/programmes/b00n5b92",
+  "times_seen": 1,
+  "why_included": "The tribute thread offers a way into the rivalry behind the BBC Micro and ZX Spectrum."
+}

@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter explicitly recommended the AirGuard CO\u2082 and praised its sensor.",
+  "evidence_sources": [
+    {
+      "author": "ghosty141",
+      "comment_id": "50871238",
+      "comment_url": "https://news.ycombinator.com/item?id=50871238",
+      "excerpt": "I can recommend the Sonoff Airguard CO2 monitor. Uses Thread (Wifi) and has a very good sensor, there is more in depth info online if anybody is interested.",
+      "kind": "recommendation",
+      "parent_comment_id": "50869871"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50868134",
+  "id": "2026-12-13:sonoff-airguard-co2:50868134",
+  "is_repeat": false,
+  "issue_id": "2026-12-13",
+  "item_id": "sonoff-airguard-co2",
+  "rank": 3,
+  "seen_at": "2026-12-13T05:17:53+01:00",
+  "source_story_id": "50868134",
+  "source_story_title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I\u00b2C bus"
+}

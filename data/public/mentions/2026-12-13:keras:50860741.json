@@ -1,0 +1,23 @@
+{
+  "evidence": "A reader said Keras handled 95% of their work over a decade and that they switched from TensorFlow to JAX after Keras 3.",
+  "evidence_sources": [
+    {
+      "author": "olavgg",
+      "comment_id": "50863970",
+      "comment_url": "https://news.ycombinator.com/item?id=50863970",
+      "context": "first_hand_use",
+      "excerpt": "For the last 10 years I have been using Keras for 95% of my work, the backend was Tensorflow until Keras 3, then I defaulted to JAX.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50860741",
+  "id": "2026-12-13:keras:50860741",
+  "is_repeat": false,
+  "issue_id": "2026-12-13",
+  "item_id": "keras",
+  "rank": 5,
+  "seen_at": "2026-12-13T05:17:53+01:00",
+  "source_story_id": "50860741",
+  "source_story_title": "What's new in TensorFlow 2.22"
+}

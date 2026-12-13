@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-13T05:17:53+01:00",
+  "id": "ai-era",
+  "last_seen_at": "2026-12-13T05:17:53+01:00",
+  "latest_mention_id": "2026-12-13:ai-era:50861666",
+  "mention_ids": [
+    "2026-12-13:ai-era:50861666"
+  ],
+  "name": "AI Era",
+  "slug": "ai-era",
+  "summary": "A sourced timeline of AI and its precursors, starting with Leibniz\u2019s binary arithmetic.",
+  "thing_url": "https://eraofai.org/",
+  "times_seen": 1,
+  "why_included": "The timeline follows the mathematical and mechanical roots of AI, not just the modern chatbot era."
+}

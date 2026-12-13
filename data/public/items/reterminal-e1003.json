@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-13T05:17:53+01:00",
+  "id": "reterminal-e1003",
+  "last_seen_at": "2026-12-13T05:17:53+01:00",
+  "latest_mention_id": "2026-12-13:reterminal-e1003:50863119",
+  "mention_ids": [
+    "2026-12-13:reterminal-e1003:50863119"
+  ],
+  "name": "reTerminal E1003",
+  "slug": "reterminal-e1003",
+  "summary": "A programmable e-paper touchscreen that one reader turned into a battery-powered Nextcloud calendar.",
+  "thing_url": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1003",
+  "times_seen": 1,
+  "why_included": "The calendar build shows what an infrequently refreshed wall display can do on battery."
+}

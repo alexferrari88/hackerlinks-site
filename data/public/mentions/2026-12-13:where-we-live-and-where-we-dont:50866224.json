@@ -1,0 +1,22 @@
+{
+  "evidence": "A reader singled out the visualization for praise.",
+  "evidence_sources": [
+    {
+      "author": "alexwhb",
+      "comment_id": "50866767",
+      "comment_url": "https://news.ycombinator.com/item?id=50866767",
+      "excerpt": "Very cool visualization",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50866224",
+  "id": "2026-12-13:where-we-live-and-where-we-dont:50866224",
+  "is_repeat": false,
+  "issue_id": "2026-12-13",
+  "item_id": "where-we-live-and-where-we-dont",
+  "rank": 6,
+  "seen_at": "2026-12-13T05:17:53+01:00",
+  "source_story_id": "50866224",
+  "source_story_title": "Where we live, and where we don't"
+}

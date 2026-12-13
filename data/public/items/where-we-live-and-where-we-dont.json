@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-13T05:17:53+01:00",
+  "id": "where-we-live-and-where-we-dont",
+  "last_seen_at": "2026-12-13T05:17:53+01:00",
+  "latest_mention_id": "2026-12-13:where-we-live-and-where-we-dont:50866224",
+  "mention_ids": [
+    "2026-12-13:where-we-live-and-where-we-dont:50866224"
+  ],
+  "name": "Where We Live, and Where We Don\u2019t",
+  "slug": "where-we-live-and-where-we-dont",
+  "summary": "An interactive world map showing where people live and why some areas are nearly empty.",
+  "thing_url": "https://wherewelive.bogachev.fr/",
+  "times_seen": 1,
+  "why_included": "The map puts populated and nearly empty land side by side at a scale country averages hide."
+}

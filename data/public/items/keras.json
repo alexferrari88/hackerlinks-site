@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-13T05:17:53+01:00",
+  "id": "keras",
+  "last_seen_at": "2026-12-13T05:17:53+01:00",
+  "latest_mention_id": "2026-12-13:keras:50860741",
+  "mention_ids": [
+    "2026-12-13:keras:50860741"
+  ],
+  "name": "Keras",
+  "slug": "keras",
+  "summary": "A Python deep-learning API that can run on JAX, PyTorch, or TensorFlow.",
+  "thing_url": "https://keras.io/",
+  "times_seen": 1,
+  "why_included": "A longtime user made a practical case for staying with Keras while changing backends."
+}

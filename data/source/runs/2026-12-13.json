@@ -1,0 +1,133 @@
+{
+  "version": 2,
+  "run_date": "2026-12-13",
+  "generated_at": "2026-12-13T05:17:53+01:00",
+  "summary": "Ten HN recommendations spanning smart-home hardware, developer tools, interactive maps, books, and British computing history.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "10 items surfaced | 30/30 HN past front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {
+    "frontpage_url": "https://news.ycombinator.com/front",
+    "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-13.json",
+    "sha256": "ba6ad003a9b2f94b457cc218a809c42036733ca132d353d1de0ea28a808956a2",
+    "bytes": 2524581,
+    "crawl_complete": true,
+    "story_count": 30,
+    "comment_count": 4085,
+    "fetched_item_count": 4115,
+    "fetch_error_count": 0
+  },
+  "items": [
+    {
+      "name": "reTerminal E1003",
+      "category": "Hardware & Mobile",
+      "thing_url": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1003",
+      "hn_url": "https://news.ycombinator.com/item?id=50863119",
+      "source_story_title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+      "summary": "A programmable e-paper touchscreen that one reader turned into a battery-powered Nextcloud calendar.",
+      "why_included": "The calendar build shows what an infrequently refreshed wall display can do on battery.",
+      "evidence": "A reader synced a Nextcloud calendar over Wi-Fi and reported weeks to months per charge with infrequent refreshes.",
+      "evidence_sources": [{"comment_id":"50864080","comment_url":"https://news.ycombinator.com/item?id=50864080","author":"zubspace","excerpt":"which periodically syncs a nextcloud calendar through wifi and shows it on the screen. The touch input/refresh takes 2-4 seconds, but the one charge lasts weeks up to months if you don't refresh too often.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50863857"}]
+    },
+    {
+      "name": "Home Assistant Green",
+      "category": "Hardware & Mobile",
+      "thing_url": "https://www.home-assistant.io/green/",
+      "hn_url": "https://news.ycombinator.com/item?id=50867211",
+      "source_story_title": "Critical security update in Home Assistant 2026.12.2",
+      "summary": "A plug-and-play Home Assistant hub that a former NixOS user found smoother to run.",
+      "why_included": "The recommendation comes from someone who switched from managing their own installation.",
+      "evidence": "A reader who previously ran Home Assistant on NixOS described switching to Green as a smooth experience.",
+      "evidence_sources": [{"comment_id":"50867464","comment_url":"https://news.ycombinator.com/item?id=50867464","author":"microtonal","excerpt":"I used to run it on NixOS, but then I got a Home Assistant Green and I will contest your statement. The sanest way is to run it on their hardware. It is such a smooth experience.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50867419"}]
+    },
+    {
+      "name": "SONOFF AirGuard CO₂",
+      "category": "Hardware & Mobile",
+      "thing_url": "https://sonoff.tech/products/sonoff-airguard-co2-matter-over-wi-fi-air-quality-monitor-sawf-08p",
+      "hn_url": "https://news.ycombinator.com/item?id=50868134",
+      "source_story_title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "summary": "An indoor air monitor for CO₂, temperature, and humidity, with Matter over Wi-Fi.",
+      "why_included": "It was directly recommended as an alternative in a discussion about CO₂ monitors.",
+      "evidence": "A commenter explicitly recommended the AirGuard CO₂ and praised its sensor.",
+      "evidence_sources": [{"comment_id":"50871238","comment_url":"https://news.ycombinator.com/item?id=50871238","author":"ghosty141","excerpt":"I can recommend the Sonoff Airguard CO2 monitor. Uses Thread (Wifi) and has a very good sensor, there is more in depth info online if anybody is interested.","kind":"recommendation","parent_comment_id":"50869871"}]
+    },
+    {
+      "name": "Bookmark Search Plus 2",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://addons.mozilla.org/firefox/addon/bookmark-search-plus-2/",
+      "hn_url": "https://news.ycombinator.com/item?id=50838312",
+      "source_story_title": "The Swamp of Brilliant Ideas",
+      "summary": "A Firefox add-on that searches bookmarks and shows which folder each match lives in.",
+      "why_included": "It solves the small but recurring problem of finding something you already saved.",
+      "evidence": "A reader said they use the add-on to make Firefox bookmarks easier to find.",
+      "evidence_sources": [{"comment_id":"50866780","comment_url":"https://news.ycombinator.com/item?id=50866780","author":"tezza","excerpt":"If you want to find them better I use \"Bookmark search plus 2\" which improves it a bit.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50866563"}]
+    },
+    {
+      "name": "Keras",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://keras.io/",
+      "hn_url": "https://news.ycombinator.com/item?id=50860741",
+      "source_story_title": "What's new in TensorFlow 2.22",
+      "summary": "A Python deep-learning API that can run on JAX, PyTorch, or TensorFlow.",
+      "why_included": "A longtime user made a practical case for staying with Keras while changing backends.",
+      "evidence": "A reader said Keras handled 95% of their work over a decade and that they switched from TensorFlow to JAX after Keras 3.",
+      "evidence_sources": [{"comment_id":"50863970","comment_url":"https://news.ycombinator.com/item?id=50863970","author":"olavgg","excerpt":"For the last 10 years I have been using Keras for 95% of my work, the backend was Tensorflow until Keras 3, then I defaulted to JAX.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Where We Live, and Where We Don’t",
+      "category": "Apps & Side Projects",
+      "thing_url": "https://wherewelive.bogachev.fr/",
+      "hn_url": "https://news.ycombinator.com/item?id=50866224",
+      "source_story_title": "Where we live, and where we don't",
+      "summary": "An interactive world map showing where people live and why some areas are nearly empty.",
+      "why_included": "The map puts populated and nearly empty land side by side at a scale country averages hide.",
+      "evidence": "A reader singled out the visualization for praise.",
+      "evidence_sources": [{"comment_id":"50866767","comment_url":"https://news.ycombinator.com/item?id=50866767","author":"alexwhb","excerpt":"Very cool visualization","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "AI Era",
+      "category": "Apps & Side Projects",
+      "thing_url": "https://eraofai.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=50861666",
+      "source_story_title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "summary": "A sourced timeline of AI and its precursors, starting with Leibniz’s binary arithmetic.",
+      "why_included": "The timeline follows the mathematical and mechanical roots of AI, not just the modern chatbot era.",
+      "evidence": "The maintainer of another timeline praised AI Era as inspiration for their own site.",
+      "evidence_sources": [{"comment_id":"50862662","comment_url":"https://news.ycombinator.com/item?id=50862662","author":"thedreammachine","excerpt":"This is really good, good inspiration for a similar site I maintain:","kind":"recommendation","parent_comment_id":"50861724"}]
+    },
+    {
+      "name": "Micro Men",
+      "category": "Watch & Learn",
+      "thing_url": "https://www.bbc.co.uk/programmes/b00n5b92",
+      "hn_url": "https://news.ycombinator.com/item?id=50861722",
+      "source_story_title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "summary": "A BBC drama about Acorn and Sinclair’s race to put computers into British homes.",
+      "why_included": "The tribute thread offers a way into the rivalry behind the BBC Micro and ZX Spectrum.",
+      "evidence": "A reader strongly recommended the BBC film, in which Martin Freeman plays Chris Curry.",
+      "evidence_sources": [{"comment_id":"50865305","comment_url":"https://news.ycombinator.com/item?id=50865305","author":"busfahrer","excerpt":"I highly recommend watching the 2009 BBC movie \"Micro Men\", where he was portrayed by Martin Freeman.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "The Code Book",
+      "category": "Watch & Learn",
+      "thing_url": "https://simonsingh.net/books/the-code-book/",
+      "hn_url": "https://news.ycombinator.com/item?id=50865757",
+      "source_story_title": "Ask HN: What are your favorite niche books?",
+      "summary": "Simon Singh’s history of codes and codebreaking, from older ciphers to modern encryption.",
+      "why_included": "It earned a durable recommendation from someone who first encountered it in a cryptography class.",
+      "evidence": "A reader called it excellent and still owns the copy they bought for class 25 years ago.",
+      "evidence_sources": [{"comment_id":"50866864","comment_url":"https://news.ycombinator.com/item?id=50866864","author":"trentnix","excerpt":"The Code Book is excellent and was assigned reading when I took Cryptography 25 years ago. I’ve still got my copy I bought for the class.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50866420"}]
+    },
+    {
+      "name": "The Devotion of Suspect X",
+      "category": "Watch & Learn",
+      "thing_url": "https://us.macmillan.com/books/9781250002693/thedevotionofsuspectx",
+      "hn_url": "https://news.ycombinator.com/item?id=50865757",
+      "source_story_title": "Ask HN: What are your favorite niche books?",
+      "summary": "Keigo Higashino’s mystery pits a physicist against a mathematician over a seemingly airtight alibi.",
+      "why_included": "The battle of wits is a good fit for readers who like their mysteries built around logic.",
+      "evidence": "A reader singled it out as one of two great Japanese mysteries they had recently read.",
+      "evidence_sources": [{"comment_id":"50869601","comment_url":"https://news.ycombinator.com/item?id=50869601","author":"zetazzed","excerpt":"The Tokyo Express and The Devotion of Suspect X were great recent Japanese mystery reads.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50866822"}]
+    }
+  ]
+}

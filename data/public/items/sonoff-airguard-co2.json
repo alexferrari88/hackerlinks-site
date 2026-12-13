@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-13T05:17:53+01:00",
+  "id": "sonoff-airguard-co2",
+  "last_seen_at": "2026-12-13T05:17:53+01:00",
+  "latest_mention_id": "2026-12-13:sonoff-airguard-co2:50868134",
+  "mention_ids": [
+    "2026-12-13:sonoff-airguard-co2:50868134"
+  ],
+  "name": "SONOFF AirGuard CO\u2082",
+  "slug": "sonoff-airguard-co2",
+  "summary": "An indoor air monitor for CO\u2082, temperature, and humidity, with Matter over Wi-Fi.",
+  "thing_url": "https://sonoff.tech/products/sonoff-airguard-co2-matter-over-wi-fi-air-quality-monitor-sawf-08p",
+  "times_seen": 1,
+  "why_included": "It was directly recommended as an alternative in a discussion about CO\u2082 monitors."
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-13T05:17:53+01:00",
+  "id": "the-code-book",
+  "last_seen_at": "2026-12-13T05:17:53+01:00",
+  "latest_mention_id": "2026-12-13:the-code-book:50865757",
+  "mention_ids": [
+    "2026-12-13:the-code-book:50865757"
+  ],
+  "name": "The Code Book",
+  "slug": "the-code-book",
+  "summary": "Simon Singh\u2019s history of codes and codebreaking, from older ciphers to modern encryption.",
+  "thing_url": "https://simonsingh.net/books/the-code-book/",
+  "times_seen": 1,
+  "why_included": "It earned a durable recommendation from someone who first encountered it in a cryptography class."
+}

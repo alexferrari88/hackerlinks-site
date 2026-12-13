@@ -1,0 +1,23 @@
+{
+  "evidence": "A reader who previously ran Home Assistant on NixOS described switching to Green as a smooth experience.",
+  "evidence_sources": [
+    {
+      "author": "microtonal",
+      "comment_id": "50867464",
+      "comment_url": "https://news.ycombinator.com/item?id=50867464",
+      "context": "first_hand_use",
+      "excerpt": "I used to run it on NixOS, but then I got a Home Assistant Green and I will contest your statement. The sanest way is to run it on their hardware. It is such a smooth experience.",
+      "kind": "recommendation",
+      "parent_comment_id": "50867419"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50867211",
+  "id": "2026-12-13:home-assistant-green:50867211",
+  "is_repeat": false,
+  "issue_id": "2026-12-13",
+  "item_id": "home-assistant-green",
+  "rank": 2,
+  "seen_at": "2026-12-13T05:17:53+01:00",
+  "source_story_id": "50867211",
+  "source_story_title": "Critical security update in Home Assistant 2026.12.2"
+}
