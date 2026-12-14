@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-14T05:17:17+01:00",
+  "id": "bmds-bare-metal-do-stuff",
+  "last_seen_at": "2026-12-14T05:17:17+01:00",
+  "latest_mention_id": "2026-12-14:bmds-bare-metal-do-stuff:50870327",
+  "mention_ids": [
+    "2026-12-14:bmds-bare-metal-do-stuff:50870327"
+  ],
+  "name": "BMDS (Bare Metal Do Stuff)",
+  "slug": "bmds-bare-metal-do-stuff",
+  "summary": "A DOS-like desktop OS that turns an ESP32-P4 board into a tiny personal computer.",
+  "thing_url": "https://github.com/jthwho/bmds",
+  "times_seen": 1,
+  "why_included": "A desktop on a microcontroller is an unusually concrete way to explore what cheap hardware can do."
+}

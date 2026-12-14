@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-14T05:17:17+01:00",
+  "id": "money-stuff-the-podcast",
+  "last_seen_at": "2026-12-14T05:17:17+01:00",
+  "latest_mention_id": "2026-12-14:money-stuff-the-podcast:50876124",
+  "mention_ids": [
+    "2026-12-14:money-stuff-the-podcast:50876124"
+  ],
+  "name": "Money Stuff: The Podcast",
+  "slug": "money-stuff-the-podcast",
+  "summary": "A weekly Wall Street podcast with Bloomberg\u2019s Matt Levine and Katie Greifeld.",
+  "thing_url": "https://www.bloomberg.com/podcasts/series/money-stuff",
+  "times_seen": 1,
+  "why_included": "The audio adaptation won over a newsletter reader who thought the format wouldn\u2019t work."
+}

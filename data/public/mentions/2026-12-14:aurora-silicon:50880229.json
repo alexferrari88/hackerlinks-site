@@ -1,0 +1,23 @@
+{
+  "evidence": "A project contributor reported good results on M1, M4, and M5 Max Macs using bleeding-edge drivers.",
+  "evidence_sources": [
+    {
+      "author": "erikwb",
+      "comment_id": "50880738",
+      "comment_url": "https://news.ycombinator.com/item?id=50880738",
+      "context": "author_or_maintainer",
+      "excerpt": "Aurora Silicon (https://aurorasilicon.org) is working great on my m1, m4, and m5 max. Supports deep sleep, thunderbolt, very fast GPU acceleration competitive or better than macos, touch id, etc. I'm using their bleeding edge kernel/drivers from git head, though. disclaimer: I'm also participating in the slopmancy improving it.",
+      "kind": "recommendation",
+      "parent_comment_id": "50880632"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50880229",
+  "id": "2026-12-14:aurora-silicon:50880229",
+  "is_repeat": false,
+  "issue_id": "2026-12-14",
+  "item_id": "aurora-silicon",
+  "rank": 5,
+  "seen_at": "2026-12-14T05:17:17+01:00",
+  "source_story_id": "50880229",
+  "source_story_title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release"
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-14T05:17:17+01:00",
+  "id": "the-stepchange-show",
+  "last_seen_at": "2026-12-14T05:17:17+01:00",
+  "latest_mention_id": "2026-12-14:the-stepchange-show:50876124",
+  "mention_ids": [
+    "2026-12-14:the-stepchange-show:50876124"
+  ],
+  "name": "The Stepchange Show",
+  "slug": "the-stepchange-show",
+  "summary": "An energy-history podcast with deep dives into coal, batteries, and the electricity grid.",
+  "thing_url": "https://www.stepchange.show/show",
+  "times_seen": 1,
+  "why_included": "It gives listeners a way to understand today\u2019s energy systems through their history."
+}

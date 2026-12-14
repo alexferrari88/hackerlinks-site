@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter recommended replacing their usual Certbot and Nginx combination after Caddy worked on the first try.",
+  "evidence_sources": [
+    {
+      "author": "bastawhiz",
+      "comment_id": "50885129",
+      "comment_url": "https://news.ycombinator.com/item?id=50885129",
+      "context": "first_hand_use",
+      "excerpt": "Skip certbot and nginx and just use caddy. I was a curmudgeonly skeptic for a long time, and it just worked on a sizable setup on the first try.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50876802",
+  "id": "2026-12-14:caddy:50876802",
+  "is_repeat": false,
+  "issue_id": "2026-12-14",
+  "item_id": "caddy",
+  "rank": 3,
+  "seen_at": "2026-12-14T05:17:17+01:00",
+  "source_story_id": "50876802",
+  "source_story_title": "First steps on a new server"
+}

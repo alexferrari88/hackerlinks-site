@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-14T05:17:17+01:00",
+  "id": "aurora-silicon",
+  "last_seen_at": "2026-12-14T05:17:17+01:00",
+  "latest_mention_id": "2026-12-14:aurora-silicon:50880229",
+  "mention_ids": [
+    "2026-12-14:aurora-silicon:50880229"
+  ],
+  "name": "Aurora Silicon",
+  "slug": "aurora-silicon",
+  "summary": "Linux installers and hardware drivers for Apple Silicon Macs, with model-by-model support notes.",
+  "thing_url": "https://aurorasilicon.org/",
+  "times_seen": 1,
+  "why_included": "A report across three Mac generations is useful context for a fast-moving port."
+}

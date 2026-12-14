@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-14T05:17:17+01:00",
+  "id": "us-mobile-multi-network",
+  "last_seen_at": "2026-12-14T05:17:17+01:00",
+  "latest_mention_id": "2026-12-14:us-mobile-multi-network:50879762",
+  "mention_ids": [
+    "2026-12-14:us-mobile-multi-network:50879762"
+  ],
+  "name": "US Mobile Multi-Network",
+  "slug": "us-mobile-multi-network",
+  "summary": "A US phone-plan add-on that lets a dual-SIM phone fall back to another carrier\u2019s network.",
+  "thing_url": "https://www.usmobile.com/help/docs/our-plans/plan-add-ons/multi-network-lines",
+  "times_seen": 1,
+  "why_included": "It solves a specific coverage problem for a former Google Fi customer."
+}

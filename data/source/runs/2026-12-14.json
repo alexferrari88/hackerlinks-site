@@ -1,0 +1,133 @@
+{
+  "version": 2,
+  "run_date": "2026-12-14",
+  "generated_at": "2026-12-14T05:17:17+01:00",
+  "summary": "Ten HN recommendations spanning compiler tools, tiny computers, FPV hardware, podcasts, and fantasy fiction.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "10 items surfaced | 30/30 HN past front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {
+    "frontpage_url": "https://news.ycombinator.com/front",
+    "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-14.json",
+    "sha256": "cacc454a1d66491192da80c049f59c568fc5e8ad3d576cf30bc49b9f06d9c104",
+    "bytes": 4379397,
+    "crawl_complete": true,
+    "story_count": 30,
+    "comment_count": 7038,
+    "fetched_item_count": 7068,
+    "fetch_error_count": 0
+  },
+  "items": [
+    {
+      "name": "Clang Lifetime Safety Analysis",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://clang.llvm.org/docs/LifetimeSafety.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50873078",
+      "source_story_title": "Memory safe C and C++, checked at compile time",
+      "summary": "A compiler check that warns about dangling pointers and references in C and C++.",
+      "why_included": "Months of use at scale make this a stronger signal than a feature announcement.",
+      "evidence": "A commenter liked Clang’s still-in-development lifetime analysis after using it for months at relatively large scale.",
+      "evidence_sources": [{"comment_id":"50874918","comment_url":"https://news.ycombinator.com/item?id=50874918","author":"Conscat","excerpt":"I've been using Clang's WIP built in lifetime analysis at relatively large scale the past few months and it's really nice","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50874190"}]
+    },
+    {
+      "name": "CertiRocq",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://certicoq.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=50805616",
+      "source_story_title": "The CertiRocq Verified Compiler",
+      "summary": "A compiler that turns Rocq programs into C with a machine-checked correctness proof.",
+      "why_included": "It shows a concrete path from a proof-assistant program to executable code.",
+      "evidence": "A commenter welcomed CertiRocq as the sort of project that could help scale verified software into a common foundation.",
+      "evidence_sources": [{"comment_id":"50875229","comment_url":"https://news.ycombinator.com/item?id=50875229","author":"newAccount2025","excerpt":"This is great to see. Ultimately I think this kind of stuff is where we should be heading if we want to scale up a truly verified code base to be a common foundation for everything else.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Caddy",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://caddyserver.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50876802",
+      "source_story_title": "First steps on a new server",
+      "summary": "A web server and reverse proxy that provisions and renews HTTPS certificates automatically.",
+      "why_included": "The recommendation comes from a former skeptic who tried it on a sizable setup.",
+      "evidence": "A commenter recommended replacing their usual Certbot and Nginx combination after Caddy worked on the first try.",
+      "evidence_sources": [{"comment_id":"50885129","comment_url":"https://news.ycombinator.com/item?id=50885129","author":"bastawhiz","excerpt":"Skip certbot and nginx and just use caddy. I was a curmudgeonly skeptic for a long time, and it just worked on a sizable setup on the first try.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "BMDS (Bare Metal Do Stuff)",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://github.com/jthwho/bmds",
+      "hn_url": "https://news.ycombinator.com/item?id=50870327",
+      "source_story_title": "BMDS – Bare Metal Do Stuff",
+      "summary": "A DOS-like desktop OS that turns an ESP32-P4 board into a tiny personal computer.",
+      "why_included": "A desktop on a microcontroller is an unusually concrete way to explore what cheap hardware can do.",
+      "evidence": "A commenter experimenting with ESP32 boards praised the project’s direction despite the hardware’s tight memory limits.",
+      "evidence_sources": [{"comment_id":"50870974","comment_url":"https://news.ycombinator.com/item?id=50870974","author":"layoric","excerpt":"I've recently been picking up ESP32 boards to play with and diving into how far you can push them. Even with pretty extreme memory limits, you can get these things to do a lot, so love the direction of this project.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Aurora Silicon",
+      "category": "Hardware & Mobile",
+      "thing_url": "https://aurorasilicon.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=50880229",
+      "source_story_title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "summary": "Linux installers and hardware drivers for Apple Silicon Macs, with model-by-model support notes.",
+      "why_included": "A report across three Mac generations is useful context for a fast-moving port.",
+      "evidence": "A project contributor reported good results on M1, M4, and M5 Max Macs using bleeding-edge drivers.",
+      "evidence_sources": [{"comment_id":"50880738","comment_url":"https://news.ycombinator.com/item?id=50880738","author":"erikwb","excerpt":"Aurora Silicon (https://aurorasilicon.org) is working great on my m1, m4, and m5 max. Supports deep sleep, thunderbolt, very fast GPU acceleration competitive or better than macos, touch id, etc. I'm using their bleeding edge kernel/drivers from git head, though. disclaimer: I'm also participating in the slopmancy improving it.","kind":"recommendation","context":"author_or_maintainer","parent_comment_id":"50880632"}]
+    },
+    {
+      "name": "NewBeeDrone LionBee 3-inch",
+      "category": "Hardware & Mobile",
+      "thing_url": "https://newbeedrone.com/products/newbeedrone-lionbee-3inch-long-range-elrs2-4-aio-developer-kit",
+      "hn_url": "https://news.ycombinator.com/item?id=50796581",
+      "source_story_title": "Building a 3″ 1S Toothpick FPV Drone",
+      "summary": "A three-inch FPV drone kit built around one 18650 cell; the camera drew criticism.",
+      "why_included": "It gives small-drone builders a concrete alternative, with a specific trade-off to weigh.",
+      "evidence": "A commenter loved the LionBee but found the camera mediocre.",
+      "evidence_sources": [{"comment_id":"50871764","comment_url":"https://news.ycombinator.com/item?id=50871764","author":"elnerd","excerpt":"NewBeeDrone’s LionBee 3 inch is a very similar 3 inch drone that I absolutely love. The camera on it is not that good","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "US Mobile Multi-Network",
+      "category": "Hardware & Mobile",
+      "thing_url": "https://www.usmobile.com/help/docs/our-plans/plan-add-ons/multi-network-lines",
+      "hn_url": "https://news.ycombinator.com/item?id=50879762",
+      "source_story_title": "Google Fi adds Verizon as a second 5G network",
+      "summary": "A US phone-plan add-on that lets a dual-SIM phone fall back to another carrier’s network.",
+      "why_included": "It solves a specific coverage problem for a former Google Fi customer.",
+      "evidence": "A commenter switched from Fi to US Mobile and said Verizon plus an AT&T SIM virtually eliminated their dead zones.",
+      "evidence_sources": [{"comment_id":"50880373","comment_url":"https://news.ycombinator.com/item?id=50880373","author":"benmorris","excerpt":"I used Fi for years and recently switched to US Mobile for this feature. I have Verizon primary and ATT as a second sim. Modern android and ios fully support running two sims at once pushing data to the other if you have no service. I essentially never experience dead zones anymore, it's amazing.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "The Stepchange Show",
+      "category": "Media & Publishing",
+      "thing_url": "https://www.stepchange.show/show",
+      "hn_url": "https://news.ycombinator.com/item?id=50876124",
+      "source_story_title": "Ask HN: Best podcasts of 2026?",
+      "summary": "An energy-history podcast with deep dives into coal, batteries, and the electricity grid.",
+      "why_included": "It gives listeners a way to understand today’s energy systems through their history.",
+      "evidence": "A listener called Stepchange their favorite discovery of the year and singled out the depth of its energy history.",
+      "evidence_sources": [{"comment_id":"50880929","comment_url":"https://news.ycombinator.com/item?id=50880929","author":"bajsejohannes","excerpt":"Stepchange (https://stepchange.show) is my favorite discovery this year. Goes in depth into the history of coal, batteries and the electricity grid.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Money Stuff: The Podcast",
+      "category": "Media & Publishing",
+      "thing_url": "https://www.bloomberg.com/podcasts/series/money-stuff",
+      "hn_url": "https://news.ycombinator.com/item?id=50876124",
+      "source_story_title": "Ask HN: Best podcasts of 2026?",
+      "summary": "A weekly Wall Street podcast with Bloomberg’s Matt Levine and Katie Greifeld.",
+      "why_included": "The audio adaptation won over a newsletter reader who thought the format wouldn’t work.",
+      "evidence": "One commenter recommended it as a financial news catch-up; a skeptical newsletter reader said the podcast won them over.",
+      "evidence_sources": [{"comment_id":"50882499","comment_url":"https://news.ycombinator.com/item?id=50882499","author":"er4hn","excerpt":"Money Stuff by Matt Levine now has a podcast. It's a great way to catch up on what happened this week in stuff, involving money.","kind":"recommendation","parent_comment_id":null},{"comment_id":"50883677","comment_url":"https://news.ycombinator.com/item?id=50883677","author":"taspeotis","excerpt":"That said they sent me the survey 18mo or so ago about different formats for Money Stuff and my eyes were rolling SO HARD at whether I'd consider it in podcast form. Like no? Absolutely not? Anyway good thing they ignored my feedback because the podcast is incredible.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50882499"}]
+    },
+    {
+      "name": "A Wizard’s Guide to Defensive Baking",
+      "category": "Media & Publishing",
+      "thing_url": "https://argyllproductions.com/product/a-wizards-guide-to-defensive-baking",
+      "hn_url": "https://news.ycombinator.com/item?id=50870982",
+      "source_story_title": "Why JRR Tolkien never goes out of date",
+      "summary": "A T. Kingfisher fantasy novel about a young baker whose magic only works on bread.",
+      "why_included": "The bread-only magic makes this a distinctive pick for readers seeking fantasy with young heroines.",
+      "evidence": "A commenter recommended the book in a discussion of fantasy with female protagonists and noted that it can get emotionally tough.",
+      "evidence_sources": [{"comment_id":"50878845","comment_url":"https://news.ycombinator.com/item?id=50878845","author":"Steuard","excerpt":"For a great option that's much more recent, you might also check out \"A Wizard's Guide to Defensive Baking\" by T. Kingfisher. It's maybe a bit more emotionally tough at times, but I love it.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50874087"}]
+    }
+  ]
+}

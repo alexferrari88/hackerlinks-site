@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-14T05:17:17+01:00",
+  "id": "clang-lifetime-safety-analysis",
+  "last_seen_at": "2026-12-14T05:17:17+01:00",
+  "latest_mention_id": "2026-12-14:clang-lifetime-safety-analysis:50873078",
+  "mention_ids": [
+    "2026-12-14:clang-lifetime-safety-analysis:50873078"
+  ],
+  "name": "Clang Lifetime Safety Analysis",
+  "slug": "clang-lifetime-safety-analysis",
+  "summary": "A compiler check that warns about dangling pointers and references in C and C++.",
+  "thing_url": "https://clang.llvm.org/docs/LifetimeSafety.html",
+  "times_seen": 1,
+  "why_included": "Months of use at scale make this a stronger signal than a feature announcement."
+}

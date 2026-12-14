@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-14T05:17:17+01:00",
+  "id": "caddy",
+  "last_seen_at": "2026-12-14T05:17:17+01:00",
+  "latest_mention_id": "2026-12-14:caddy:50876802",
+  "mention_ids": [
+    "2026-12-14:caddy:50876802"
+  ],
+  "name": "Caddy",
+  "slug": "caddy",
+  "summary": "A web server and reverse proxy that provisions and renews HTTPS certificates automatically.",
+  "thing_url": "https://caddyserver.com/",
+  "times_seen": 1,
+  "why_included": "The recommendation comes from a former skeptic who tried it on a sizable setup."
+}

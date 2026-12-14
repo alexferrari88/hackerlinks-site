@@ -1,0 +1,31 @@
+{
+  "evidence": "One commenter recommended it as a financial news catch-up; a skeptical newsletter reader said the podcast won them over.",
+  "evidence_sources": [
+    {
+      "author": "er4hn",
+      "comment_id": "50882499",
+      "comment_url": "https://news.ycombinator.com/item?id=50882499",
+      "excerpt": "Money Stuff by Matt Levine now has a podcast. It's a great way to catch up on what happened this week in stuff, involving money.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "taspeotis",
+      "comment_id": "50883677",
+      "comment_url": "https://news.ycombinator.com/item?id=50883677",
+      "context": "first_hand_use",
+      "excerpt": "That said they sent me the survey 18mo or so ago about different formats for Money Stuff and my eyes were rolling SO HARD at whether I'd consider it in podcast form. Like no? Absolutely not? Anyway good thing they ignored my feedback because the podcast is incredible.",
+      "kind": "recommendation",
+      "parent_comment_id": "50882499"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50876124",
+  "id": "2026-12-14:money-stuff-the-podcast:50876124",
+  "is_repeat": false,
+  "issue_id": "2026-12-14",
+  "item_id": "money-stuff-the-podcast",
+  "rank": 9,
+  "seen_at": "2026-12-14T05:17:17+01:00",
+  "source_story_id": "50876124",
+  "source_story_title": "Ask HN: Best podcasts of 2026?"
+}

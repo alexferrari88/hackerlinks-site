@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter liked Clang\u2019s still-in-development lifetime analysis after using it for months at relatively large scale.",
+  "evidence_sources": [
+    {
+      "author": "Conscat",
+      "comment_id": "50874918",
+      "comment_url": "https://news.ycombinator.com/item?id=50874918",
+      "context": "first_hand_use",
+      "excerpt": "I've been using Clang's WIP built in lifetime analysis at relatively large scale the past few months and it's really nice",
+      "kind": "recommendation",
+      "parent_comment_id": "50874190"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50873078",
+  "id": "2026-12-14:clang-lifetime-safety-analysis:50873078",
+  "is_repeat": false,
+  "issue_id": "2026-12-14",
+  "item_id": "clang-lifetime-safety-analysis",
+  "rank": 1,
+  "seen_at": "2026-12-14T05:17:17+01:00",
+  "source_story_id": "50873078",
+  "source_story_title": "Memory safe C and C++, checked at compile time"
+}

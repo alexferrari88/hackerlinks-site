@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter loved the LionBee but found the camera mediocre.",
+  "evidence_sources": [
+    {
+      "author": "elnerd",
+      "comment_id": "50871764",
+      "comment_url": "https://news.ycombinator.com/item?id=50871764",
+      "excerpt": "NewBeeDrone\u2019s LionBee 3 inch is a very similar 3 inch drone that I absolutely love. The camera on it is not that good",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50796581",
+  "id": "2026-12-14:newbeedrone-lionbee-3-inch:50796581",
+  "is_repeat": false,
+  "issue_id": "2026-12-14",
+  "item_id": "newbeedrone-lionbee-3-inch",
+  "rank": 6,
+  "seen_at": "2026-12-14T05:17:17+01:00",
+  "source_story_id": "50796581",
+  "source_story_title": "Building a 3\u2033 1S Toothpick FPV Drone"
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "A listener called Stepchange their favorite discovery of the year and singled out the depth of its energy history.",
+  "evidence_sources": [
+    {
+      "author": "bajsejohannes",
+      "comment_id": "50880929",
+      "comment_url": "https://news.ycombinator.com/item?id=50880929",
+      "context": "first_hand_use",
+      "excerpt": "Stepchange (https://stepchange.show) is my favorite discovery this year. Goes in depth into the history of coal, batteries and the electricity grid.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50876124",
+  "id": "2026-12-14:the-stepchange-show:50876124",
+  "is_repeat": false,
+  "issue_id": "2026-12-14",
+  "item_id": "the-stepchange-show",
+  "rank": 8,
+  "seen_at": "2026-12-14T05:17:17+01:00",
+  "source_story_id": "50876124",
+  "source_story_title": "Ask HN: Best podcasts of 2026?"
+}

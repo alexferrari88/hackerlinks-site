@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T05:17:17+01:00",
+  "headline": "10 interesting things surfaced from HN on 2026-12-14",
+  "id": "2026-12-14",
+  "mention_ids": [
+    "2026-12-14:clang-lifetime-safety-analysis:50873078",
+    "2026-12-14:certirocq:50805616",
+    "2026-12-14:caddy:50876802",
+    "2026-12-14:bmds-bare-metal-do-stuff:50870327",
+    "2026-12-14:aurora-silicon:50880229",
+    "2026-12-14:newbeedrone-lionbee-3-inch:50796581",
+    "2026-12-14:us-mobile-multi-network:50879762",
+    "2026-12-14:the-stepchange-show:50876124",
+    "2026-12-14:money-stuff-the-podcast:50876124",
+    "2026-12-14:a-wizards-guide-to-defensive-baking:50870982"
+  ],
+  "summary": {
+    "items_surfaced": 10,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

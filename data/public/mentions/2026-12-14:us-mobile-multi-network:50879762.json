@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter switched from Fi to US Mobile and said Verizon plus an AT&T SIM virtually eliminated their dead zones.",
+  "evidence_sources": [
+    {
+      "author": "benmorris",
+      "comment_id": "50880373",
+      "comment_url": "https://news.ycombinator.com/item?id=50880373",
+      "context": "first_hand_use",
+      "excerpt": "I used Fi for years and recently switched to US Mobile for this feature. I have Verizon primary and ATT as a second sim. Modern android and ios fully support running two sims at once pushing data to the other if you have no service. I essentially never experience dead zones anymore, it's amazing.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50879762",
+  "id": "2026-12-14:us-mobile-multi-network:50879762",
+  "is_repeat": false,
+  "issue_id": "2026-12-14",
+  "item_id": "us-mobile-multi-network",
+  "rank": 7,
+  "seen_at": "2026-12-14T05:17:17+01:00",
+  "source_story_id": "50879762",
+  "source_story_title": "Google Fi adds Verizon as a second 5G network"
+}

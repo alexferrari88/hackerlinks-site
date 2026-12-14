@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter experimenting with ESP32 boards praised the project\u2019s direction despite the hardware\u2019s tight memory limits.",
+  "evidence_sources": [
+    {
+      "author": "layoric",
+      "comment_id": "50870974",
+      "comment_url": "https://news.ycombinator.com/item?id=50870974",
+      "excerpt": "I've recently been picking up ESP32 boards to play with and diving into how far you can push them. Even with pretty extreme memory limits, you can get these things to do a lot, so love the direction of this project.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50870327",
+  "id": "2026-12-14:bmds-bare-metal-do-stuff:50870327",
+  "is_repeat": false,
+  "issue_id": "2026-12-14",
+  "item_id": "bmds-bare-metal-do-stuff",
+  "rank": 4,
+  "seen_at": "2026-12-14T05:17:17+01:00",
+  "source_story_id": "50870327",
+  "source_story_title": "BMDS \u2013 Bare Metal Do Stuff"
+}

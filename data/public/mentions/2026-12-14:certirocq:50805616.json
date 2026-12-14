@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter welcomed CertiRocq as the sort of project that could help scale verified software into a common foundation.",
+  "evidence_sources": [
+    {
+      "author": "newAccount2025",
+      "comment_id": "50875229",
+      "comment_url": "https://news.ycombinator.com/item?id=50875229",
+      "excerpt": "This is great to see. Ultimately I think this kind of stuff is where we should be heading if we want to scale up a truly verified code base to be a common foundation for everything else.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50805616",
+  "id": "2026-12-14:certirocq:50805616",
+  "is_repeat": false,
+  "issue_id": "2026-12-14",
+  "item_id": "certirocq",
+  "rank": 2,
+  "seen_at": "2026-12-14T05:17:17+01:00",
+  "source_story_id": "50805616",
+  "source_story_title": "The CertiRocq Verified Compiler"
+}

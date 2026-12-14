@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter recommended the book in a discussion of fantasy with female protagonists and noted that it can get emotionally tough.",
+  "evidence_sources": [
+    {
+      "author": "Steuard",
+      "comment_id": "50878845",
+      "comment_url": "https://news.ycombinator.com/item?id=50878845",
+      "context": "first_hand_use",
+      "excerpt": "For a great option that's much more recent, you might also check out \"A Wizard's Guide to Defensive Baking\" by T. Kingfisher. It's maybe a bit more emotionally tough at times, but I love it.",
+      "kind": "recommendation",
+      "parent_comment_id": "50874087"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50870982",
+  "id": "2026-12-14:a-wizards-guide-to-defensive-baking:50870982",
+  "is_repeat": false,
+  "issue_id": "2026-12-14",
+  "item_id": "a-wizards-guide-to-defensive-baking",
+  "rank": 10,
+  "seen_at": "2026-12-14T05:17:17+01:00",
+  "source_story_id": "50870982",
+  "source_story_title": "Why JRR Tolkien never goes out of date"
+}

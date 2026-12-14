@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-14T05:17:17+01:00",
+  "id": "certirocq",
+  "last_seen_at": "2026-12-14T05:17:17+01:00",
+  "latest_mention_id": "2026-12-14:certirocq:50805616",
+  "mention_ids": [
+    "2026-12-14:certirocq:50805616"
+  ],
+  "name": "CertiRocq",
+  "slug": "certirocq",
+  "summary": "A compiler that turns Rocq programs into C with a machine-checked correctness proof.",
+  "thing_url": "https://certicoq.org/",
+  "times_seen": 1,
+  "why_included": "It shows a concrete path from a proof-assistant program to executable code."
+}
