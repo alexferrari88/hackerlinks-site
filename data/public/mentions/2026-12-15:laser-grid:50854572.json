@@ -1,0 +1,32 @@
+{
+  "evidence": "One player called it super fun; another found it easy, good-looking, and addictive.",
+  "evidence_sources": [
+    {
+      "author": "natsu529",
+      "comment_id": "50886201",
+      "comment_url": "https://news.ycombinator.com/item?id=50886201",
+      "context": "first_hand_use",
+      "excerpt": "I played this game, It's super fun! thanks!",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "misiek08",
+      "comment_id": "50886759",
+      "comment_url": "https://news.ycombinator.com/item?id=50886759",
+      "context": "first_hand_use",
+      "excerpt": "Give me back my hour! It\u2019s easy, very good looking and incredibly addictive.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50854572",
+  "id": "2026-12-15:laser-grid:50854572",
+  "is_repeat": false,
+  "issue_id": "2026-12-15",
+  "item_id": "laser-grid",
+  "rank": 7,
+  "seen_at": "2026-12-15T05:16:58+01:00",
+  "source_story_id": "50854572",
+  "source_story_title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals"
+}

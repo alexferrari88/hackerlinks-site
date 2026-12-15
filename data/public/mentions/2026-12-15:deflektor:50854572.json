@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter recalled Deflektor as one of their favorite Commodore 64 games growing up.",
+  "evidence_sources": [
+    {
+      "author": "atombender",
+      "comment_id": "50897460",
+      "comment_url": "https://news.ycombinator.com/item?id=50897460",
+      "context": "first_hand_use",
+      "excerpt": "Deflektor was actually one of my favourite games on the C64 growing up in the 80s.",
+      "kind": "recommendation",
+      "parent_comment_id": "50892963"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50854572",
+  "id": "2026-12-15:deflektor:50854572",
+  "is_repeat": false,
+  "issue_id": "2026-12-15",
+  "item_id": "deflektor",
+  "rank": 8,
+  "seen_at": "2026-12-15T05:16:58+01:00",
+  "source_story_id": "50854572",
+  "source_story_title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals"
+}

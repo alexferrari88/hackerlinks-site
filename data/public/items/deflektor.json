@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-15T05:16:58+01:00",
+  "id": "deflektor",
+  "last_seen_at": "2026-12-15T05:16:58+01:00",
+  "latest_mention_id": "2026-12-15:deflektor:50854572",
+  "mention_ids": [
+    "2026-12-15:deflektor:50854572"
+  ],
+  "name": "Deflektor",
+  "slug": "deflektor",
+  "summary": "1987 arcade puzzler about rotating mirrors to guide a laser beam.",
+  "thing_url": "https://www.computinghistory.org.uk/det/51598/Deflektor",
+  "times_seen": 1,
+  "why_included": "The discussion turned up a fondly remembered 8-bit take on laser puzzles."
+}

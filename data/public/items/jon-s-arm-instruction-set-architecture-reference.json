@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-15T05:16:58+01:00",
+  "id": "jon-s-arm-instruction-set-architecture-reference",
+  "last_seen_at": "2026-12-15T05:16:58+01:00",
+  "latest_mention_id": "2026-12-15:jon-s-arm-instruction-set-architecture-reference:50894458",
+  "mention_ids": [
+    "2026-12-15:jon-s-arm-instruction-set-architecture-reference:50894458"
+  ],
+  "name": "Jon's Arm Instruction Set Architecture Reference",
+  "slug": "jon-s-arm-instruction-set-architecture-reference",
+  "summary": "Searchable reference for Armv8-A and Armv9-A instructions and system registers.",
+  "thing_url": "https://arm.jonpalmisc.com/",
+  "times_seen": 1,
+  "why_included": "The site gives low-level developers a direct way to look up instructions and registers."
+}

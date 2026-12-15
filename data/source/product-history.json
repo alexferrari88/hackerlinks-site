@@ -4769,8 +4769,8 @@
     {
       "name": "Handy",
       "first_reported_at": "2026-07-13T21:04:47Z",
-      "last_reported_at": "2026-07-13T21:04:47Z",
-      "times_reported": 1
+      "last_reported_at": "2026-12-15T05:16:58+01:00",
+      "times_reported": 2
     },
     {
       "name": "Harness Training",
@@ -14238,6 +14238,60 @@
       "name": "A Wizard’s Guide to Defensive Baking",
       "first_reported_at": "2026-12-14T05:17:17+01:00",
       "last_reported_at": "2026-12-14T05:17:17+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Peach",
+      "first_reported_at": "2026-12-15T05:16:58+01:00",
+      "last_reported_at": "2026-12-15T05:16:58+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Goose",
+      "first_reported_at": "2026-12-15T05:16:58+01:00",
+      "last_reported_at": "2026-12-15T05:16:58+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Jon's Arm Instruction Set Architecture Reference",
+      "first_reported_at": "2026-12-15T05:16:58+01:00",
+      "last_reported_at": "2026-12-15T05:16:58+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Mooltipass",
+      "first_reported_at": "2026-12-15T05:16:58+01:00",
+      "last_reported_at": "2026-12-15T05:16:58+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Protect domains that do not send email",
+      "first_reported_at": "2026-12-15T05:16:58+01:00",
+      "last_reported_at": "2026-12-15T05:16:58+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Laser Grid",
+      "first_reported_at": "2026-12-15T05:16:58+01:00",
+      "last_reported_at": "2026-12-15T05:16:58+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Deflektor",
+      "first_reported_at": "2026-12-15T05:16:58+01:00",
+      "last_reported_at": "2026-12-15T05:16:58+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "first_reported_at": "2026-12-15T05:16:58+01:00",
+      "last_reported_at": "2026-12-15T05:16:58+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Serial Diners Official Rules",
+      "first_reported_at": "2026-12-15T05:16:58+01:00",
+      "last_reported_at": "2026-12-15T05:16:58+01:00",
       "times_reported": 1
     }
   ]

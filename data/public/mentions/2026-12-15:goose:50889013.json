@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter said they use Goose and are happy with it.",
+  "evidence_sources": [
+    {
+      "author": "neya",
+      "comment_id": "50896890",
+      "comment_url": "https://news.ycombinator.com/item?id=50896890",
+      "context": "first_hand_use",
+      "excerpt": "I use Goose which is open source and by linux folks and I'm really happy with it.",
+      "kind": "recommendation",
+      "parent_comment_id": "50891589"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50889013",
+  "id": "2026-12-15:goose:50889013",
+  "is_repeat": false,
+  "issue_id": "2026-12-15",
+  "item_id": "goose",
+  "rank": 2,
+  "seen_at": "2026-12-15T05:16:58+01:00",
+  "source_story_id": "50889013",
+  "source_story_title": "DeepSeek-v4.1-Flash-1214"
+}

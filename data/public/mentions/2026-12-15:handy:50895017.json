@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter who dictates rough prompts with their own app suggested Handy for readers who want to try the workflow.",
+  "evidence_sources": [
+    {
+      "author": "properbrew",
+      "comment_id": "50899119",
+      "comment_url": "https://news.ycombinator.com/item?id=50899119",
+      "excerpt": "I use my own custom app but try Handy if you're curious",
+      "kind": "recommendation",
+      "parent_comment_id": "50898174"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50895017",
+  "id": "2026-12-15:handy:50895017",
+  "is_repeat": true,
+  "issue_id": "2026-12-15",
+  "item_id": "handy",
+  "rank": 3,
+  "seen_at": "2026-12-15T05:16:58+01:00",
+  "source_story_id": "50895017",
+  "source_story_title": "Skydive"
+}

@@ -1,0 +1,22 @@
+{
+  "evidence": "A developer running multiple Claude Code sessions said emulator contention was a recurring problem and called Peach extremely useful-looking.",
+  "evidence_sources": [
+    {
+      "author": "radlad",
+      "comment_id": "50900802",
+      "comment_url": "https://news.ycombinator.com/item?id=50900802",
+      "excerpt": "I've been using multiple Claude Code sessions for app development and emulator resource contention is a frequent thorn in my side. This projects looks extremely useful.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50894740",
+  "id": "2026-12-15:peach:50894740",
+  "is_repeat": false,
+  "issue_id": "2026-12-15",
+  "item_id": "peach",
+  "rank": 1,
+  "seen_at": "2026-12-15T05:16:58+01:00",
+  "source_story_id": "50894740",
+  "source_story_title": "Simulating iOS and Android"
+}

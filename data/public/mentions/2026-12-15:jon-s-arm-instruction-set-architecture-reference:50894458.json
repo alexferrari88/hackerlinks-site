@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter singled out the site's usefulness for people working close to the hardware on Arm64.",
+  "evidence_sources": [
+    {
+      "author": "fennec-posix",
+      "comment_id": "50897564",
+      "comment_url": "https://news.ycombinator.com/item?id=50897564",
+      "excerpt": "this is a very useful resource if you're working with the chips at a low level.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50894458",
+  "id": "2026-12-15:jon-s-arm-instruction-set-architecture-reference:50894458",
+  "is_repeat": false,
+  "issue_id": "2026-12-15",
+  "item_id": "jon-s-arm-instruction-set-architecture-reference",
+  "rank": 4,
+  "seen_at": "2026-12-15T05:16:58+01:00",
+  "source_story_id": "50894458",
+  "source_story_title": "Permission received from Arm to keep running this site"
+}

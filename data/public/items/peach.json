@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-15T05:16:58+01:00",
+  "id": "peach",
+  "last_seen_at": "2026-12-15T05:16:58+01:00",
+  "latest_mention_id": "2026-12-15:peach:50894740",
+  "mention_ids": [
+    "2026-12-15:peach:50894740"
+  ],
+  "name": "Peach",
+  "slug": "peach",
+  "summary": "Clean-room iOS and Android simulator that runs mobile apps built from source.",
+  "thing_url": "https://peachsim.com/",
+  "times_seen": 1,
+  "why_included": "It tackles a practical bottleneck: several development sessions competing for emulator resources."
+}

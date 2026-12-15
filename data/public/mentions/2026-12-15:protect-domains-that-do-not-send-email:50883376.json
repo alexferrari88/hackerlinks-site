@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended the GOV.UK guidance and highlighted strict DMARC, empty DKIM keys, and null MX alongside SPF.",
+  "evidence_sources": [
+    {
+      "author": "matthews3",
+      "comment_id": "50887141",
+      "comment_url": "https://news.ycombinator.com/item?id=50887141",
+      "excerpt": "There's some good tips on gov.uk for domains that don't send email: https://www.gov.uk/guidance/protect-domains-that-dont-send-e... In addition to the SPF record, they suggest adding a strict DMARC policy, a wildcard to serve empty DKIM keys, and adding a null MX record",
+      "kind": "recommendation",
+      "parent_comment_id": "50885740"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50883376",
+  "id": "2026-12-15:protect-domains-that-do-not-send-email:50883376",
+  "is_repeat": false,
+  "issue_id": "2026-12-15",
+  "item_id": "protect-domains-that-do-not-send-email",
+  "rank": 6,
+  "seen_at": "2026-12-15T05:16:58+01:00",
+  "source_story_id": "50883376",
+  "source_story_title": "Be sure to clean up your SPF records when moving hosts"
+}

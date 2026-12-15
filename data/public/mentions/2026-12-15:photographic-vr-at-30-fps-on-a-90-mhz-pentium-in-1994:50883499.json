@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter clarified that it was interactive panoramic viewing rather than modern headset VR and praised its historical interest.",
+  "evidence_sources": [
+    {
+      "author": "rob74",
+      "comment_id": "50886649",
+      "comment_url": "https://news.ycombinator.com/item?id=50886649",
+      "excerpt": "not the meaning of VR more prevalent today where you use a headset to see a 3D image of your virtual environment. But still impressive and interesting from a historical perspective!",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50883499",
+  "id": "2026-12-15:photographic-vr-at-30-fps-on-a-90-mhz-pentium-in-1994:50883499",
+  "is_repeat": false,
+  "issue_id": "2026-12-15",
+  "item_id": "photographic-vr-at-30-fps-on-a-90-mhz-pentium-in-1994",
+  "rank": 9,
+  "seen_at": "2026-12-15T05:16:58+01:00",
+  "source_story_id": "50883499",
+  "source_story_title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994"
+}

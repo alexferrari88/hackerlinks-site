@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter bought an early Mooltipass and said they really liked it.",
+  "evidence_sources": [
+    {
+      "author": "mapontosevenths",
+      "comment_id": "50900729",
+      "comment_url": "https://news.ycombinator.com/item?id=50900729",
+      "context": "first_hand_use",
+      "excerpt": "I bought a mooltipass[0] years back. Really dug it.",
+      "kind": "recommendation",
+      "parent_comment_id": "50898669"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50895210",
+  "id": "2026-12-15:mooltipass:50895210",
+  "is_repeat": false,
+  "issue_id": "2026-12-15",
+  "item_id": "mooltipass",
+  "rank": 5,
+  "seen_at": "2026-12-15T05:16:58+01:00",
+  "source_story_id": "50895210",
+  "source_story_title": "I got hacked and now treat local security with more care"
+}

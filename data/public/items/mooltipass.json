@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-15T05:16:58+01:00",
+  "id": "mooltipass",
+  "last_seen_at": "2026-12-15T05:16:58+01:00",
+  "latest_mention_id": "2026-12-15:mooltipass:50895210",
+  "mention_ids": [
+    "2026-12-15:mooltipass:50895210"
+  ],
+  "name": "Mooltipass",
+  "slug": "mooltipass",
+  "summary": "Dedicated hardware password manager that stores credentials offline behind a smart card.",
+  "thing_url": "https://www.themooltipass.com/",
+  "times_seen": 1,
+  "why_included": "An early buyer vouched for a tangible alternative to software-only password managers."
+}

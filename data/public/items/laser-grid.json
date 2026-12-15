@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-15T05:16:58+01:00",
+  "id": "laser-grid",
+  "last_seen_at": "2026-12-15T05:16:58+01:00",
+  "latest_mention_id": "2026-12-15:laser-grid:50854572",
+  "mention_ids": [
+    "2026-12-15:laser-grid:50854572"
+  ],
+  "name": "Laser Grid",
+  "slug": "laser-grid",
+  "summary": "Free browser puzzle game about routing laser beams through mirrors and portals.",
+  "thing_url": "https://lasergrid.app/",
+  "times_seen": 1,
+  "why_included": "Players independently praised the puzzles, and it's easy to try in a browser."
+}

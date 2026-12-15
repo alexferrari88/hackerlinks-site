@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-15T05:16:58+01:00",
+  "id": "goose",
+  "last_seen_at": "2026-12-15T05:16:58+01:00",
+  "latest_mention_id": "2026-12-15:goose:50889013",
+  "mention_ids": [
+    "2026-12-15:goose:50889013"
+  ],
+  "name": "Goose",
+  "slug": "goose",
+  "summary": "Open-source coding agent you can pair with your choice of model provider.",
+  "thing_url": "https://github.com/aaif-goose/goose",
+  "times_seen": 1,
+  "why_included": "A commenter vouched for Goose as their practical alternative to Claude Code."
+}

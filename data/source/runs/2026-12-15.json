@@ -1,0 +1,83 @@
+{
+  "version": 2,
+  "run_date": "2026-12-15",
+  "generated_at": "2026-12-15T05:16:58+01:00",
+  "summary": "Ten HN recommendations, from mobile simulators and offline dictation to laser puzzles and an alphabetical dining club.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "10 items surfaced | 30/30 stories from HN’s past front page processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-15.json", "sha256": "ce28b3df1a82ab35f5fa582379a7ea8ebbf545d055dea56a661c3af25bc1a30c", "bytes": 3992309, "crawl_complete": true, "story_count": 30, "comment_count": 6661, "fetched_item_count": 6691, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "Peach", "category": "Dev Tools & Workflows", "thing_url": "https://peachsim.com/", "hn_url": "https://news.ycombinator.com/item?id=50894740", "source_story_title": "Simulating iOS and Android",
+      "summary": "Clean-room iOS and Android simulator that runs mobile apps built from source.",
+      "why_included": "It tackles a practical bottleneck: several development sessions competing for emulator resources.",
+      "evidence": "A developer running multiple Claude Code sessions said emulator contention was a recurring problem and called Peach extremely useful-looking.",
+      "evidence_sources": [{"comment_id":"50900802","comment_url":"https://news.ycombinator.com/item?id=50900802","author":"radlad","excerpt":"I've been using multiple Claude Code sessions for app development and emulator resource contention is a frequent thorn in my side. This projects looks extremely useful.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Goose", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/aaif-goose/goose", "hn_url": "https://news.ycombinator.com/item?id=50889013", "source_story_title": "DeepSeek-v4.1-Flash-1214",
+      "summary": "Open-source coding agent you can pair with your choice of model provider.",
+      "why_included": "A commenter vouched for Goose as their practical alternative to Claude Code.",
+      "evidence": "A commenter said they use Goose and are happy with it.",
+      "evidence_sources": [{"comment_id":"50896890","comment_url":"https://news.ycombinator.com/item?id=50896890","author":"neya","excerpt":"I use Goose which is open source and by linux folks and I'm really happy with it.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50891589"}]
+    },
+    {
+      "name": "Handy", "category": "Dev Tools & Workflows", "thing_url": "https://handy.computer/", "hn_url": "https://news.ycombinator.com/item?id=50895017", "source_story_title": "Skydive",
+      "summary": "Open-source offline dictation app for speaking into any text field.",
+      "why_included": "It's a low-friction way to try speaking rough prompts before committing to a voice-first workflow.",
+      "evidence": "A commenter who dictates rough prompts with their own app suggested Handy for readers who want to try the workflow.",
+      "evidence_sources": [{"comment_id":"50899119","comment_url":"https://news.ycombinator.com/item?id=50899119","author":"properbrew","excerpt":"I use my own custom app but try Handy if you're curious","kind":"recommendation","parent_comment_id":"50898174"}]
+    },
+    {
+      "name": "Jon's Arm Instruction Set Architecture Reference", "category": "Dev Tools & Workflows", "thing_url": "https://arm.jonpalmisc.com/", "hn_url": "https://news.ycombinator.com/item?id=50894458", "source_story_title": "Permission received from Arm to keep running this site",
+      "summary": "Searchable reference for Armv8-A and Armv9-A instructions and system registers.",
+      "why_included": "The site gives low-level developers a direct way to look up instructions and registers.",
+      "evidence": "A commenter singled out the site's usefulness for people working close to the hardware on Arm64.",
+      "evidence_sources": [{"comment_id":"50897564","comment_url":"https://news.ycombinator.com/item?id=50897564","author":"fennec-posix","excerpt":"this is a very useful resource if you're working with the chips at a low level.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Mooltipass", "category": "Privacy & Networking", "thing_url": "https://www.themooltipass.com/", "hn_url": "https://news.ycombinator.com/item?id=50895210", "source_story_title": "I got hacked and now treat local security with more care",
+      "summary": "Dedicated hardware password manager that stores credentials offline behind a smart card.",
+      "why_included": "An early buyer vouched for a tangible alternative to software-only password managers.",
+      "evidence": "A commenter bought an early Mooltipass and said they really liked it.",
+      "evidence_sources": [{"comment_id":"50900729","comment_url":"https://news.ycombinator.com/item?id=50900729","author":"mapontosevenths","excerpt":"I bought a mooltipass[0] years back. Really dug it.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50898669"}]
+    },
+    {
+      "name": "Protect domains that do not send email", "category": "Privacy & Networking", "thing_url": "https://www.gov.uk/guidance/protect-domains-that-dont-send-email", "hn_url": "https://news.ycombinator.com/item?id=50883376", "source_story_title": "Be sure to clean up your SPF records when moving hosts",
+      "summary": "UK government DNS checklist to prevent email spoofing on domains that never send mail.",
+      "why_included": "It's an actionable checklist for parked or retired domains, not just a reminder to clean up SPF.",
+      "evidence": "A commenter recommended the GOV.UK guidance and highlighted strict DMARC, empty DKIM keys, and null MX alongside SPF.",
+      "evidence_sources": [{"comment_id":"50887141","comment_url":"https://news.ycombinator.com/item?id=50887141","author":"matthews3","excerpt":"There's some good tips on gov.uk for domains that don't send email: https://www.gov.uk/guidance/protect-domains-that-dont-send-e... In addition to the SPF record, they suggest adding a strict DMARC policy, a wildcard to serve empty DKIM keys, and adding a null MX record","kind":"recommendation","parent_comment_id":"50885740"}]
+    },
+    {
+      "name": "Laser Grid", "category": "Games", "thing_url": "https://lasergrid.app/", "hn_url": "https://news.ycombinator.com/item?id=50854572", "source_story_title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "summary": "Free browser puzzle game about routing laser beams through mirrors and portals.",
+      "why_included": "Players independently praised the puzzles, and it's easy to try in a browser.",
+      "evidence": "One player called it super fun; another found it easy, good-looking, and addictive.",
+      "evidence_sources": [{"comment_id":"50886201","comment_url":"https://news.ycombinator.com/item?id=50886201","author":"natsu529","excerpt":"I played this game, It's super fun! thanks!","kind":"recommendation","context":"first_hand_use","parent_comment_id":null},{"comment_id":"50886759","comment_url":"https://news.ycombinator.com/item?id=50886759","author":"misiek08","excerpt":"Give me back my hour! It’s easy, very good looking and incredibly addictive.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Deflektor", "category": "Games", "thing_url": "https://www.computinghistory.org.uk/det/51598/Deflektor", "hn_url": "https://news.ycombinator.com/item?id=50854572", "source_story_title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "summary": "1987 arcade puzzler about rotating mirrors to guide a laser beam.",
+      "why_included": "The discussion turned up a fondly remembered 8-bit take on laser puzzles.",
+      "evidence": "A commenter recalled Deflektor as one of their favorite Commodore 64 games growing up.",
+      "evidence_sources": [{"comment_id":"50897460","comment_url":"https://news.ycombinator.com/item?id=50897460","author":"atombender","excerpt":"Deflektor was actually one of my favourite games on the C64 growing up in the 80s.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50892963"}]
+    },
+    {
+      "name": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994", "category": "Watch & Learn", "thing_url": "https://colo.to/vtv.html", "hn_url": "https://news.ycombinator.com/item?id=50883499", "source_story_title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "summary": "Firsthand account of making interactive panoramic video run smoothly on a 1994 Pentium.",
+      "why_included": "It's a concrete piece of computing history about getting more out of limited hardware.",
+      "evidence": "A commenter clarified that it was interactive panoramic viewing rather than modern headset VR and praised its historical interest.",
+      "evidence_sources": [{"comment_id":"50886649","comment_url":"https://news.ycombinator.com/item?id=50886649","author":"rob74","excerpt":"not the meaning of VR more prevalent today where you use a headset to see a 3D image of your virtual environment. But still impressive and interesting from a historical perspective!","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Serial Diners Official Rules", "category": "Watch & Learn", "thing_url": "https://probability.ca/diners/rules.html", "hn_url": "https://news.ycombinator.com/item?id=50868782", "source_story_title": "Serial Diners Official Rules",
+      "summary": "Rulebook for a Toronto dinner club eating its way through the Yellow Pages alphabetically.",
+      "why_included": "It's a charming blueprint for turning a restaurant directory into a standing social event.",
+      "evidence": "A commenter loved the idea but doubted it would work in Amsterdam without reservations.",
+      "evidence_sources": [{"comment_id":"50899461","comment_url":"https://news.ycombinator.com/item?id=50899461","author":"ricardobeat","excerpt":"I love this. Absolutely impossible in Amsterdam as even getting a table for two without a reservation is a gamble.","kind":"recommendation","parent_comment_id":null}]
+    }
+  ]
+}
