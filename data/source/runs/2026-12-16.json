@@ -1,0 +1,76 @@
+{
+  "version": 2,
+  "run_date": "2026-12-16",
+  "generated_at": "2026-12-16T05:17:53+01:00",
+  "summary": "Nine HN recommendations, from gaming handhelds and garbage collectors to deliberate practice and a classic sea poem.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "9 items surfaced | 30/30 stories from HN’s past front page processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-16.json", "sha256": "f1a2e92dfd823d282df5befba44436301c800f2a5c5688d3f329c38c203619a4", "bytes": 3041937, "crawl_complete": true, "story_count": 30, "comment_count": 4968, "fetched_item_count": 4998, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "MMTk", "category": "Dev Tools & Workflows", "thing_url": "https://www.mmtk.io/", "hn_url": "https://news.ycombinator.com/item?id=50906148", "source_story_title": "ZRuby: A Ruby Implementation in Zig",
+      "summary": "Reusable garbage-collection toolkit for language runtimes; ZRuby’s author reports a good integration experience.",
+      "why_included": "The ZRuby author shares both practical integration feedback and a concrete testing limitation.",
+      "evidence": "Asked about MMTk, ZRuby’s author reported a good experience with a C shim but recommended a separate debug collector to force object moves in tests.",
+      "evidence_sources": [{"comment_id":"50909387","comment_url":"https://news.ycombinator.com/item?id=50909387","author":"tenderlove","excerpt":"Great so far. You have to write a C shim for it, but it's not a big deal. I highly recommend implementing a debug GC too though since you can't force MMTk to move objects.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50908966"}]
+    },
+    {
+      "name": "Lean 4", "category": "Dev Tools & Workflows", "thing_url": "https://lean-lang.org/", "hn_url": "https://news.ycombinator.com/item?id=50899093", "source_story_title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "summary": "Programming language and proof assistant that checks formal mathematical arguments step by step.",
+      "why_included": "The thread gives a concrete example of why machine-checkable proofs matter.",
+      "evidence": "A commenter singled out the confidence they put in a machine-checked Lean proof.",
+      "evidence_sources": [{"comment_id":"50905141","comment_url":"https://news.ycombinator.com/item?id=50905141","author":"floriankessler","excerpt":"Really neat - a machine-checked Lean proof is as close to certainty as a proof gets.","kind":"recommendation","parent_comment_id":"50899709"}]
+    },
+    {
+      "name": "Technical Review at Oxide", "category": "Dev Tools & Workflows", "thing_url": "https://rfd.shared.oxide.computer/rfd/0801", "hn_url": "https://news.ycombinator.com/item?id=50905666", "source_story_title": "Go Contributions in the LLM Era",
+      "summary": "Oxide’s engineering memo on what technical review should accomplish and how to do it.",
+      "why_included": "It offers a concrete review policy to compare with the Go project’s contribution guidance.",
+      "evidence": "A commenter called the Oxide memo timely alongside Go’s piece on contributions.",
+      "evidence_sources": [{"comment_id":"50911657","comment_url":"https://news.ycombinator.com/item?id=50911657","author":"discreteevent","excerpt":"For the classes of software listed this is a timely article and so is the one that was linked here earlier [1] from Oxide.","kind":"recommendation","parent_comment_id":"50908193"}]
+    },
+    {
+      "name": "ROCKNIX", "category": "Games & Systems", "thing_url": "https://rocknix.org/", "hn_url": "https://news.ycombinator.com/item?id=50872804", "source_story_title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+      "summary": "Linux for gaming handhelds; one Snapdragon owner reports smooth Steam play through Proton and FEX.",
+      "why_included": "A firsthand report names the chip and the compatibility stack rather than just praising Linux on Arm.",
+      "evidence": "A commenter running ROCKNIX on several handhelds said nearly every Steam game they owned ran smoothly on their SM8750 device with Proton and FEX.",
+      "evidence_sources": [{"comment_id":"50902901","comment_url":"https://news.ycombinator.com/item?id=50902901","author":"Hackbraten","excerpt":"I use Rocknix myself on several handhelds powered by SM8250 and SM8750s. On the SM8750 unit, almost every Steam game I own runs pretty much flawlessly, and that’s with both Proton and FEX piled on top of each other.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50902095"}]
+    },
+    {
+      "name": "Haiku OS", "category": "Games & Systems", "thing_url": "https://www.haiku-os.org/", "hn_url": "https://news.ycombinator.com/item?id=50899849", "source_story_title": "Haiku Activity and Contract Report, November 2026",
+      "summary": "BeOS-inspired desktop operating system praised for usable web browsing on an old ThinkPad.",
+      "why_included": "The endorsement comes from a user with a specific old laptop, not just nostalgia for BeOS.",
+      "evidence": "A ThinkPad R61i owner called Haiku their preferred OS and said it gave them their most usable modern web experience on that laptop.",
+      "evidence_sources": [{"comment_id":"50905819","comment_url":"https://news.ycombinator.com/item?id=50905819","author":"officeplant","excerpt":"Big thanks as always to the HaikuOS devs, it's my preferred OS for my Thinkpad R61i. Everything works just fine and it's the most usable modern web experience I've had thus far with this laptop.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "sunnypilot", "category": "Apps & Side Projects", "thing_url": "https://github.com/sunnypilot/sunnypilot", "hn_url": "https://news.ycombinator.com/item?id=50909348", "source_story_title": "OpenPilot 1.0",
+      "summary": "Openpilot fork praised for freeway steering assistance, not autonomous driving.",
+      "why_included": "A user’s favorable freeway experience comes with a clear limit on what the system does well.",
+      "evidence": "A commenter using sunnypilot on comma hardware praised its freeway steering but found its experimental speed control choppy.",
+      "evidence_sources": [{"comment_id":"50912175","comment_url":"https://news.ycombinator.com/item?id=50912175","author":"thomastay","excerpt":"i've been using comma this year through sunnypilot, it's been great for freeway driving It's no FSD, so it won't drive for you, it only steers. E2E longitudinal is there but it's pretty choppy and might be experimental forever.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Enable Banking", "category": "Apps & Side Projects", "thing_url": "https://enablebanking.com/accounts-api/", "hn_url": "https://news.ycombinator.com/item?id=50899739", "source_story_title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "summary": "Open banking API for pulling balances and transactions from multiple bank accounts.",
+      "why_included": "It has a straightforward use case: pulling transactions from multiple banks into one analysis workflow.",
+      "evidence": "A commenter said Enable Banking worked acceptably for connecting several accounts and exporting transactions to CSV for analysis.",
+      "evidence_sources": [{"comment_id":"50903061","comment_url":"https://news.ycombinator.com/item?id=50903061","author":"pprotas","excerpt":"I use \"Enable Banking\" to connect multiple bank accounts and export transactions into a csv format for analysis, it works decently OK.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50902794"}]
+    },
+    {
+      "name": "Advice on Upskilling", "category": "Watch & Learn", "thing_url": "https://www.justinmath.com/books#advice-on-upskilling", "hn_url": "https://news.ycombinator.com/item?id=50906074", "source_story_title": "Ask HN: How do I stop getting dumber",
+      "summary": "Justin Skycak’s free book on building skills through deliberate practice and consistent habits.",
+      "why_included": "It gives readers a concrete place to start when passive AI-assisted reading isn’t sticking.",
+      "evidence": "A commenter recommended the book after describing how self-testing and putting lessons in their own words helps learning stick.",
+      "evidence_sources": [{"comment_id":"50908223","comment_url":"https://news.ycombinator.com/item?id=50908223","author":"freefaler","excerpt":"If I don't test myself, reproduce/rephrase what I learned, then I don't see lasting benefits, it's just an easy way to lie to myself that \"I'm learning\" There is a great book by Justin Skycak who runs an online math school on how to learn. Check \"Advice on upskilling\" book here:","kind":"recommendation","parent_comment_id":"50906511"}]
+    },
+    {
+      "name": "The Rime of the Ancient Mariner", "category": "Watch & Learn", "thing_url": "https://rpo.library.utoronto.ca/content/rime-ancient-mariner-text-1834", "hn_url": "https://news.ycombinator.com/item?id=50870037", "source_story_title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "summary": "Coleridge’s sea poem about a sailor whose luck turns after he shoots an albatross.",
+      "why_included": "A discussion of a real albatross led to a direct reading recommendation for the poem.",
+      "evidence": "A commenter recommended reading Coleridge’s poem despite its length.",
+      "evidence_sources": [{"comment_id":"50910924","comment_url":"https://news.ycombinator.com/item?id=50910924","author":"wl_33","excerpt":"However, it also has literary connotations with bad luck, or at least it becomes bad luck to the Ancient Mariner in the poem by Samuel Taylor Coleridge. If you've never read it - long but really good and worth reading.","kind":"recommendation","parent_comment_id":null}]
+    }
+  ]
+}

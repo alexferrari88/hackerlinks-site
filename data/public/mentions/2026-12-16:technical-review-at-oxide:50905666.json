@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter called the Oxide memo timely alongside Go\u2019s piece on contributions.",
+  "evidence_sources": [
+    {
+      "author": "discreteevent",
+      "comment_id": "50911657",
+      "comment_url": "https://news.ycombinator.com/item?id=50911657",
+      "excerpt": "For the classes of software listed this is a timely article and so is the one that was linked here earlier [1] from Oxide.",
+      "kind": "recommendation",
+      "parent_comment_id": "50908193"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50905666",
+  "id": "2026-12-16:technical-review-at-oxide:50905666",
+  "is_repeat": false,
+  "issue_id": "2026-12-16",
+  "item_id": "technical-review-at-oxide",
+  "rank": 3,
+  "seen_at": "2026-12-16T05:17:53+01:00",
+  "source_story_id": "50905666",
+  "source_story_title": "Go Contributions in the LLM Era"
+}

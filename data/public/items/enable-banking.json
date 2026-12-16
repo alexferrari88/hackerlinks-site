@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-16T05:17:53+01:00",
+  "id": "enable-banking",
+  "last_seen_at": "2026-12-16T05:17:53+01:00",
+  "latest_mention_id": "2026-12-16:enable-banking:50899739",
+  "mention_ids": [
+    "2026-12-16:enable-banking:50899739"
+  ],
+  "name": "Enable Banking",
+  "slug": "enable-banking",
+  "summary": "Open banking API for pulling balances and transactions from multiple bank accounts.",
+  "thing_url": "https://enablebanking.com/accounts-api/",
+  "times_seen": 1,
+  "why_included": "It has a straightforward use case: pulling transactions from multiple banks into one analysis workflow."
+}

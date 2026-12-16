@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter said Enable Banking worked acceptably for connecting several accounts and exporting transactions to CSV for analysis.",
+  "evidence_sources": [
+    {
+      "author": "pprotas",
+      "comment_id": "50903061",
+      "comment_url": "https://news.ycombinator.com/item?id=50903061",
+      "context": "first_hand_use",
+      "excerpt": "I use \"Enable Banking\" to connect multiple bank accounts and export transactions into a csv format for analysis, it works decently OK.",
+      "kind": "recommendation",
+      "parent_comment_id": "50902794"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50899739",
+  "id": "2026-12-16:enable-banking:50899739",
+  "is_repeat": false,
+  "issue_id": "2026-12-16",
+  "item_id": "enable-banking",
+  "rank": 7,
+  "seen_at": "2026-12-16T05:17:53+01:00",
+  "source_story_id": "50899739",
+  "source_story_title": "Brazil's Nubank will provide an MCP server for AI agents"
+}

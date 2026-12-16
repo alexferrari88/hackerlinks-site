@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter singled out the confidence they put in a machine-checked Lean proof.",
+  "evidence_sources": [
+    {
+      "author": "floriankessler",
+      "comment_id": "50905141",
+      "comment_url": "https://news.ycombinator.com/item?id=50905141",
+      "excerpt": "Really neat - a machine-checked Lean proof is as close to certainty as a proof gets.",
+      "kind": "recommendation",
+      "parent_comment_id": "50899709"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50899093",
+  "id": "2026-12-16:lean-4:50899093",
+  "is_repeat": true,
+  "issue_id": "2026-12-16",
+  "item_id": "lean-4",
+  "rank": 2,
+  "seen_at": "2026-12-16T05:17:53+01:00",
+  "source_story_id": "50899093",
+  "source_story_title": "Verification of the Alp\u00f6ge\u2013Anonymous\u2013Claude Lean Proofs"
+}

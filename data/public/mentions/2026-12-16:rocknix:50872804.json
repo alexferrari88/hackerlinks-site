@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter running ROCKNIX on several handhelds said nearly every Steam game they owned ran smoothly on their SM8750 device with Proton and FEX.",
+  "evidence_sources": [
+    {
+      "author": "Hackbraten",
+      "comment_id": "50902901",
+      "comment_url": "https://news.ycombinator.com/item?id=50902901",
+      "context": "first_hand_use",
+      "excerpt": "I use Rocknix myself on several handhelds powered by SM8250 and SM8750s. On the SM8750 unit, almost every Steam game I own runs pretty much flawlessly, and that\u2019s with both Proton and FEX piled on top of each other.",
+      "kind": "recommendation",
+      "parent_comment_id": "50902095"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50872804",
+  "id": "2026-12-16:rocknix:50872804",
+  "is_repeat": false,
+  "issue_id": "2026-12-16",
+  "item_id": "rocknix",
+  "rank": 4,
+  "seen_at": "2026-12-16T05:17:53+01:00",
+  "source_story_id": "50872804",
+  "source_story_title": "Qualcomm builds its next flagship phone chip like a laptop processor"
+}

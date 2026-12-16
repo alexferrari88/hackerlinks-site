@@ -1,15 +1,16 @@
 {
   "first_seen_at": "2026-05-18T21:15:39Z",
   "id": "haiku-os",
-  "last_seen_at": "2026-05-18T21:15:39Z",
-  "latest_mention_id": "2026-05-18:haiku-os:48183579",
+  "last_seen_at": "2026-12-16T05:17:53+01:00",
+  "latest_mention_id": "2026-12-16:haiku-os:50899849",
   "mention_ids": [
-    "2026-05-18:haiku-os:48183579"
+    "2026-05-18:haiku-os:48183579",
+    "2026-12-16:haiku-os:50899849"
   ],
   "name": "Haiku OS",
   "slug": "haiku-os",
-  "summary": "BeOS-inspired operating system now running on M1 Macs.",
+  "summary": "BeOS-inspired desktop operating system praised for usable web browsing on an old ThinkPad.",
   "thing_url": "https://www.haiku-os.org/",
-  "times_seen": 1,
-  "why_included": "Comments framed it as fast, surprisingly stable, and still fun to use on old hardware."
+  "times_seen": 2,
+  "why_included": "The endorsement comes from a user with a specific old laptop, not just nostalgia for BeOS."
 }

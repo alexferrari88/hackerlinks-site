@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter using sunnypilot on comma hardware praised its freeway steering but found its experimental speed control choppy.",
+  "evidence_sources": [
+    {
+      "author": "thomastay",
+      "comment_id": "50912175",
+      "comment_url": "https://news.ycombinator.com/item?id=50912175",
+      "context": "first_hand_use",
+      "excerpt": "i've been using comma this year through sunnypilot, it's been great for freeway driving It's no FSD, so it won't drive for you, it only steers. E2E longitudinal is there but it's pretty choppy and might be experimental forever.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50909348",
+  "id": "2026-12-16:sunnypilot:50909348",
+  "is_repeat": false,
+  "issue_id": "2026-12-16",
+  "item_id": "sunnypilot",
+  "rank": 6,
+  "seen_at": "2026-12-16T05:17:53+01:00",
+  "source_story_id": "50909348",
+  "source_story_title": "OpenPilot 1.0"
+}

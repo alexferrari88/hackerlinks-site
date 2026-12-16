@@ -1,0 +1,23 @@
+{
+  "evidence": "A ThinkPad R61i owner called Haiku their preferred OS and said it gave them their most usable modern web experience on that laptop.",
+  "evidence_sources": [
+    {
+      "author": "officeplant",
+      "comment_id": "50905819",
+      "comment_url": "https://news.ycombinator.com/item?id=50905819",
+      "context": "first_hand_use",
+      "excerpt": "Big thanks as always to the HaikuOS devs, it's my preferred OS for my Thinkpad R61i. Everything works just fine and it's the most usable modern web experience I've had thus far with this laptop.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50899849",
+  "id": "2026-12-16:haiku-os:50899849",
+  "is_repeat": true,
+  "issue_id": "2026-12-16",
+  "item_id": "haiku-os",
+  "rank": 5,
+  "seen_at": "2026-12-16T05:17:53+01:00",
+  "source_story_id": "50899849",
+  "source_story_title": "Haiku Activity and Contract Report, November 2026"
+}

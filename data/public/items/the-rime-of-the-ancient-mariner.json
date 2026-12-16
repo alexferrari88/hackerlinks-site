@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-16T05:17:53+01:00",
+  "id": "the-rime-of-the-ancient-mariner",
+  "last_seen_at": "2026-12-16T05:17:53+01:00",
+  "latest_mention_id": "2026-12-16:the-rime-of-the-ancient-mariner:50870037",
+  "mention_ids": [
+    "2026-12-16:the-rime-of-the-ancient-mariner:50870037"
+  ],
+  "name": "The Rime of the Ancient Mariner",
+  "slug": "the-rime-of-the-ancient-mariner",
+  "summary": "Coleridge\u2019s sea poem about a sailor whose luck turns after he shoots an albatross.",
+  "thing_url": "https://rpo.library.utoronto.ca/content/rime-ancient-mariner-text-1834",
+  "times_seen": 1,
+  "why_included": "A discussion of a real albatross led to a direct reading recommendation for the poem."
+}

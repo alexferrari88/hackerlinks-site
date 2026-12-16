@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-16T05:17:53+01:00",
+  "id": "sunnypilot",
+  "last_seen_at": "2026-12-16T05:17:53+01:00",
+  "latest_mention_id": "2026-12-16:sunnypilot:50909348",
+  "mention_ids": [
+    "2026-12-16:sunnypilot:50909348"
+  ],
+  "name": "sunnypilot",
+  "slug": "sunnypilot",
+  "summary": "Openpilot fork praised for freeway steering assistance, not autonomous driving.",
+  "thing_url": "https://github.com/sunnypilot/sunnypilot",
+  "times_seen": 1,
+  "why_included": "A user\u2019s favorable freeway experience comes with a clear limit on what the system does well."
+}

@@ -4739,8 +4739,8 @@
     {
       "name": "Haiku OS",
       "first_reported_at": "2026-05-18T21:15:39Z",
-      "last_reported_at": "2026-05-18T21:15:39Z",
-      "times_reported": 1
+      "last_reported_at": "2026-12-16T05:17:53+01:00",
+      "times_reported": 2
     },
     {
       "name": "Half-Life 2 in a Browser",
@@ -5687,8 +5687,8 @@
     {
       "name": "Lean 4",
       "first_reported_at": "2026-05-14T21:22:02Z",
-      "last_reported_at": "2026-05-14T21:22:02Z",
-      "times_reported": 1
+      "last_reported_at": "2026-12-16T05:17:53+01:00",
+      "times_reported": 2
     },
     {
       "name": "Leanstral 1.5",
@@ -14292,6 +14292,48 @@
       "name": "Serial Diners Official Rules",
       "first_reported_at": "2026-12-15T05:16:58+01:00",
       "last_reported_at": "2026-12-15T05:16:58+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "MMTk",
+      "first_reported_at": "2026-12-16T05:17:53+01:00",
+      "last_reported_at": "2026-12-16T05:17:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Technical Review at Oxide",
+      "first_reported_at": "2026-12-16T05:17:53+01:00",
+      "last_reported_at": "2026-12-16T05:17:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "ROCKNIX",
+      "first_reported_at": "2026-12-16T05:17:53+01:00",
+      "last_reported_at": "2026-12-16T05:17:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "sunnypilot",
+      "first_reported_at": "2026-12-16T05:17:53+01:00",
+      "last_reported_at": "2026-12-16T05:17:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Enable Banking",
+      "first_reported_at": "2026-12-16T05:17:53+01:00",
+      "last_reported_at": "2026-12-16T05:17:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Advice on Upskilling",
+      "first_reported_at": "2026-12-16T05:17:53+01:00",
+      "last_reported_at": "2026-12-16T05:17:53+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "The Rime of the Ancient Mariner",
+      "first_reported_at": "2026-12-16T05:17:53+01:00",
+      "last_reported_at": "2026-12-16T05:17:53+01:00",
       "times_reported": 1
     }
   ]

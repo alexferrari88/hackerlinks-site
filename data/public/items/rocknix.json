@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-16T05:17:53+01:00",
+  "id": "rocknix",
+  "last_seen_at": "2026-12-16T05:17:53+01:00",
+  "latest_mention_id": "2026-12-16:rocknix:50872804",
+  "mention_ids": [
+    "2026-12-16:rocknix:50872804"
+  ],
+  "name": "ROCKNIX",
+  "slug": "rocknix",
+  "summary": "Linux for gaming handhelds; one Snapdragon owner reports smooth Steam play through Proton and FEX.",
+  "thing_url": "https://rocknix.org/",
+  "times_seen": 1,
+  "why_included": "A firsthand report names the chip and the compatibility stack rather than just praising Linux on Arm."
+}

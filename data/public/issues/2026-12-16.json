@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T05:17:53+01:00",
+  "headline": "9 interesting things surfaced from HN on 2026-12-16",
+  "id": "2026-12-16",
+  "mention_ids": [
+    "2026-12-16:mmtk:50906148",
+    "2026-12-16:lean-4:50899093",
+    "2026-12-16:technical-review-at-oxide:50905666",
+    "2026-12-16:rocknix:50872804",
+    "2026-12-16:haiku-os:50899849",
+    "2026-12-16:sunnypilot:50909348",
+    "2026-12-16:enable-banking:50899739",
+    "2026-12-16:advice-on-upskilling:50906074",
+    "2026-12-16:the-rime-of-the-ancient-mariner:50870037"
+  ],
+  "summary": {
+    "items_surfaced": 9,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

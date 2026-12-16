@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-16T05:17:53+01:00",
+  "id": "technical-review-at-oxide",
+  "last_seen_at": "2026-12-16T05:17:53+01:00",
+  "latest_mention_id": "2026-12-16:technical-review-at-oxide:50905666",
+  "mention_ids": [
+    "2026-12-16:technical-review-at-oxide:50905666"
+  ],
+  "name": "Technical Review at Oxide",
+  "slug": "technical-review-at-oxide",
+  "summary": "Oxide\u2019s engineering memo on what technical review should accomplish and how to do it.",
+  "thing_url": "https://rfd.shared.oxide.computer/rfd/0801",
+  "times_seen": 1,
+  "why_included": "It offers a concrete review policy to compare with the Go project\u2019s contribution guidance."
+}

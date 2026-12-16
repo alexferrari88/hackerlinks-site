@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended the book after describing how self-testing and putting lessons in their own words helps learning stick.",
+  "evidence_sources": [
+    {
+      "author": "freefaler",
+      "comment_id": "50908223",
+      "comment_url": "https://news.ycombinator.com/item?id=50908223",
+      "excerpt": "If I don't test myself, reproduce/rephrase what I learned, then I don't see lasting benefits, it's just an easy way to lie to myself that \"I'm learning\" There is a great book by Justin Skycak who runs an online math school on how to learn. Check \"Advice on upskilling\" book here:",
+      "kind": "recommendation",
+      "parent_comment_id": "50906511"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50906074",
+  "id": "2026-12-16:advice-on-upskilling:50906074",
+  "is_repeat": false,
+  "issue_id": "2026-12-16",
+  "item_id": "advice-on-upskilling",
+  "rank": 8,
+  "seen_at": "2026-12-16T05:17:53+01:00",
+  "source_story_id": "50906074",
+  "source_story_title": "Ask HN: How do I stop getting dumber"
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "Asked about MMTk, ZRuby\u2019s author reported a good experience with a C shim but recommended a separate debug collector to force object moves in tests.",
+  "evidence_sources": [
+    {
+      "author": "tenderlove",
+      "comment_id": "50909387",
+      "comment_url": "https://news.ycombinator.com/item?id=50909387",
+      "context": "first_hand_use",
+      "excerpt": "Great so far. You have to write a C shim for it, but it's not a big deal. I highly recommend implementing a debug GC too though since you can't force MMTk to move objects.",
+      "kind": "recommendation",
+      "parent_comment_id": "50908966"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50906148",
+  "id": "2026-12-16:mmtk:50906148",
+  "is_repeat": false,
+  "issue_id": "2026-12-16",
+  "item_id": "mmtk",
+  "rank": 1,
+  "seen_at": "2026-12-16T05:17:53+01:00",
+  "source_story_id": "50906148",
+  "source_story_title": "ZRuby: A Ruby Implementation in Zig"
+}

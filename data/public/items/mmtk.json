@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-16T05:17:53+01:00",
+  "id": "mmtk",
+  "last_seen_at": "2026-12-16T05:17:53+01:00",
+  "latest_mention_id": "2026-12-16:mmtk:50906148",
+  "mention_ids": [
+    "2026-12-16:mmtk:50906148"
+  ],
+  "name": "MMTk",
+  "slug": "mmtk",
+  "summary": "Reusable garbage-collection toolkit for language runtimes; ZRuby\u2019s author reports a good integration experience.",
+  "thing_url": "https://www.mmtk.io/",
+  "times_seen": 1,
+  "why_included": "The ZRuby author shares both practical integration feedback and a concrete testing limitation."
+}
