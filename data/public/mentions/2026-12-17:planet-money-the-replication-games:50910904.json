@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter identified the episode as Planet Money and praised the replication games as a way to build confidence in research.",
+  "evidence_sources": [
+    {
+      "author": "sponaugle",
+      "comment_id": "50914439",
+      "comment_url": "https://news.ycombinator.com/item?id=50914439",
+      "excerpt": "That was Planet Money, an excellent podcast. The replication games they were doing was a great way to build both confidence in findings and in the process of science itself.",
+      "kind": "recommendation",
+      "parent_comment_id": "50913172"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50910904",
+  "id": "2026-12-17:planet-money-the-replication-games:50910904",
+  "is_repeat": false,
+  "issue_id": "2026-12-17",
+  "item_id": "planet-money-the-replication-games",
+  "rank": 9,
+  "seen_at": "2026-12-17T05:17:22+01:00",
+  "source_story_id": "50910904",
+  "source_story_title": "Statement on Blacklight Findings"
+}

@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter praised the linked gzip experiment for exploring the relationship in reverse.",
+  "evidence_sources": [
+    {
+      "author": "robinpie",
+      "comment_id": "50914899",
+      "comment_url": "https://news.ycombinator.com/item?id=50914899",
+      "excerpt": "A neat thing in the opposite direction: https://dreamstation.systems/personal/gzipt.html",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50913660",
+  "id": "2026-12-17:playing-with-the-language-modeling-abilities-of-gzip:50913660",
+  "is_repeat": false,
+  "issue_id": "2026-12-17",
+  "item_id": "playing-with-the-language-modeling-abilities-of-gzip",
+  "rank": 7,
+  "seen_at": "2026-12-17T05:17:22+01:00",
+  "source_story_id": "50913660",
+  "source_story_title": "Way faster lossless compression with LLMs"
+}

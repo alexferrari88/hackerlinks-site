@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended 3Blue1Brown\u2019s explainer on compressing with language models.",
+  "evidence_sources": [
+    {
+      "author": "remywang",
+      "comment_id": "50914608",
+      "comment_url": "https://news.ycombinator.com/item?id=50914608",
+      "excerpt": "3b1b has a great video on compressing with language models",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50913660",
+  "id": "2026-12-17:this-algorithm-changed-how-i-think-about-compression:50913660",
+  "is_repeat": false,
+  "issue_id": "2026-12-17",
+  "item_id": "this-algorithm-changed-how-i-think-about-compression",
+  "rank": 6,
+  "seen_at": "2026-12-17T05:17:22+01:00",
+  "source_story_id": "50913660",
+  "source_story_title": "Way faster lossless compression with LLMs"
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "A recent buyer said the Mini worked well and praised its price and open-source software.",
+  "evidence_sources": [
+    {
+      "author": "microtonal",
+      "comment_id": "50919299",
+      "comment_url": "https://news.ycombinator.com/item?id=50919299",
+      "context": "first_hand_use",
+      "excerpt": "Cheap, does the job marvelously, and open source:",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50918356",
+  "id": "2026-12-17:jetkvm-mini:50918356",
+  "is_repeat": false,
+  "issue_id": "2026-12-17",
+  "item_id": "jetkvm-mini",
+  "rank": 1,
+  "seen_at": "2026-12-17T05:17:22+01:00",
+  "source_story_id": "50918356",
+  "source_story_title": "Ubiquiti Introduces UniFi Remote and Hardware KVM"
+}

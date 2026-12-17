@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "run_date": "2026-12-17",
+  "generated_at": "2026-12-17T05:17:22+01:00",
+  "summary": "Nine HN recommendations, from a matchbox-sized remote console to Fibonacci folklore and a gzip language experiment.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "9 items surfaced | 30/30 stories from HN’s past front page processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {
+    "frontpage_url": "https://news.ycombinator.com/front",
+    "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-17.json",
+    "sha256": "ed7f4f875a7fd811b651cc3c7530781614c32d50328cdeb92bd6f27c3a7982e8",
+    "bytes": 3998630,
+    "crawl_complete": true,
+    "story_count": 30,
+    "comment_count": 6434,
+    "fetched_item_count": 6464,
+    "fetch_error_count": 0
+  },
+  "items": [
+    {
+      "name": "JetKVM Mini",
+      "category": "Hardware & Mobile",
+      "thing_url": "https://jetkvm.com/jetkvm-mini",
+      "hn_url": "https://news.ycombinator.com/item?id=50918356",
+      "source_story_title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "summary": "Matchbox-sized remote console for controlling a computer from a browser.",
+      "why_included": "A recent buyer vouched for a low-cost alternative to the new UniFi KVM.",
+      "evidence": "A recent buyer said the Mini worked well and praised its price and open-source software.",
+      "evidence_sources": [{"comment_id":"50919299","comment_url":"https://news.ycombinator.com/item?id=50919299","author":"microtonal","excerpt":"Cheap, does the job marvelously, and open source:","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "UniFi Travel Router",
+      "category": "Hardware & Mobile",
+      "thing_url": "https://techspecs.ui.com/unifi/wifi/utr",
+      "hn_url": "https://news.ycombinator.com/item?id=50918356",
+      "source_story_title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "summary": "Pocket Wi-Fi router that can get online through Ethernet or phone tethering.",
+      "why_included": "A UniFi user pointed to a ready-made alternative to building a travel router around a Raspberry Pi.",
+      "evidence": "A commenter called UniFi’s travel router a good solution and contrasted it with building one from a Raspberry Pi.",
+      "evidence_sources": [{"comment_id":"50920809","comment_url":"https://news.ycombinator.com/item?id=50920809","author":"jwr","excerpt":"Their travel router is a pretty good solution to another common problem, and sure you could build your own from a raspberry pi, but that's beside the point.","kind":"recommendation","parent_comment_id":"50919686"}]
+    },
+    {
+      "name": "Ruimeng MS9280",
+      "category": "Hardware & Mobile",
+      "thing_url": "https://www.lcsc.com/product-detail/Analog-to-Digital-Converters-ADC_Hangzhou-Ruimeng-Tech-MS9280_C1509021.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50923155",
+      "source_story_title": "SDR32 – A Modern RTL-SDR Alternative",
+      "summary": "Budget 10-bit, 35 MSPS analog-to-digital converter for projects like software-defined radios.",
+      "why_included": "An electronics builder recommended a specific part they were already using.",
+      "evidence": "A commenter using the MS9280 in a project praised its value and suggested it as a cheaper ADC for SDR32.",
+      "evidence_sources": [{"comment_id":"50925389","comment_url":"https://news.ycombinator.com/item?id=50925389","author":"javawizard","excerpt":"Second thought: swap the ADC for 2x MS9280 from Ruimeng. It's a 10-bit 35 MSPS ADC that's like a dollar in quantity; that'd cut down the bom by like $10. I'm doing a project with those chips right now and they're amazing for the price.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "RTINGS",
+      "category": "Apps & Side Projects",
+      "thing_url": "https://www.rtings.com/tv",
+      "hn_url": "https://news.ycombinator.com/item?id=50912948",
+      "source_story_title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "summary": "TV review site with burn-in tests and separate picks for gaming and movies.",
+      "why_included": "A reader highlighted the long-running tests behind the buying guides.",
+      "evidence": "A commenter praised RTINGS for real-world testing, citing burn-in checks and recommendations by use case.",
+      "evidence_sources": [{"comment_id":"50915203","comment_url":"https://news.ycombinator.com/item?id=50915203","author":"kulahan","excerpt":"Rtings is doing well in part, I think, because they do test real-life stuff. They'll buy 7 TVs and have them running a news channel all day and see which one burns in best-worst, for instance. They even have different \"best use-case\" lists.","kind":"recommendation","parent_comment_id":"50914837"}]
+    },
+    {
+      "name": "Lobsters",
+      "category": "Apps & Side Projects",
+      "thing_url": "https://lobste.rs/",
+      "hn_url": "https://news.ycombinator.com/item?id=50912733",
+      "source_story_title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "summary": "Link-sharing community for computing discussions, with less startup talk than HN.",
+      "why_included": "A recommendation for readers who want a more tightly focused computing feed.",
+      "evidence": "A commenter recommended trying Lobsters and contrasted its focus with HN’s startup and business coverage.",
+      "evidence_sources": [{"comment_id":"50914051","comment_url":"https://news.ycombinator.com/item?id=50914051","author":"flanz_10","excerpt":"you might want to try http://lobste.rs . hn has always been more startup/business focused. i think both are great options!","kind":"recommendation","parent_comment_id":"50913349"}]
+    },
+    {
+      "name": "This algorithm changed how I think about compression",
+      "category": "Watch & Learn",
+      "thing_url": "https://www.3blue1brown.com/lessons/arithmetic-codes/",
+      "hn_url": "https://news.ycombinator.com/item?id=50913660",
+      "source_story_title": "Way faster lossless compression with LLMs",
+      "summary": "3Blue1Brown video on turning language-model predictions into lossless compression with arithmetic coding.",
+      "why_included": "A visual primer on the idea behind the compression results in the thread.",
+      "evidence": "A commenter recommended 3Blue1Brown’s explainer on compressing with language models.",
+      "evidence_sources": [{"comment_id":"50914608","comment_url":"https://news.ycombinator.com/item?id=50914608","author":"remywang","excerpt":"3b1b has a great video on compressing with language models","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Playing with the language modeling abilities of gzip",
+      "category": "Watch & Learn",
+      "thing_url": "https://dreamstation.systems/personal/gzipt.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50913660",
+      "source_story_title": "Way faster lossless compression with LLMs",
+      "summary": "Hands-on write-up that uses ordinary gzip to predict and generate text.",
+      "why_included": "It flips the thread’s premise: instead of compressing with a language model, it generates with a compressor.",
+      "evidence": "A commenter praised the linked gzip experiment for exploring the relationship in reverse.",
+      "evidence_sources": [{"comment_id":"50914899","comment_url":"https://news.ycombinator.com/item?id=50914899","author":"robinpie","excerpt":"A neat thing in the opposite direction: https://dreamstation.systems/personal/gzipt.html","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Fibonacci slop is out of control",
+      "category": "Watch & Learn",
+      "thing_url": "https://www.youtube.com/watch?v=LWJzirlCv8I",
+      "hn_url": "https://news.ycombinator.com/item?id=50873515",
+      "source_story_title": "Myths of Maths: The Golden Ratio",
+      "summary": "Tibees video tracing the Fibonacci sequence from a medieval exercise to internet folklore.",
+      "why_included": "A viewer who expected a rant found a substantial history of the sequence instead.",
+      "evidence": "A commenter praised the video for explaining how the sequence evolved from an exercise into a fixture of popular math.",
+      "evidence_sources": [{"comment_id":"50917951","comment_url":"https://news.ycombinator.com/item?id=50917951","author":"raphlinus","excerpt":"From the title (and the fact it's YouTube) I thought it was going to be more of a rant, but it actually goes into considerable depth on Fibonacci and how the sequence evolved from a simple exercise into an iconic bit of popular math.","kind":"recommendation","context":"evaluated","parent_comment_id":null}]
+    },
+    {
+      "name": "Planet Money: The Replication Games",
+      "category": "Watch & Learn",
+      "thing_url": "https://www.npr.org/2026/02/27/nx-s1-5720653/replication-crisis-games-abel-brodeur",
+      "hn_url": "https://news.ycombinator.com/item?id=50910904",
+      "source_story_title": "Statement on Blacklight Findings",
+      "summary": "NPR podcast episode on teams racing to see whether published research findings hold up.",
+      "why_included": "The episode gives a concrete look at what checking a published finding actually takes.",
+      "evidence": "A commenter identified the episode as Planet Money and praised the replication games as a way to build confidence in research.",
+      "evidence_sources": [{"comment_id":"50914439","comment_url":"https://news.ycombinator.com/item?id=50914439","author":"sponaugle","excerpt":"That was Planet Money, an excellent podcast. The replication games they were doing was a great way to build both confidence in findings and in the process of science itself.","kind":"recommendation","parent_comment_id":"50913172"}]
+    }
+  ]
+}

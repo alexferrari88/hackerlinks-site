@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-17T05:17:22+01:00",
+  "id": "planet-money-the-replication-games",
+  "last_seen_at": "2026-12-17T05:17:22+01:00",
+  "latest_mention_id": "2026-12-17:planet-money-the-replication-games:50910904",
+  "mention_ids": [
+    "2026-12-17:planet-money-the-replication-games:50910904"
+  ],
+  "name": "Planet Money: The Replication Games",
+  "slug": "planet-money-the-replication-games",
+  "summary": "NPR podcast episode on teams racing to see whether published research findings hold up.",
+  "thing_url": "https://www.npr.org/2026/02/27/nx-s1-5720653/replication-crisis-games-abel-brodeur",
+  "times_seen": 1,
+  "why_included": "The episode gives a concrete look at what checking a published finding actually takes."
+}

@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended trying Lobsters and contrasted its focus with HN\u2019s startup and business coverage.",
+  "evidence_sources": [
+    {
+      "author": "flanz_10",
+      "comment_id": "50914051",
+      "comment_url": "https://news.ycombinator.com/item?id=50914051",
+      "excerpt": "you might want to try http://lobste.rs . hn has always been more startup/business focused. i think both are great options!",
+      "kind": "recommendation",
+      "parent_comment_id": "50913349"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50912733",
+  "id": "2026-12-17:lobsters:50912733",
+  "is_repeat": false,
+  "issue_id": "2026-12-17",
+  "item_id": "lobsters",
+  "rank": 5,
+  "seen_at": "2026-12-17T05:17:22+01:00",
+  "source_story_id": "50912733",
+  "source_story_title": "Hospital closures cut patient mortality by shifting patients to better hospitals"
+}

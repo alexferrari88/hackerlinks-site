@@ -14335,6 +14335,60 @@
       "first_reported_at": "2026-12-16T05:17:53+01:00",
       "last_reported_at": "2026-12-16T05:17:53+01:00",
       "times_reported": 1
+    },
+    {
+      "name": "JetKVM Mini",
+      "first_reported_at": "2026-12-17T05:17:22+01:00",
+      "last_reported_at": "2026-12-17T05:17:22+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "UniFi Travel Router",
+      "first_reported_at": "2026-12-17T05:17:22+01:00",
+      "last_reported_at": "2026-12-17T05:17:22+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Ruimeng MS9280",
+      "first_reported_at": "2026-12-17T05:17:22+01:00",
+      "last_reported_at": "2026-12-17T05:17:22+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "RTINGS",
+      "first_reported_at": "2026-12-17T05:17:22+01:00",
+      "last_reported_at": "2026-12-17T05:17:22+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Lobsters",
+      "first_reported_at": "2026-12-17T05:17:22+01:00",
+      "last_reported_at": "2026-12-17T05:17:22+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "This algorithm changed how I think about compression",
+      "first_reported_at": "2026-12-17T05:17:22+01:00",
+      "last_reported_at": "2026-12-17T05:17:22+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Playing with the language modeling abilities of gzip",
+      "first_reported_at": "2026-12-17T05:17:22+01:00",
+      "last_reported_at": "2026-12-17T05:17:22+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Fibonacci slop is out of control",
+      "first_reported_at": "2026-12-17T05:17:22+01:00",
+      "last_reported_at": "2026-12-17T05:17:22+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Planet Money: The Replication Games",
+      "first_reported_at": "2026-12-17T05:17:22+01:00",
+      "last_reported_at": "2026-12-17T05:17:22+01:00",
+      "times_reported": 1
     }
   ]
 }

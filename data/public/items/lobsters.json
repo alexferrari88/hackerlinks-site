@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-17T05:17:22+01:00",
+  "id": "lobsters",
+  "last_seen_at": "2026-12-17T05:17:22+01:00",
+  "latest_mention_id": "2026-12-17:lobsters:50912733",
+  "mention_ids": [
+    "2026-12-17:lobsters:50912733"
+  ],
+  "name": "Lobsters",
+  "slug": "lobsters",
+  "summary": "Link-sharing community for computing discussions, with less startup talk than HN.",
+  "thing_url": "https://lobste.rs/",
+  "times_seen": 1,
+  "why_included": "A recommendation for readers who want a more tightly focused computing feed."
+}

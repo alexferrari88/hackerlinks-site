@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-17T05:17:22+01:00",
+  "id": "jetkvm-mini",
+  "last_seen_at": "2026-12-17T05:17:22+01:00",
+  "latest_mention_id": "2026-12-17:jetkvm-mini:50918356",
+  "mention_ids": [
+    "2026-12-17:jetkvm-mini:50918356"
+  ],
+  "name": "JetKVM Mini",
+  "slug": "jetkvm-mini",
+  "summary": "Matchbox-sized remote console for controlling a computer from a browser.",
+  "thing_url": "https://jetkvm.com/jetkvm-mini",
+  "times_seen": 1,
+  "why_included": "A recent buyer vouched for a low-cost alternative to the new UniFi KVM."
+}

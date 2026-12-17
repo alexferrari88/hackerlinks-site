@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter using the MS9280 in a project praised its value and suggested it as a cheaper ADC for SDR32.",
+  "evidence_sources": [
+    {
+      "author": "javawizard",
+      "comment_id": "50925389",
+      "comment_url": "https://news.ycombinator.com/item?id=50925389",
+      "context": "first_hand_use",
+      "excerpt": "Second thought: swap the ADC for 2x MS9280 from Ruimeng. It's a 10-bit 35 MSPS ADC that's like a dollar in quantity; that'd cut down the bom by like $10. I'm doing a project with those chips right now and they're amazing for the price.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50923155",
+  "id": "2026-12-17:ruimeng-ms9280:50923155",
+  "is_repeat": false,
+  "issue_id": "2026-12-17",
+  "item_id": "ruimeng-ms9280",
+  "rank": 3,
+  "seen_at": "2026-12-17T05:17:22+01:00",
+  "source_story_id": "50923155",
+  "source_story_title": "SDR32 \u2013 A Modern RTL-SDR Alternative"
+}

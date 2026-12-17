@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-17T05:17:22+01:00",
+  "id": "ruimeng-ms9280",
+  "last_seen_at": "2026-12-17T05:17:22+01:00",
+  "latest_mention_id": "2026-12-17:ruimeng-ms9280:50923155",
+  "mention_ids": [
+    "2026-12-17:ruimeng-ms9280:50923155"
+  ],
+  "name": "Ruimeng MS9280",
+  "slug": "ruimeng-ms9280",
+  "summary": "Budget 10-bit, 35 MSPS analog-to-digital converter for projects like software-defined radios.",
+  "thing_url": "https://www.lcsc.com/product-detail/Analog-to-Digital-Converters-ADC_Hangzhou-Ruimeng-Tech-MS9280_C1509021.html",
+  "times_seen": 1,
+  "why_included": "An electronics builder recommended a specific part they were already using."
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-17T05:17:22+01:00",
+  "id": "fibonacci-slop-is-out-of-control",
+  "last_seen_at": "2026-12-17T05:17:22+01:00",
+  "latest_mention_id": "2026-12-17:fibonacci-slop-is-out-of-control:50873515",
+  "mention_ids": [
+    "2026-12-17:fibonacci-slop-is-out-of-control:50873515"
+  ],
+  "name": "Fibonacci slop is out of control",
+  "slug": "fibonacci-slop-is-out-of-control",
+  "summary": "Tibees video tracing the Fibonacci sequence from a medieval exercise to internet folklore.",
+  "thing_url": "https://www.youtube.com/watch?v=LWJzirlCv8I",
+  "times_seen": 1,
+  "why_included": "A viewer who expected a rant found a substantial history of the sequence instead."
+}

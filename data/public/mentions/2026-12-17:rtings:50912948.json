@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter praised RTINGS for real-world testing, citing burn-in checks and recommendations by use case.",
+  "evidence_sources": [
+    {
+      "author": "kulahan",
+      "comment_id": "50915203",
+      "comment_url": "https://news.ycombinator.com/item?id=50915203",
+      "excerpt": "Rtings is doing well in part, I think, because they do test real-life stuff. They'll buy 7 TVs and have them running a news channel all day and see which one burns in best-worst, for instance. They even have different \"best use-case\" lists.",
+      "kind": "recommendation",
+      "parent_comment_id": "50914837"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50912948",
+  "id": "2026-12-17:rtings:50912948",
+  "is_repeat": false,
+  "issue_id": "2026-12-17",
+  "item_id": "rtings",
+  "rank": 4,
+  "seen_at": "2026-12-17T05:17:22+01:00",
+  "source_story_id": "50912948",
+  "source_story_title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]"
+}

@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter called UniFi\u2019s travel router a good solution and contrasted it with building one from a Raspberry Pi.",
+  "evidence_sources": [
+    {
+      "author": "jwr",
+      "comment_id": "50920809",
+      "comment_url": "https://news.ycombinator.com/item?id=50920809",
+      "excerpt": "Their travel router is a pretty good solution to another common problem, and sure you could build your own from a raspberry pi, but that's beside the point.",
+      "kind": "recommendation",
+      "parent_comment_id": "50919686"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50918356",
+  "id": "2026-12-17:unifi-travel-router:50918356",
+  "is_repeat": false,
+  "issue_id": "2026-12-17",
+  "item_id": "unifi-travel-router",
+  "rank": 2,
+  "seen_at": "2026-12-17T05:17:22+01:00",
+  "source_story_id": "50918356",
+  "source_story_title": "Ubiquiti Introduces UniFi Remote and Hardware KVM"
+}

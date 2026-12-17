@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-17T05:17:22+01:00",
+  "id": "unifi-travel-router",
+  "last_seen_at": "2026-12-17T05:17:22+01:00",
+  "latest_mention_id": "2026-12-17:unifi-travel-router:50918356",
+  "mention_ids": [
+    "2026-12-17:unifi-travel-router:50918356"
+  ],
+  "name": "UniFi Travel Router",
+  "slug": "unifi-travel-router",
+  "summary": "Pocket Wi-Fi router that can get online through Ethernet or phone tethering.",
+  "thing_url": "https://techspecs.ui.com/unifi/wifi/utr",
+  "times_seen": 1,
+  "why_included": "A UniFi user pointed to a ready-made alternative to building a travel router around a Raspberry Pi."
+}

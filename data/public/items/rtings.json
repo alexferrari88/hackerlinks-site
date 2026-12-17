@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-17T05:17:22+01:00",
+  "id": "rtings",
+  "last_seen_at": "2026-12-17T05:17:22+01:00",
+  "latest_mention_id": "2026-12-17:rtings:50912948",
+  "mention_ids": [
+    "2026-12-17:rtings:50912948"
+  ],
+  "name": "RTINGS",
+  "slug": "rtings",
+  "summary": "TV review site with burn-in tests and separate picks for gaming and movies.",
+  "thing_url": "https://www.rtings.com/tv",
+  "times_seen": 1,
+  "why_included": "A reader highlighted the long-running tests behind the buying guides."
+}

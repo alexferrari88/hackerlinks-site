@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-17T05:17:22+01:00",
+  "id": "playing-with-the-language-modeling-abilities-of-gzip",
+  "last_seen_at": "2026-12-17T05:17:22+01:00",
+  "latest_mention_id": "2026-12-17:playing-with-the-language-modeling-abilities-of-gzip:50913660",
+  "mention_ids": [
+    "2026-12-17:playing-with-the-language-modeling-abilities-of-gzip:50913660"
+  ],
+  "name": "Playing with the language modeling abilities of gzip",
+  "slug": "playing-with-the-language-modeling-abilities-of-gzip",
+  "summary": "Hands-on write-up that uses ordinary gzip to predict and generate text.",
+  "thing_url": "https://dreamstation.systems/personal/gzipt.html",
+  "times_seen": 1,
+  "why_included": "It flips the thread\u2019s premise: instead of compressing with a language model, it generates with a compressor."
+}

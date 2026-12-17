@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter praised the video for explaining how the sequence evolved from an exercise into a fixture of popular math.",
+  "evidence_sources": [
+    {
+      "author": "raphlinus",
+      "comment_id": "50917951",
+      "comment_url": "https://news.ycombinator.com/item?id=50917951",
+      "context": "evaluated",
+      "excerpt": "From the title (and the fact it's YouTube) I thought it was going to be more of a rant, but it actually goes into considerable depth on Fibonacci and how the sequence evolved from a simple exercise into an iconic bit of popular math.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50873515",
+  "id": "2026-12-17:fibonacci-slop-is-out-of-control:50873515",
+  "is_repeat": false,
+  "issue_id": "2026-12-17",
+  "item_id": "fibonacci-slop-is-out-of-control",
+  "rank": 8,
+  "seen_at": "2026-12-17T05:17:22+01:00",
+  "source_story_id": "50873515",
+  "source_story_title": "Myths of Maths: The Golden Ratio"
+}

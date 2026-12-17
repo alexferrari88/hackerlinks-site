@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-17T05:17:22+01:00",
+  "id": "this-algorithm-changed-how-i-think-about-compression",
+  "last_seen_at": "2026-12-17T05:17:22+01:00",
+  "latest_mention_id": "2026-12-17:this-algorithm-changed-how-i-think-about-compression:50913660",
+  "mention_ids": [
+    "2026-12-17:this-algorithm-changed-how-i-think-about-compression:50913660"
+  ],
+  "name": "This algorithm changed how I think about compression",
+  "slug": "this-algorithm-changed-how-i-think-about-compression",
+  "summary": "3Blue1Brown video on turning language-model predictions into lossless compression with arithmetic coding.",
+  "thing_url": "https://www.3blue1brown.com/lessons/arithmetic-codes/",
+  "times_seen": 1,
+  "why_included": "A visual primer on the idea behind the compression results in the thread."
+}
