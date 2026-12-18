@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-18T05:18:17+01:00",
+  "id": "adafruit-qt-py-rp2040",
+  "last_seen_at": "2026-12-18T05:18:17+01:00",
+  "latest_mention_id": "2026-12-18:adafruit-qt-py-rp2040:50937027",
+  "mention_ids": [
+    "2026-12-18:adafruit-qt-py-rp2040:50937027"
+  ],
+  "name": "Adafruit QT Py RP2040",
+  "slug": "adafruit-qt-py-rp2040",
+  "summary": "A tiny RP2040 development board with native USB MIDI support.",
+  "thing_url": "https://www.adafruit.com/product/4900",
+  "times_seen": 1,
+  "why_included": "The build shows how a depth sensor and a small board can turn hand movement into a musical interface."
+}

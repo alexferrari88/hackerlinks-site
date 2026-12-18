@@ -1,0 +1,23 @@
+{
+  "evidence": "One viewer called the footage beautiful.",
+  "evidence_sources": [
+    {
+      "author": "flyinglizard",
+      "comment_id": "50934949",
+      "comment_url": "https://news.ycombinator.com/item?id=50934949",
+      "context": "first_hand_use",
+      "excerpt": "That was beautiful, thank you.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50867238",
+  "id": "2026-12-18:one-of-the-largest-crab-aggregations-ever-recorded:50867238",
+  "is_repeat": false,
+  "issue_id": "2026-12-18",
+  "item_id": "one-of-the-largest-crab-aggregations-ever-recorded",
+  "rank": 8,
+  "seen_at": "2026-12-18T05:18:17+01:00",
+  "source_story_id": "50867238",
+  "source_story_title": "One of the largest crab aggregations ever recorded [video]"
+}

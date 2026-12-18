@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-18T05:18:17+01:00",
+  "id": "atkinson-hyperlegible",
+  "last_seen_at": "2026-12-18T05:18:17+01:00",
+  "latest_mention_id": "2026-12-18:atkinson-hyperlegible:50926093",
+  "mention_ids": [
+    "2026-12-18:atkinson-hyperlegible:50926093"
+  ],
+  "name": "Atkinson Hyperlegible",
+  "slug": "atkinson-hyperlegible",
+  "summary": "A free font family designed to make similar characters easier to distinguish.",
+  "thing_url": "https://www.brailleinstitute.org/freefont/",
+  "times_seen": 1,
+  "why_included": "The family includes a monospaced option for readers looking for a more legible editor font."
+}

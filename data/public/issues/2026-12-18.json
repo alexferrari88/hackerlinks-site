@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T05:18:17+01:00",
+  "headline": "8 interesting things surfaced from HN on 2026-12-18",
+  "id": "2026-12-18",
+  "mention_ids": [
+    "2026-12-18:mistral-5-flash:50940325",
+    "2026-12-18:atkinson-hyperlegible:50926093",
+    "2026-12-18:osmand:50928360",
+    "2026-12-18:adafruit-qt-py-rp2040:50937027",
+    "2026-12-18:the-wisdom-table:50927560",
+    "2026-12-18:2027-is-prime-year:50877720",
+    "2026-12-18:the-end-of-evangelion:50866380",
+    "2026-12-18:one-of-the-largest-crab-aggregations-ever-recorded:50867238"
+  ],
+  "summary": {
+    "items_surfaced": 8,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

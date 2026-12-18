@@ -1,0 +1,69 @@
+{
+  "version": 2,
+  "run_date": "2026-12-18",
+  "generated_at": "2026-12-18T05:18:17+01:00",
+  "summary": "Eight finds from Hacker News comments, from a model used to review a technical design to a tiny board used to make a gesture-controlled synthesizer.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "8 items surfaced | 30/30 current front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-18.json", "sha256": "3c98e8de35896fda467b7b553c77d38e543eaec0c59425acb7631886ccbd08ce", "bytes": 4495190, "crawl_complete": true, "story_count": 30, "comment_count": 7634, "fetched_item_count": 7664, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "Mistral 5 Flash", "category": "Dev Tools & Workflows", "thing_url": "https://docs.mistral.ai/models/mistral-5-flash", "hn_url": "https://news.ycombinator.com/item?id=50940325", "source_story_title": "Mistral 5 Nano and Flash",
+      "summary": "An open-weight language model for reasoning over long documents.",
+      "why_included": "The first-hand report points to a specific use worth trying: finding holes in a design before building it.",
+      "evidence": "A commenter reported that one short prompt found ten genuine logic gaps in their language-learning app’s RFC.",
+      "evidence_sources": [{"comment_id":"50942137","comment_url":"https://news.ycombinator.com/item?id=50942137","author":"barrell","excerpt":"Ran a short prompt with Mistral Flash 5 and it (nearly immediately) identified 10 genuine gaps in logic.","kind":"recommendation","context":"evaluated","parent_comment_id":null}]
+    },
+    {
+      "name": "Atkinson Hyperlegible", "category": "Design & Everyday Tools", "thing_url": "https://www.brailleinstitute.org/freefont/", "hn_url": "https://news.ycombinator.com/item?id=50926093", "source_story_title": "Evolving a Coding Font for Astigmatism",
+      "summary": "A free font family designed to make similar characters easier to distinguish.",
+      "why_included": "The family includes a monospaced option for readers looking for a more legible editor font.",
+      "evidence": "A daily user found the family easier on the eyes and pointed readers to its Next and Mono variants.",
+      "evidence_sources": [{"comment_id":"50939945","comment_url":"https://news.ycombinator.com/item?id=50939945","author":"bobburgers2021","excerpt":"For those with low vision, the Braille Institute has developed 2 fonts: Atkinson Hyperlegible Next and Atkinson Hyperlegible Mono. I use AHL daily and find it a lot easier on the eyes.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "OsmAnd", "category": "Design & Everyday Tools", "thing_url": "https://osmand.net/", "hn_url": "https://news.ycombinator.com/item?id=50928360", "source_story_title": "Google Search now forcing login after 30 results",
+      "summary": "An OpenStreetMap-based navigation app with downloadable maps and offline routing.",
+      "why_included": "A long-term switcher's report makes it more interesting than a generic list of alternatives.",
+      "evidence": "A commenter said they had used OsmAnd exclusively for years and did not miss Google Maps.",
+      "evidence_sources": [{"comment_id":"50944940","comment_url":"https://news.ycombinator.com/item?id=50944940","author":"drnick1","excerpt":"I have been using OSMAnd exclusively for years now and don't miss Google Maps in the slightest.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50944461"}]
+    },
+    {
+      "name": "Adafruit QT Py RP2040", "category": "Hardware & Making", "thing_url": "https://www.adafruit.com/product/4900", "hn_url": "https://news.ycombinator.com/item?id=50937027", "source_story_title": "USB Lidar",
+      "summary": "A tiny RP2040 development board with native USB MIDI support.",
+      "why_included": "The build shows how a depth sensor and a small board can turn hand movement into a musical interface.",
+      "evidence": "A commenter paired it with an 8×8 depth sensor to build a USB MIDI controller they liked.",
+      "evidence_sources": [{"comment_id":"50941445","comment_url":"https://news.ycombinator.com/item?id=50941445","author":"_spduchamp","excerpt":"I connected one of these 8x8 ToF sensors using the Adafruit breakout board version with an QT Py RP2040 and turned it into an awesome little USB MIDI controller.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "The Wisdom Table", "category": "Curiosities & Culture", "thing_url": "https://wisdomtable.ai/", "hn_url": "https://news.ycombinator.com/item?id=50927560", "source_story_title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "summary": "An AI playground that answers a question from several historical perspectives.",
+      "why_included": "The panel format stood out as a way to think through a question from multiple angles.",
+      "evidence": "Commenters found the simulated perspectives unexpectedly useful, including one who tried a Stoic panel on a personal question.",
+      "evidence_sources": [{"comment_id":"50928133","comment_url":"https://news.ycombinator.com/item?id=50928133","author":"Procrastes","excerpt":"I was surprised by how well each answer related to the question, and I gained some insight that seems meaningful to me.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null},{"comment_id":"50941539","comment_url":"https://news.ycombinator.com/item?id=50941539","author":"steve_adams_86","excerpt":"In this case, I asked a Stoic panel for perspectives on a personal matter, somewhat arbitrarily, and the result was that it was unexpectedly useful.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50937817"}]
+    },
+    {
+      "name": "2027 is prime year!", "category": "Curiosities & Culture", "thing_url": "https://community.wolfram.com/t/2027-is-prime-year/28811", "hn_url": "https://news.ycombinator.com/item?id=50877720", "source_story_title": "2027 is prime year",
+      "summary": "A Wolfram notebook exploring the number-theoretic quirks of the coming year.",
+      "why_included": "It doubles as a source of examples for competitive math practice.",
+      "evidence": "A commenter recommended it for Olympiad students because problem setters often build questions around properties of the current year.",
+      "evidence_sources": [{"comment_id":"50933641","comment_url":"https://news.ycombinator.com/item?id=50933641","author":"dmurray","excerpt":"This should be required reading for anyone doing competitive mathematics (Olympiads etc). Problem setters love to use the current year and rely on some property of it.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "The End of Evangelion", "category": "Curiosities & Culture", "thing_url": "https://gkids.com/films/end-of-evangelion", "hn_url": "https://news.ycombinator.com/item?id=50866380", "source_story_title": "Typography of Neon Genesis Evangelion (2019)",
+      "summary": "An anime film that reimagines the final episodes of Neon Genesis Evangelion.",
+      "why_included": "The typography thread surfaced the film as a showcase for the series’ visual style.",
+      "evidence": "A returning viewer singled out the film as a high point of Evangelion’s visual aesthetic.",
+      "evidence_sources": [{"comment_id":"50937397","comment_url":"https://news.ycombinator.com/item?id=50937397","author":"mcbuilder","excerpt":"I fired up EoE just because in represents such peak in the Evangelion asthetic, well 30 minutes in I convinced myself I actually need to watch the entire series up to that point.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50933429"}]
+    },
+    {
+      "name": "One of the Largest Crab Aggregations Ever Recorded", "category": "Curiosities & Culture", "thing_url": "https://www.youtube.com/watch?v=LrsSWNXLFyc", "hn_url": "https://news.ycombinator.com/item?id=50867238", "source_story_title": "One of the largest crab aggregations ever recorded [video]",
+      "summary": "A Blue Planet III clip of an enormous aggregation of crabs moving together.",
+      "why_included": "The BBC footage is worth seeing for the scale and the rippling movement of the group.",
+      "evidence": "One viewer called the footage beautiful.",
+      "evidence_sources": [{"comment_id":"50934949","comment_url":"https://news.ycombinator.com/item?id=50934949","author":"flyinglizard","excerpt":"That was beautiful, thank you.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    }
+  ]
+}

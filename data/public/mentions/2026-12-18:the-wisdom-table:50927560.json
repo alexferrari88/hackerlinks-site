@@ -1,0 +1,32 @@
+{
+  "evidence": "Commenters found the simulated perspectives unexpectedly useful, including one who tried a Stoic panel on a personal question.",
+  "evidence_sources": [
+    {
+      "author": "Procrastes",
+      "comment_id": "50928133",
+      "comment_url": "https://news.ycombinator.com/item?id=50928133",
+      "context": "first_hand_use",
+      "excerpt": "I was surprised by how well each answer related to the question, and I gained some insight that seems meaningful to me.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "steve_adams_86",
+      "comment_id": "50941539",
+      "comment_url": "https://news.ycombinator.com/item?id=50941539",
+      "context": "first_hand_use",
+      "excerpt": "In this case, I asked a Stoic panel for perspectives on a personal matter, somewhat arbitrarily, and the result was that it was unexpectedly useful.",
+      "kind": "recommendation",
+      "parent_comment_id": "50937817"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50927560",
+  "id": "2026-12-18:the-wisdom-table:50927560",
+  "is_repeat": false,
+  "issue_id": "2026-12-18",
+  "item_id": "the-wisdom-table",
+  "rank": 5,
+  "seen_at": "2026-12-18T05:18:17+01:00",
+  "source_story_id": "50927560",
+  "source_story_title": "Show HN: I'm 80 and built a wisdom playground with AI"
+}

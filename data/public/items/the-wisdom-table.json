@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-18T05:18:17+01:00",
+  "id": "the-wisdom-table",
+  "last_seen_at": "2026-12-18T05:18:17+01:00",
+  "latest_mention_id": "2026-12-18:the-wisdom-table:50927560",
+  "mention_ids": [
+    "2026-12-18:the-wisdom-table:50927560"
+  ],
+  "name": "The Wisdom Table",
+  "slug": "the-wisdom-table",
+  "summary": "An AI playground that answers a question from several historical perspectives.",
+  "thing_url": "https://wisdomtable.ai/",
+  "times_seen": 1,
+  "why_included": "The panel format stood out as a way to think through a question from multiple angles."
+}

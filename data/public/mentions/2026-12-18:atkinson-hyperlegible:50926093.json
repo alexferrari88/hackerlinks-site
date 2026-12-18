@@ -1,0 +1,23 @@
+{
+  "evidence": "A daily user found the family easier on the eyes and pointed readers to its Next and Mono variants.",
+  "evidence_sources": [
+    {
+      "author": "bobburgers2021",
+      "comment_id": "50939945",
+      "comment_url": "https://news.ycombinator.com/item?id=50939945",
+      "context": "first_hand_use",
+      "excerpt": "For those with low vision, the Braille Institute has developed 2 fonts: Atkinson Hyperlegible Next and Atkinson Hyperlegible Mono. I use AHL daily and find it a lot easier on the eyes.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50926093",
+  "id": "2026-12-18:atkinson-hyperlegible:50926093",
+  "is_repeat": false,
+  "issue_id": "2026-12-18",
+  "item_id": "atkinson-hyperlegible",
+  "rank": 2,
+  "seen_at": "2026-12-18T05:18:17+01:00",
+  "source_story_id": "50926093",
+  "source_story_title": "Evolving a Coding Font for Astigmatism"
+}

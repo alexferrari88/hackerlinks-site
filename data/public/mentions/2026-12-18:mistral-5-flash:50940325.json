@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter reported that one short prompt found ten genuine logic gaps in their language-learning app\u2019s RFC.",
+  "evidence_sources": [
+    {
+      "author": "barrell",
+      "comment_id": "50942137",
+      "comment_url": "https://news.ycombinator.com/item?id=50942137",
+      "context": "evaluated",
+      "excerpt": "Ran a short prompt with Mistral Flash 5 and it (nearly immediately) identified 10 genuine gaps in logic.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50940325",
+  "id": "2026-12-18:mistral-5-flash:50940325",
+  "is_repeat": false,
+  "issue_id": "2026-12-18",
+  "item_id": "mistral-5-flash",
+  "rank": 1,
+  "seen_at": "2026-12-18T05:18:17+01:00",
+  "source_story_id": "50940325",
+  "source_story_title": "Mistral 5 Nano and Flash"
+}

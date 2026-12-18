@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-18T05:18:17+01:00",
+  "id": "osmand",
+  "last_seen_at": "2026-12-18T05:18:17+01:00",
+  "latest_mention_id": "2026-12-18:osmand:50928360",
+  "mention_ids": [
+    "2026-12-18:osmand:50928360"
+  ],
+  "name": "OsmAnd",
+  "slug": "osmand",
+  "summary": "An OpenStreetMap-based navigation app with downloadable maps and offline routing.",
+  "thing_url": "https://osmand.net/",
+  "times_seen": 1,
+  "why_included": "A long-term switcher's report makes it more interesting than a generic list of alternatives."
+}

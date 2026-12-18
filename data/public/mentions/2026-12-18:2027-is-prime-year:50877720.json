@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended it for Olympiad students because problem setters often build questions around properties of the current year.",
+  "evidence_sources": [
+    {
+      "author": "dmurray",
+      "comment_id": "50933641",
+      "comment_url": "https://news.ycombinator.com/item?id=50933641",
+      "excerpt": "This should be required reading for anyone doing competitive mathematics (Olympiads etc). Problem setters love to use the current year and rely on some property of it.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50877720",
+  "id": "2026-12-18:2027-is-prime-year:50877720",
+  "is_repeat": false,
+  "issue_id": "2026-12-18",
+  "item_id": "2027-is-prime-year",
+  "rank": 6,
+  "seen_at": "2026-12-18T05:18:17+01:00",
+  "source_story_id": "50877720",
+  "source_story_title": "2027 is prime year"
+}

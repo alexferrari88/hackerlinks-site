@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter paired it with an 8\u00d78 depth sensor to build a USB MIDI controller they liked.",
+  "evidence_sources": [
+    {
+      "author": "_spduchamp",
+      "comment_id": "50941445",
+      "comment_url": "https://news.ycombinator.com/item?id=50941445",
+      "context": "first_hand_use",
+      "excerpt": "I connected one of these 8x8 ToF sensors using the Adafruit breakout board version with an QT Py RP2040 and turned it into an awesome little USB MIDI controller.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50937027",
+  "id": "2026-12-18:adafruit-qt-py-rp2040:50937027",
+  "is_repeat": false,
+  "issue_id": "2026-12-18",
+  "item_id": "adafruit-qt-py-rp2040",
+  "rank": 4,
+  "seen_at": "2026-12-18T05:18:17+01:00",
+  "source_story_id": "50937027",
+  "source_story_title": "USB Lidar"
+}

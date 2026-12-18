@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter said they had used OsmAnd exclusively for years and did not miss Google Maps.",
+  "evidence_sources": [
+    {
+      "author": "drnick1",
+      "comment_id": "50944940",
+      "comment_url": "https://news.ycombinator.com/item?id=50944940",
+      "context": "first_hand_use",
+      "excerpt": "I have been using OSMAnd exclusively for years now and don't miss Google Maps in the slightest.",
+      "kind": "recommendation",
+      "parent_comment_id": "50944461"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50928360",
+  "id": "2026-12-18:osmand:50928360",
+  "is_repeat": false,
+  "issue_id": "2026-12-18",
+  "item_id": "osmand",
+  "rank": 3,
+  "seen_at": "2026-12-18T05:18:17+01:00",
+  "source_story_id": "50928360",
+  "source_story_title": "Google Search now forcing login after 30 results"
+}

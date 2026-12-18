@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-18T05:18:17+01:00",
+  "id": "mistral-5-flash",
+  "last_seen_at": "2026-12-18T05:18:17+01:00",
+  "latest_mention_id": "2026-12-18:mistral-5-flash:50940325",
+  "mention_ids": [
+    "2026-12-18:mistral-5-flash:50940325"
+  ],
+  "name": "Mistral 5 Flash",
+  "slug": "mistral-5-flash",
+  "summary": "An open-weight language model for reasoning over long documents.",
+  "thing_url": "https://docs.mistral.ai/models/mistral-5-flash",
+  "times_seen": 1,
+  "why_included": "The first-hand report points to a specific use worth trying: finding holes in a design before building it."
+}

@@ -14389,6 +14389,54 @@
       "first_reported_at": "2026-12-17T05:17:22+01:00",
       "last_reported_at": "2026-12-17T05:17:22+01:00",
       "times_reported": 1
+    },
+    {
+      "name": "Mistral 5 Flash",
+      "first_reported_at": "2026-12-18T05:18:17+01:00",
+      "last_reported_at": "2026-12-18T05:18:17+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Atkinson Hyperlegible",
+      "first_reported_at": "2026-12-18T05:18:17+01:00",
+      "last_reported_at": "2026-12-18T05:18:17+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "OsmAnd",
+      "first_reported_at": "2026-12-18T05:18:17+01:00",
+      "last_reported_at": "2026-12-18T05:18:17+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Adafruit QT Py RP2040",
+      "first_reported_at": "2026-12-18T05:18:17+01:00",
+      "last_reported_at": "2026-12-18T05:18:17+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "The Wisdom Table",
+      "first_reported_at": "2026-12-18T05:18:17+01:00",
+      "last_reported_at": "2026-12-18T05:18:17+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "2027 is prime year!",
+      "first_reported_at": "2026-12-18T05:18:17+01:00",
+      "last_reported_at": "2026-12-18T05:18:17+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "The End of Evangelion",
+      "first_reported_at": "2026-12-18T05:18:17+01:00",
+      "last_reported_at": "2026-12-18T05:18:17+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "One of the Largest Crab Aggregations Ever Recorded",
+      "first_reported_at": "2026-12-18T05:18:17+01:00",
+      "last_reported_at": "2026-12-18T05:18:17+01:00",
+      "times_reported": 1
     }
   ]
 }
