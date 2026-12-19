@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-19T05:33:55+01:00",
+  "id": "zoho-mail",
+  "last_seen_at": "2026-12-19T05:33:55+01:00",
+  "latest_mention_id": "2026-12-19:zoho-mail:50931799",
+  "mention_ids": [
+    "2026-12-19:zoho-mail:50931799"
+  ],
+  "name": "Zoho Mail",
+  "slug": "zoho-mail",
+  "summary": "A hosted email service that lets you use your own domain.",
+  "thing_url": "https://www.zoho.com/mail/custom-domain-email.html",
+  "times_seen": 1,
+  "why_included": "It is an option for keeping a custom address without running a mail server."
+}

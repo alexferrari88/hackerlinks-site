@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-19T05:33:55+01:00",
+  "id": "pcbway-cnc-machining",
+  "last_seen_at": "2026-12-19T05:33:55+01:00",
+  "latest_mention_id": "2026-12-19:pcbway-cnc-machining:50946561",
+  "mention_ids": [
+    "2026-12-19:pcbway-cnc-machining:50946561"
+  ],
+  "name": "PCBWay CNC Machining",
+  "slug": "pcbway-cnc-machining",
+  "summary": "An on-demand CNC machining service for custom metal and plastic parts.",
+  "thing_url": "https://www.pcbway.com/rapid-prototyping/cnc-machining/",
+  "times_seen": 1,
+  "why_included": "It gives hardware builders another quote to compare when lead time matters."
+}

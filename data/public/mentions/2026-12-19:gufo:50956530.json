@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter explicitly recommends Gufo for AMD Strix hardware.",
+  "evidence_sources": [
+    {
+      "author": "9x39",
+      "comment_id": "50960166",
+      "comment_url": "https://news.ycombinator.com/item?id=50960166",
+      "excerpt": "Check out Gufo and the AMD Loom project for Strix.",
+      "kind": "recommendation",
+      "parent_comment_id": "50957891"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50956530",
+  "id": "2026-12-19:gufo:50956530",
+  "is_repeat": false,
+  "issue_id": "2026-12-19",
+  "item_id": "gufo",
+  "rank": 1,
+  "seen_at": "2026-12-19T05:33:55+01:00",
+  "source_story_id": "50956530",
+  "source_story_title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)"
+}

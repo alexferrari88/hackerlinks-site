@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-19T05:33:55+01:00",
+  "id": "gufo",
+  "last_seen_at": "2026-12-19T05:33:55+01:00",
+  "latest_mention_id": "2026-12-19:gufo:50956530",
+  "mention_ids": [
+    "2026-12-19:gufo:50956530"
+  ],
+  "name": "Gufo",
+  "slug": "gufo",
+  "summary": "An open-source engine for running text, vision and audio models on AMD Strix Halo.",
+  "thing_url": "https://gufo.blog/",
+  "times_seen": 1,
+  "why_included": "It gives AMD Strix Halo owners a hardware-specific option for local inference."
+}

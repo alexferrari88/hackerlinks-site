@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "run_date": "2026-12-19",
+  "generated_at": "2026-12-19T05:33:55+01:00",
+  "summary": "HN commenters recommended local AI runners, custom-domain email, prototype manufacturing services, and three things to read, watch, or listen to.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-19.json", "sha256": "38081dd37fb0338941ec958ee81f2c5c55b01f7cc77022f39f83edd359ab5d64", "bytes": 3730956, "crawl_complete": true, "story_count": 30, "comment_count": 6403, "fetched_item_count": 6433, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "Gufo",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://gufo.blog/",
+      "hn_url": "https://news.ycombinator.com/item?id=50956530",
+      "source_story_title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "summary": "An open-source engine for running text, vision and audio models on AMD Strix Halo.",
+      "why_included": "It gives AMD Strix Halo owners a hardware-specific option for local inference.",
+      "evidence": "A commenter explicitly recommends Gufo for AMD Strix hardware.",
+      "evidence_sources": [{"comment_id": "50960166", "comment_url": "https://news.ycombinator.com/item?id=50960166", "author": "9x39", "excerpt": "Check out Gufo and the AMD Loom project for Strix.", "kind": "recommendation", "parent_comment_id": "50957891"}]
+    },
+    {
+      "name": "Lemonade",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://lemonade-server.ai/docs/guide/",
+      "hn_url": "https://news.ycombinator.com/item?id=50956530",
+      "source_story_title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "summary": "A local AI server that exposes models to other apps through an HTTP API.",
+      "why_included": "It lets people change inference backends without committing to a particular chat interface.",
+      "evidence": "A commenter recommends Lemonade to manage inference backends separately from the frontend.",
+      "evidence_sources": [{"comment_id": "50960166", "comment_url": "https://news.ycombinator.com/item?id=50960166", "author": "9x39", "excerpt": "You could install Lemonade for backend orchestration, the Gufo and Loom backends, then your frontend like OpenWebUI or whatever you want to use.", "kind": "recommendation", "parent_comment_id": "50957891"}]
+    },
+    {
+      "name": "uBlock Origin",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://github.com/gorhill/uBlock",
+      "hn_url": "https://news.ycombinator.com/item?id=50950472",
+      "source_story_title": "Ask HN: Should HN have its own /meet page?",
+      "summary": "A browser content blocker with custom rules for hiding specific page elements.",
+      "why_included": "Hiding HN scores is a concrete use for custom filters beyond blocking ads.",
+      "evidence": "A commenter uses uBlock Origin filters to hide their HN karma and comment scores.",
+      "evidence_sources": [{"comment_id": "50954666", "comment_url": "https://news.ycombinator.com/item?id=50954666", "author": "quesera", "excerpt": "UBlock Origin filters to the rescue! :) I use: ! hide karma in topbar news.ycombinator.com###karma:style(display:none;) ! hide comment scoring news.ycombinator.com##.score:style(display:none;)", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": "50954520"}]
+    },
+    {
+      "name": "Zoho Mail",
+      "category": "Email & Communication",
+      "thing_url": "https://www.zoho.com/mail/custom-domain-email.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50931799",
+      "source_story_title": "Gmail \"Send as\" for third-party accounts is staying",
+      "summary": "A hosted email service that lets you use your own domain.",
+      "why_included": "It is an option for keeping a custom address without running a mail server.",
+      "evidence": "A customer describes it as affordable and reliable for their own domain.",
+      "evidence_sources": [{"comment_id": "50946557", "comment_url": "https://news.ycombinator.com/item?id=50946557", "author": "rPlayer6554", "excerpt": "Zoho is very affordable for a custom domain, I use it myself. It’s no BS and solid.", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": "50946287"}]
+    },
+    {
+      "name": "Jami",
+      "category": "Email & Communication",
+      "thing_url": "https://jami.net/",
+      "hn_url": "https://news.ycombinator.com/item?id=50924121",
+      "source_story_title": "Internet Friends",
+      "summary": "An open-source app for encrypted messaging, group chats, and voice and video calls.",
+      "why_included": "It is a private communications option, with the practical catch that friends have to switch too.",
+      "evidence": "A commenter strongly recommends it but says their friends will not switch.",
+      "evidence_sources": [{"comment_id": "50946276", "comment_url": "https://news.ycombinator.com/item?id=50946276", "author": "trashcan_man", "excerpt": "I cannot recommend Jami enough - https://jami.net/ none of my pals will switch, but it checks all of my boxes in a way that makes me tingle.", "kind": "recommendation", "parent_comment_id": "50945146"}]
+    },
+    {
+      "name": "JLCPCB",
+      "category": "Hardware & Making",
+      "thing_url": "https://jlcpcb.com/pcb-assembly",
+      "hn_url": "https://news.ycombinator.com/item?id=50946561",
+      "source_story_title": "My first hardware project in Shenzhen",
+      "summary": "An online service that fabricates circuit boards and mounts surface-mount components.",
+      "why_included": "The LCSC catalog integration reduces the parts-sourcing work on a first prototype.",
+      "evidence": "A hardware builder praises the beginner-friendly workflow for fabrication and assembly with LCSC parts.",
+      "evidence_sources": [{"comment_id": "50948224", "comment_url": "https://news.ycombinator.com/item?id=50948224", "author": "vimalbhalodia", "excerpt": "JLCPCB for PCB fabrication + SMT assembly using the LCSC parts catalog is an incredibly smooth and beginner-friendly experience.", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": null}]
+    },
+    {
+      "name": "PCBWay CNC Machining",
+      "category": "Hardware & Making",
+      "thing_url": "https://www.pcbway.com/rapid-prototyping/cnc-machining/",
+      "hn_url": "https://news.ycombinator.com/item?id=50946561",
+      "source_story_title": "My first hardware project in Shenzhen",
+      "summary": "An on-demand CNC machining service for custom metal and plastic parts.",
+      "why_included": "It gives hardware builders another quote to compare when lead time matters.",
+      "evidence": "A commenter who switched to PCBWay reports faster turnaround at similar price and quality.",
+      "evidence_sources": [{"comment_id": "50948224", "comment_url": "https://news.ycombinator.com/item?id=50948224", "author": "vimalbhalodia", "excerpt": "Switched to PCBWay for CNC and same prices, same quality, but faster turnarounds.", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": null}]
+    },
+    {
+      "name": "Achewood",
+      "category": "Reads, Watches & Listening",
+      "thing_url": "https://achewood.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50924121",
+      "source_story_title": "Internet Friends",
+      "summary": "Chris Onstad’s absurdist webcomic about a group of talking animals.",
+      "why_included": "The recommendation singles out the writing, not just nostalgia for old webcomics.",
+      "evidence": "A reader counts some of the comic’s writing among their favorite prose of the century.",
+      "evidence_sources": [{"comment_id": "50938755", "comment_url": "https://news.ycombinator.com/item?id=50938755", "author": "lopsotronic", "excerpt": "Achewood contains some of my favorite English language prose of the 21st Century.", "kind": "recommendation", "context": "first_hand_use", "parent_comment_id": "50931078"}]
+    },
+    {
+      "name": "you deserve a break... (relaxing omori music w/ gentle rain)",
+      "category": "Reads, Watches & Listening",
+      "thing_url": "https://www.youtube.com/watch?v=9uD5PfvDGVg",
+      "hn_url": "https://news.ycombinator.com/item?id=50924121",
+      "source_story_title": "Internet Friends",
+      "summary": "An eight-hour mix of OMORI soundtrack selections layered with gentle rainfall.",
+      "why_included": "It is an unusually specific soundtrack recommendation for reading a comic about old online friendships.",
+      "evidence": "A commenter recommends playing this exact mix while reading the xkcd comic.",
+      "evidence_sources": [{"comment_id": "50953060", "comment_url": "https://news.ycombinator.com/item?id=50953060", "author": "_345", "excerpt": "Highly recommend playing this while you read this xkcd:", "kind": "recommendation", "parent_comment_id": null}]
+    },
+    {
+      "name": "Merkle Tree Certificates: Solving the PQ Certificate Problem in TLS",
+      "category": "Reads, Watches & Listening",
+      "thing_url": "https://www.youtube.com/watch?v=xcEw9otFUVY",
+      "hn_url": "https://news.ycombinator.com/item?id=50942178",
+      "source_story_title": "Magnolia, a free post-quantum CA operated in Europe",
+      "summary": "Benjamin Rothenberger’s talk on keeping TLS handshakes compact with post-quantum certificates.",
+      "why_included": "It explains the deployment problem that Merkle Tree Certificates are meant to solve.",
+      "evidence": "A commenter links the talk as an excellent introduction for newcomers to Merkle Tree Certificates.",
+      "evidence_sources": [{"comment_id": "50943695", "comment_url": "https://news.ycombinator.com/item?id=50943695", "author": "dbrgn", "excerpt": "For those not yet familiar with Merkle Tree Certificates (MTCs): Here's an excellent intro", "kind": "recommendation", "parent_comment_id": null}]
+    }
+  ],
+  "telegram_footer": "10 items surfaced | 30/30 current front-page stories processed | history + run artifact updated"
+}

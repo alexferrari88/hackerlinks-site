@@ -1,0 +1,23 @@
+{
+  "evidence": "A customer describes it as affordable and reliable for their own domain.",
+  "evidence_sources": [
+    {
+      "author": "rPlayer6554",
+      "comment_id": "50946557",
+      "comment_url": "https://news.ycombinator.com/item?id=50946557",
+      "context": "first_hand_use",
+      "excerpt": "Zoho is very affordable for a custom domain, I use it myself. It\u2019s no BS and solid.",
+      "kind": "recommendation",
+      "parent_comment_id": "50946287"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50931799",
+  "id": "2026-12-19:zoho-mail:50931799",
+  "is_repeat": false,
+  "issue_id": "2026-12-19",
+  "item_id": "zoho-mail",
+  "rank": 4,
+  "seen_at": "2026-12-19T05:33:55+01:00",
+  "source_story_id": "50931799",
+  "source_story_title": "Gmail \"Send as\" for third-party accounts is staying"
+}

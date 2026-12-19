@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter who switched to PCBWay reports faster turnaround at similar price and quality.",
+  "evidence_sources": [
+    {
+      "author": "vimalbhalodia",
+      "comment_id": "50948224",
+      "comment_url": "https://news.ycombinator.com/item?id=50948224",
+      "context": "first_hand_use",
+      "excerpt": "Switched to PCBWay for CNC and same prices, same quality, but faster turnarounds.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50946561",
+  "id": "2026-12-19:pcbway-cnc-machining:50946561",
+  "is_repeat": false,
+  "issue_id": "2026-12-19",
+  "item_id": "pcbway-cnc-machining",
+  "rank": 7,
+  "seen_at": "2026-12-19T05:33:55+01:00",
+  "source_story_id": "50946561",
+  "source_story_title": "My first hardware project in Shenzhen"
+}

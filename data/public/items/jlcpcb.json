@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-19T05:33:55+01:00",
+  "id": "jlcpcb",
+  "last_seen_at": "2026-12-19T05:33:55+01:00",
+  "latest_mention_id": "2026-12-19:jlcpcb:50946561",
+  "mention_ids": [
+    "2026-12-19:jlcpcb:50946561"
+  ],
+  "name": "JLCPCB",
+  "slug": "jlcpcb",
+  "summary": "An online service that fabricates circuit boards and mounts surface-mount components.",
+  "thing_url": "https://jlcpcb.com/pcb-assembly",
+  "times_seen": 1,
+  "why_included": "The LCSC catalog integration reduces the parts-sourcing work on a first prototype."
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-19T05:33:55+01:00",
+  "id": "lemonade",
+  "last_seen_at": "2026-12-19T05:33:55+01:00",
+  "latest_mention_id": "2026-12-19:lemonade:50956530",
+  "mention_ids": [
+    "2026-12-19:lemonade:50956530"
+  ],
+  "name": "Lemonade",
+  "slug": "lemonade",
+  "summary": "A local AI server that exposes models to other apps through an HTTP API.",
+  "thing_url": "https://lemonade-server.ai/docs/guide/",
+  "times_seen": 1,
+  "why_included": "It lets people change inference backends without committing to a particular chat interface."
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "A reader counts some of the comic\u2019s writing among their favorite prose of the century.",
+  "evidence_sources": [
+    {
+      "author": "lopsotronic",
+      "comment_id": "50938755",
+      "comment_url": "https://news.ycombinator.com/item?id=50938755",
+      "context": "first_hand_use",
+      "excerpt": "Achewood contains some of my favorite English language prose of the 21st Century.",
+      "kind": "recommendation",
+      "parent_comment_id": "50931078"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50924121",
+  "id": "2026-12-19:achewood:50924121",
+  "is_repeat": false,
+  "issue_id": "2026-12-19",
+  "item_id": "achewood",
+  "rank": 8,
+  "seen_at": "2026-12-19T05:33:55+01:00",
+  "source_story_id": "50924121",
+  "source_story_title": "Internet Friends"
+}

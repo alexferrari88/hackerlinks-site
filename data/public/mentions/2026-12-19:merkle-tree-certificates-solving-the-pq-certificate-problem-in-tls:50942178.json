@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter links the talk as an excellent introduction for newcomers to Merkle Tree Certificates.",
+  "evidence_sources": [
+    {
+      "author": "dbrgn",
+      "comment_id": "50943695",
+      "comment_url": "https://news.ycombinator.com/item?id=50943695",
+      "excerpt": "For those not yet familiar with Merkle Tree Certificates (MTCs): Here's an excellent intro",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50942178",
+  "id": "2026-12-19:merkle-tree-certificates-solving-the-pq-certificate-problem-in-tls:50942178",
+  "is_repeat": false,
+  "issue_id": "2026-12-19",
+  "item_id": "merkle-tree-certificates-solving-the-pq-certificate-problem-in-tls",
+  "rank": 10,
+  "seen_at": "2026-12-19T05:33:55+01:00",
+  "source_story_id": "50942178",
+  "source_story_title": "Magnolia, a free post-quantum CA operated in Europe"
+}

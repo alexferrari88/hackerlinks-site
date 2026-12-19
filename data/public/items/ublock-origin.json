@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-19T05:33:55+01:00",
+  "id": "ublock-origin",
+  "last_seen_at": "2026-12-19T05:33:55+01:00",
+  "latest_mention_id": "2026-12-19:ublock-origin:50950472",
+  "mention_ids": [
+    "2026-12-19:ublock-origin:50950472"
+  ],
+  "name": "uBlock Origin",
+  "slug": "ublock-origin",
+  "summary": "A browser content blocker with custom rules for hiding specific page elements.",
+  "thing_url": "https://github.com/gorhill/uBlock",
+  "times_seen": 1,
+  "why_included": "Hiding HN scores is a concrete use for custom filters beyond blocking ads."
+}

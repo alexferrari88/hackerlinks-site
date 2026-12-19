@@ -14437,6 +14437,66 @@
       "first_reported_at": "2026-12-18T05:18:17+01:00",
       "last_reported_at": "2026-12-18T05:18:17+01:00",
       "times_reported": 1
+    },
+    {
+      "name": "Gufo",
+      "first_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "last_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Lemonade",
+      "first_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "last_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "uBlock Origin",
+      "first_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "last_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Zoho Mail",
+      "first_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "last_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Jami",
+      "first_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "last_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "JLCPCB",
+      "first_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "last_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "PCBWay CNC Machining",
+      "first_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "last_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Achewood",
+      "first_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "last_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "you deserve a break... (relaxing omori music w/ gentle rain)",
+      "first_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "last_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Merkle Tree Certificates: Solving the PQ Certificate Problem in TLS",
+      "first_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "last_reported_at": "2026-12-19T05:36:44.634297+01:00",
+      "times_reported": 1
     }
   ]
 }
