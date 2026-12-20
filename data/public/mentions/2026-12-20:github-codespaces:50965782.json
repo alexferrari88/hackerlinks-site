@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter found it worked reasonably well for coding interviews instead of pairing on a dev laptop.",
+  "evidence_sources": [
+    {
+      "author": "mnahkies",
+      "comment_id": "50969694",
+      "comment_url": "https://news.ycombinator.com/item?id=50969694",
+      "context": "first_hand_use",
+      "excerpt": "rather than pairing directly on a dev laptop, which I found to work reasonably well.",
+      "kind": "recommendation",
+      "parent_comment_id": "50969032"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50965782",
+  "id": "2026-12-20:github-codespaces:50965782",
+  "is_repeat": false,
+  "issue_id": "2026-12-20",
+  "item_id": "github-codespaces",
+  "rank": 1,
+  "seen_at": "2026-12-20T05:17:04+01:00",
+  "source_story_id": "50965782",
+  "source_story_title": "1Password to stop using Linux devices after fake job interview led to breach"
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-20T05:17:04+01:00",
+  "id": "cloudflare-registrar",
+  "last_seen_at": "2026-12-20T05:17:04+01:00",
+  "latest_mention_id": "2026-12-20:cloudflare-registrar:50962809",
+  "mention_ids": [
+    "2026-12-20:cloudflare-registrar:50962809"
+  ],
+  "name": "Cloudflare Registrar",
+  "slug": "cloudflare-registrar",
+  "summary": "A domain registrar that sells registrations, transfers, and renewals at cost.",
+  "thing_url": "https://www.cloudflare.com/domains/",
+  "times_seen": 1,
+  "why_included": "It gives anyone shopping for a registrar a concrete pricing benchmark."
+}

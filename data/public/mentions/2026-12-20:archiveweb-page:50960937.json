@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter suggested recording browser interactions such as filling in forms.",
+  "evidence_sources": [
+    {
+      "author": "Onavo",
+      "comment_id": "50962203",
+      "comment_url": "https://news.ycombinator.com/item?id=50962203",
+      "excerpt": "Here's an example, filling forms. Use something like",
+      "kind": "recommendation",
+      "parent_comment_id": "50961207"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50960937",
+  "id": "2026-12-20:archiveweb-page:50960937",
+  "is_repeat": false,
+  "issue_id": "2026-12-20",
+  "item_id": "archiveweb-page",
+  "rank": 2,
+  "seen_at": "2026-12-20T05:17:04+01:00",
+  "source_story_id": "50960937",
+  "source_story_title": "Ask HN: How can one help improve open models?"
+}

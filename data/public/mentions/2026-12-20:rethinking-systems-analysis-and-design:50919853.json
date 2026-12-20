@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter recommends starting with this title and says they keep returning to it in their engineering career.",
+  "evidence_sources": [
+    {
+      "author": "sconklin",
+      "comment_id": "50966304",
+      "comment_url": "https://news.ycombinator.com/item?id=50966304",
+      "context": "first_hand_use",
+      "excerpt": "My recommended starting point is \"Rethinking Systems Analysis and Design\", which doesn't often appear on lists of his recommended works. It's the one I keep coming back to as a professional engineer.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50919853",
+  "id": "2026-12-20:rethinking-systems-analysis-and-design:50919853",
+  "is_repeat": false,
+  "issue_id": "2026-12-20",
+  "item_id": "rethinking-systems-analysis-and-design",
+  "rank": 8,
+  "seen_at": "2026-12-20T05:17:04+01:00",
+  "source_story_id": "50919853",
+  "source_story_title": "The Missing IBM Slides"
+}

@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter praised the design and noted that its keyboard and wide screen resembled their own ideas for a modern NEC PC-8201.",
+  "evidence_sources": [
+    {
+      "author": "mft_",
+      "comment_id": "50966885",
+      "comment_url": "https://news.ycombinator.com/item?id=50966885",
+      "excerpt": "I\u2019ve been thinking of a modern remake of the 8201 off and in for years now, and had roughly designed something looking remarkably similar to the Lisperati, even down to the mechanical keyboard and superwide screen.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50952429",
+  "id": "2026-12-20:lisperati-1000:50952429",
+  "is_repeat": false,
+  "issue_id": "2026-12-20",
+  "item_id": "lisperati-1000",
+  "rank": 5,
+  "seen_at": "2026-12-20T05:17:04+01:00",
+  "source_story_id": "50952429",
+  "source_story_title": "Lisperati 1000 DIY handheld computer (2021)"
+}

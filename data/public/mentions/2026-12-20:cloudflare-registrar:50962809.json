@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter called it the best registrar they had used.",
+  "evidence_sources": [
+    {
+      "author": "matheusmoreira",
+      "comment_id": "50964231",
+      "comment_url": "https://news.ycombinator.com/item?id=50964231",
+      "context": "first_hand_use",
+      "excerpt": "Cloudflare's registrar is the best I've used.",
+      "kind": "recommendation",
+      "parent_comment_id": "50963871"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50962809",
+  "id": "2026-12-20:cloudflare-registrar:50962809",
+  "is_repeat": false,
+  "issue_id": "2026-12-20",
+  "item_id": "cloudflare-registrar",
+  "rank": 3,
+  "seen_at": "2026-12-20T05:17:04+01:00",
+  "source_story_id": "50962809",
+  "source_story_title": "Wix refunded my com domain transfer, locked my account, and now claims ownership"
+}

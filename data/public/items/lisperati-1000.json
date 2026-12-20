@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-20T05:17:04+01:00",
+  "id": "lisperati-1000",
+  "last_seen_at": "2026-12-20T05:17:04+01:00",
+  "latest_mention_id": "2026-12-20:lisperati-1000:50952429",
+  "mention_ids": [
+    "2026-12-20:lisperati-1000:50952429"
+  ],
+  "name": "Lisperati 1000",
+  "slug": "lisperati-1000",
+  "summary": "A DIY handheld computer with a 3D-printed shell, mechanical keyboard, and ultrawide screen.",
+  "thing_url": "https://github.com/drcode/lisperati-1000-diy",
+  "times_seen": 1,
+  "why_included": "The published build instructions make this an unusually approachable retro handheld project."
+}

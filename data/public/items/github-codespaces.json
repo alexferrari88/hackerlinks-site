@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-20T05:17:04+01:00",
+  "id": "github-codespaces",
+  "last_seen_at": "2026-12-20T05:17:04+01:00",
+  "latest_mention_id": "2026-12-20:github-codespaces:50965782",
+  "mention_ids": [
+    "2026-12-20:github-codespaces:50965782"
+  ],
+  "name": "GitHub Codespaces",
+  "slug": "github-codespaces",
+  "summary": "Hosted development environments you can open in a browser.",
+  "thing_url": "https://github.com/features/codespaces/",
+  "times_seen": 1,
+  "why_included": "A practical way to run coding interviews away from a developer's laptop."
+}

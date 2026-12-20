@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-20T05:17:04+01:00",
+  "id": "archiveweb-page",
+  "last_seen_at": "2026-12-20T05:17:04+01:00",
+  "latest_mention_id": "2026-12-20:archiveweb-page:50960937",
+  "mention_ids": [
+    "2026-12-20:archiveweb-page:50960937"
+  ],
+  "name": "ArchiveWeb.page",
+  "slug": "archiveweb-page",
+  "summary": "A browser extension and desktop app for recording and replaying interactive web pages.",
+  "thing_url": "https://github.com/webrecorder/archiveweb.page",
+  "times_seen": 1,
+  "why_included": "It captures interactions that a screenshot would miss."
+}

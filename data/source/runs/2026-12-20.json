@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "run_date": "2026-12-20",
+  "generated_at": "2026-12-20T05:17:04+01:00",
+  "summary": "HN commenters recommend browser-based coding interviews, a DIY handheld, a collection of playable drum machines, and more.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "9 items surfaced | 30/30 current front-page stories processed | run artifact updated; history not updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-20.json", "sha256": "3a035771edbb903e774b4bfd17babbc29826ba4e3e15e182fc8434d6f541e00a", "bytes": 3618697, "crawl_complete": true, "story_count": 30, "comment_count": 6034, "fetched_item_count": 6064, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "GitHub Codespaces", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/features/codespaces/", "hn_url": "https://news.ycombinator.com/item?id=50965782", "source_story_title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "summary": "Hosted development environments you can open in a browser.", "why_included": "A practical way to run coding interviews away from a developer's laptop.", "evidence": "A commenter found it worked reasonably well for coding interviews instead of pairing on a dev laptop.",
+      "evidence_sources": [{"comment_id":"50969694","comment_url":"https://news.ycombinator.com/item?id=50969694","author":"mnahkies","excerpt":"rather than pairing directly on a dev laptop, which I found to work reasonably well.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50969032"}]
+    },
+    {
+      "name": "ArchiveWeb.page", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/webrecorder/archiveweb.page", "hn_url": "https://news.ycombinator.com/item?id=50960937", "source_story_title": "Ask HN: How can one help improve open models?",
+      "summary": "A browser extension and desktop app for recording and replaying interactive web pages.", "why_included": "It captures interactions that a screenshot would miss.", "evidence": "A commenter suggested recording browser interactions such as filling in forms.",
+      "evidence_sources": [{"comment_id":"50962203","comment_url":"https://news.ycombinator.com/item?id=50962203","author":"Onavo","excerpt":"Here's an example, filling forms. Use something like","kind":"recommendation","parent_comment_id":"50961207"}]
+    },
+    {
+      "name": "Cloudflare Registrar", "category": "Dev Tools & Workflows", "thing_url": "https://www.cloudflare.com/domains/", "hn_url": "https://news.ycombinator.com/item?id=50962809", "source_story_title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "summary": "A domain registrar that sells registrations, transfers, and renewals at cost.", "why_included": "It gives anyone shopping for a registrar a concrete pricing benchmark.", "evidence": "A commenter called it the best registrar they had used.",
+      "evidence_sources": [{"comment_id":"50964231","comment_url":"https://news.ycombinator.com/item?id=50964231","author":"matheusmoreira","excerpt":"Cloudflare's registrar is the best I've used.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50963871"}]
+    },
+    {
+      "name": "JAWS", "category": "Accessibility", "thing_url": "https://www.freedomscientific.com/products/software/jaws", "hn_url": "https://news.ycombinator.com/item?id=50965110", "source_story_title": "What code looks like when you're blind",
+      "summary": "A Windows screen reader that outputs on-screen text as speech or braille.", "why_included": "A blind engineer's account shows why familiar screen-reader shortcuts matter for coding.", "evidence": "A blind engineer prefers JAWS over NVDA because its familiar keystrokes and features let them work more efficiently.",
+      "evidence_sources": [{"comment_id":"50972730","comment_url":"https://news.ycombinator.com/item?id=50972730","author":"monatis","excerpt":"I'm a JAWS guy instead of NVDA because I'm so accustomed to its keystrokes and functionalities since my childhood that switching to another screen reader with different concepts ruins my efficiency.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Lisperati 1000", "category": "Hardware & Repair", "thing_url": "https://github.com/drcode/lisperati-1000-diy", "hn_url": "https://news.ycombinator.com/item?id=50952429", "source_story_title": "Lisperati 1000 DIY handheld computer (2021)",
+      "summary": "A DIY handheld computer with a 3D-printed shell, mechanical keyboard, and ultrawide screen.", "why_included": "The published build instructions make this an unusually approachable retro handheld project.", "evidence": "A commenter praised the design and noted that its keyboard and wide screen resembled their own ideas for a modern NEC PC-8201.",
+      "evidence_sources": [{"comment_id":"50966885","comment_url":"https://news.ycombinator.com/item?id=50966885","author":"mft_","excerpt":"I’ve been thinking of a modern remake of the 8201 off and in for years now, and had roughly designed something looking remarkably similar to the Lisperati, even down to the mechanical keyboard and superwide screen.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Back Market", "category": "Hardware & Repair", "thing_url": "https://www.backmarket.nl/nl-nl", "hn_url": "https://news.ycombinator.com/item?id=50964784", "source_story_title": "The wastefulness of tech",
+      "summary": "A marketplace for refurbished phones, laptops, and other consumer electronics.", "why_included": "It earned a firsthand recommendation from someone who kept their refurbished phone for years.", "evidence": "A commenter recommended the marketplace after four years with a Samsung phone they bought there.",
+      "evidence_sources": [{"comment_id":"50966351","comment_url":"https://news.ycombinator.com/item?id=50966351","author":"steinwinde","excerpt":"This is a Samsung A7 from 2018, which I bought 4 years ago via Back Market (which I very much recommend to anyone living in a country where they operate).","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50965151"}]
+    },
+    {
+      "name": "10,000 Drum Machines", "category": "Books, Media & Web", "thing_url": "https://10kdrummachines.com/", "hn_url": "https://news.ycombinator.com/item?id=50956647", "source_story_title": "Bongo Cat",
+      "summary": "A growing collection of experimental drum machines you can play in your browser.", "why_included": "It offers a hands-on tour of unusual approaches to making beats.", "evidence": "A commenter singled out this collection as a favorite example of making sound on the web.",
+      "evidence_sources": [{"comment_id":"50958810","comment_url":"https://news.ycombinator.com/item?id=50958810","author":"gregsadetsky","excerpt":"it's a tad different, but in terms of web sound making I adooooooooore https://10kdrummachines.com/","kind":"recommendation","parent_comment_id":"50958492"}]
+    },
+    {
+      "name": "Rethinking Systems Analysis and Design", "category": "Books, Media & Web", "thing_url": "https://leanpub.com/rethinkingsystemsanalysisanddesign", "hn_url": "https://news.ycombinator.com/item?id=50919853", "source_story_title": "The Missing IBM Slides",
+      "summary": "Gerald Weinberg's essays on complexity, observation, and tradeoffs in systems design.", "why_included": "A working engineer recommends it as a starting point for Weinberg's books.", "evidence": "A commenter recommends starting with this title and says they keep returning to it in their engineering career.",
+      "evidence_sources": [{"comment_id":"50966304","comment_url":"https://news.ycombinator.com/item?id=50966304","author":"sconklin","excerpt":"My recommended starting point is \"Rethinking Systems Analysis and Design\", which doesn't often appear on lists of his recommended works. It's the one I keep coming back to as a professional engineer.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "absorptions", "category": "Books, Media & Web", "thing_url": "https://www.windytan.com/", "hn_url": "https://news.ycombinator.com/item?id=50915620", "source_story_title": "Ultrasonic Investigations in Shopping Centres (2024)",
+      "summary": "Oona Räisänen's blog about the sounds and signals hiding in everyday life.", "why_included": "The recommendation is for the whole archive, not just the shopping-centre article.", "evidence": "A longtime fan recommends the blog's wider archive for its technical investigations of everyday phenomena.",
+      "evidence_sources": [{"comment_id":"50960609","comment_url":"https://news.ycombinator.com/item?id=50960609","author":"jcims","excerpt":"If you enjoyed this one, def recommend reading any of her other posts. So many interesting deep dives into curiosities of the ambient world backed with very satisfying technical analysis.","kind":"recommendation","parent_comment_id":null}]
+    }
+  ]
+}

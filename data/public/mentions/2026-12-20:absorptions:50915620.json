@@ -1,0 +1,22 @@
+{
+  "evidence": "A longtime fan recommends the blog's wider archive for its technical investigations of everyday phenomena.",
+  "evidence_sources": [
+    {
+      "author": "jcims",
+      "comment_id": "50960609",
+      "comment_url": "https://news.ycombinator.com/item?id=50960609",
+      "excerpt": "If you enjoyed this one, def recommend reading any of her other posts. So many interesting deep dives into curiosities of the ambient world backed with very satisfying technical analysis.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50915620",
+  "id": "2026-12-20:absorptions:50915620",
+  "is_repeat": false,
+  "issue_id": "2026-12-20",
+  "item_id": "absorptions",
+  "rank": 9,
+  "seen_at": "2026-12-20T05:17:04+01:00",
+  "source_story_id": "50915620",
+  "source_story_title": "Ultrasonic Investigations in Shopping Centres (2024)"
+}

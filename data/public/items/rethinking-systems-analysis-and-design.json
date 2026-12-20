@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-20T05:17:04+01:00",
+  "id": "rethinking-systems-analysis-and-design",
+  "last_seen_at": "2026-12-20T05:17:04+01:00",
+  "latest_mention_id": "2026-12-20:rethinking-systems-analysis-and-design:50919853",
+  "mention_ids": [
+    "2026-12-20:rethinking-systems-analysis-and-design:50919853"
+  ],
+  "name": "Rethinking Systems Analysis and Design",
+  "slug": "rethinking-systems-analysis-and-design",
+  "summary": "Gerald Weinberg's essays on complexity, observation, and tradeoffs in systems design.",
+  "thing_url": "https://leanpub.com/rethinkingsystemsanalysisanddesign",
+  "times_seen": 1,
+  "why_included": "A working engineer recommends it as a starting point for Weinberg's books."
+}

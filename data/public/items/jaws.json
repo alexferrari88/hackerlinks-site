@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-20T05:17:04+01:00",
+  "id": "jaws",
+  "last_seen_at": "2026-12-20T05:17:04+01:00",
+  "latest_mention_id": "2026-12-20:jaws:50965110",
+  "mention_ids": [
+    "2026-12-20:jaws:50965110"
+  ],
+  "name": "JAWS",
+  "slug": "jaws",
+  "summary": "A Windows screen reader that outputs on-screen text as speech or braille.",
+  "thing_url": "https://www.freedomscientific.com/products/software/jaws",
+  "times_seen": 1,
+  "why_included": "A blind engineer's account shows why familiar screen-reader shortcuts matter for coding."
+}

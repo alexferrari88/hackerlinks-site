@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter recommended the marketplace after four years with a Samsung phone they bought there.",
+  "evidence_sources": [
+    {
+      "author": "steinwinde",
+      "comment_id": "50966351",
+      "comment_url": "https://news.ycombinator.com/item?id=50966351",
+      "context": "first_hand_use",
+      "excerpt": "This is a Samsung A7 from 2018, which I bought 4 years ago via Back Market (which I very much recommend to anyone living in a country where they operate).",
+      "kind": "recommendation",
+      "parent_comment_id": "50965151"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50964784",
+  "id": "2026-12-20:back-market:50964784",
+  "is_repeat": false,
+  "issue_id": "2026-12-20",
+  "item_id": "back-market",
+  "rank": 6,
+  "seen_at": "2026-12-20T05:17:04+01:00",
+  "source_story_id": "50964784",
+  "source_story_title": "The wastefulness of tech"
+}
