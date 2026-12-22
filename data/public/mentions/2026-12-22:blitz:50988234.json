@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter who used Blitz recommends the approach for embedding a small web UI.",
+  "evidence_sources": [
+    {
+      "author": "torginus",
+      "comment_id": "50992494",
+      "comment_url": "https://news.ycombinator.com/item?id=50992494",
+      "context": "first_hand_use",
+      "excerpt": "Anyone embedding a web browser for a bit of UI should really consider this approach.",
+      "kind": "recommendation",
+      "parent_comment_id": "50990871"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50988234",
+  "id": "2026-12-22:blitz:50988234",
+  "is_repeat": false,
+  "issue_id": "2026-12-22",
+  "item_id": "blitz",
+  "rank": 1,
+  "seen_at": "2026-12-22T05:16:35+01:00",
+  "source_story_id": "50988234",
+  "source_story_title": "Working on Servo and improving the web platform for everyone"
+}

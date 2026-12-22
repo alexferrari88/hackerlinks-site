@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-22T05:16:35+01:00",
+  "id": "the-man-who-killed-google-search",
+  "last_seen_at": "2026-12-22T05:16:35+01:00",
+  "latest_mention_id": "2026-12-22:the-man-who-killed-google-search:50984976",
+  "mention_ids": [
+    "2026-12-22:the-man-who-killed-google-search:50984976"
+  ],
+  "name": "The Man Who Killed Google Search",
+  "slug": "the-man-who-killed-google-search",
+  "summary": "An Ed Zitron essay tracing Google Search\u2019s decline through internal fights over growth.",
+  "thing_url": "https://www.wheresyoured.at/the-men-who-killed-google/",
+  "times_seen": 1,
+  "why_included": "It offers an account of why Search quality may have slipped before AI answers arrived."
+}

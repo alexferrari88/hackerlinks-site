@@ -1,0 +1,22 @@
+{
+  "evidence": "A darktable commenter singles out Spektrafilm as a release highlight and explicitly recommends trying it.",
+  "evidence_sources": [
+    {
+      "author": "KnightHawk3",
+      "comment_id": "50992145",
+      "comment_url": "https://news.ycombinator.com/item?id=50992145",
+      "excerpt": "Spektrafilm and HDR are all massive highlights. If you haven't played with Spektrafilm before, I highly recommend it.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50991037",
+  "id": "2026-12-22:spektrafilm:50991037",
+  "is_repeat": false,
+  "issue_id": "2026-12-22",
+  "item_id": "spektrafilm",
+  "rank": 5,
+  "seen_at": "2026-12-22T05:16:35+01:00",
+  "source_story_id": "50991037",
+  "source_story_title": "Darktable 5.8"
+}

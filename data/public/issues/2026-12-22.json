@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T05:16:35+01:00",
+  "headline": "8 interesting things surfaced from HN on 2026-12-22",
+  "id": "2026-12-22",
+  "mention_ids": [
+    "2026-12-22:blitz:50988234",
+    "2026-12-22:handoff:50996047",
+    "2026-12-22:agentsinthecloud:50993391",
+    "2026-12-22:aphera:50991037",
+    "2026-12-22:spektrafilm:50991037",
+    "2026-12-22:ting:50984976",
+    "2026-12-22:the-man-who-killed-google-search:50984976",
+    "2026-12-22:pivot-to-ai:50991112"
+  ],
+  "summary": {
+    "items_surfaced": 8,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

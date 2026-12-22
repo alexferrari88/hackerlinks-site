@@ -1,0 +1,22 @@
+{
+  "evidence": "A developer praised AgentsInTheCloud and made a personal fork of it.",
+  "evidence_sources": [
+    {
+      "author": "rcarmo",
+      "comment_id": "50994294",
+      "comment_url": "https://news.ycombinator.com/item?id=50994294",
+      "excerpt": "I do both piclaw and kintsugi (my personal fork of Lucas' amazing Agents In The Cloud)",
+      "kind": "recommendation",
+      "parent_comment_id": "50993689"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50993391",
+  "id": "2026-12-22:agentsinthecloud:50993391",
+  "is_repeat": false,
+  "issue_id": "2026-12-22",
+  "item_id": "agentsinthecloud",
+  "rank": 3,
+  "seen_at": "2026-12-22T05:16:35+01:00",
+  "source_story_id": "50993391",
+  "source_story_title": "Pi Roam"
+}

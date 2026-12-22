@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommends the essay in a discussion about when Google Search quality declined.",
+  "evidence_sources": [
+    {
+      "author": "Forgeties79",
+      "comment_id": "50990426",
+      "comment_url": "https://news.ycombinator.com/item?id=50990426",
+      "excerpt": "There was an inflection point. Great piece on it",
+      "kind": "recommendation",
+      "parent_comment_id": "50985703"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50984976",
+  "id": "2026-12-22:the-man-who-killed-google-search:50984976",
+  "is_repeat": false,
+  "issue_id": "2026-12-22",
+  "item_id": "the-man-who-killed-google-search",
+  "rank": 7,
+  "seen_at": "2026-12-22T05:16:35+01:00",
+  "source_story_id": "50984976",
+  "source_story_title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks"
+}

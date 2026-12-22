@@ -1,0 +1,23 @@
+{
+  "evidence": "A user found committed Markdown handoffs effective for long-running work and uses them after significant changes.",
+  "evidence_sources": [
+    {
+      "author": "sillysaurusx",
+      "comment_id": "51000519",
+      "comment_url": "https://news.ycombinator.com/item?id=51000519",
+      "context": "first_hand_use",
+      "excerpt": "It\u2019s been extremely effective at long term work. Whenever the model does anything significant, I tell it to \u201chandoff and commit\u201d and it puts its thoughts into a markdown file.",
+      "kind": "recommendation",
+      "parent_comment_id": "51000164"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50996047",
+  "id": "2026-12-22:handoff:50996047",
+  "is_repeat": false,
+  "issue_id": "2026-12-22",
+  "item_id": "handoff",
+  "rank": 2,
+  "seen_at": "2026-12-22T05:16:35+01:00",
+  "source_story_id": "50996047",
+  "source_story_title": "Upload your agent logs to accelerate open-source LLM research"
+}

@@ -1,0 +1,111 @@
+{
+  "version": 2,
+  "run_date": "2026-12-22",
+  "generated_at": "2026-12-22T05:16:35+01:00",
+  "summary": "Eight comment-backed finds, from an embeddable HTML renderer and a film simulator to a voltage sensor and two reads on the tech industry.",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {
+    "frontpage_url": "https://news.ycombinator.com/front",
+    "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-22.json",
+    "sha256": "1d80dcdac927a64b6e6a844ddb455951797f9fd6f2f8c02e722ba3af760e6461",
+    "bytes": 6009327,
+    "crawl_complete": true,
+    "story_count": 30,
+    "comment_count": 9764,
+    "fetched_item_count": 9794,
+    "fetch_error_count": 0
+  },
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "8 items surfaced | 30/30 current front-page stories processed | run artifact saved; history not updated",
+  "items": [
+    {
+      "name": "Blitz",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://github.com/DioxusLabs/blitz",
+      "hn_url": "https://news.ycombinator.com/item?id=50988234",
+      "source_story_title": "Working on Servo and improving the web platform for everyone",
+      "summary": "An embeddable HTML and CSS renderer for apps that don’t need a full browser.",
+      "why_included": "It’s worth considering when a small part of an app needs web rendering.",
+      "evidence": "A commenter who used Blitz recommends the approach for embedding a small web UI.",
+      "evidence_sources": [{"comment_id":"50992494","comment_url":"https://news.ycombinator.com/item?id=50992494","author":"torginus","excerpt":"Anyone embedding a web browser for a bit of UI should really consider this approach.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50990871"}]
+    },
+    {
+      "name": "/handoff",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://shawwn.net/handoff",
+      "hn_url": "https://news.ycombinator.com/item?id=50996047",
+      "source_story_title": "Upload your agent logs to accelerate open-source LLM research",
+      "summary": "A Claude Code skill that commits project decisions and failed attempts as Markdown notes.",
+      "why_included": "It makes the reasoning behind an agent’s work available to later sessions.",
+      "evidence": "A user found committed Markdown handoffs effective for long-running work and uses them after significant changes.",
+      "evidence_sources": [{"comment_id":"51000519","comment_url":"https://news.ycombinator.com/item?id=51000519","author":"sillysaurusx","excerpt":"It’s been extremely effective at long term work. Whenever the model does anything significant, I tell it to “handoff and commit” and it puts its thoughts into a markdown file.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"51000164"}]
+    },
+    {
+      "name": "AgentsInTheCloud",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://agentsinthecloud.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50993391",
+      "source_story_title": "Pi Roam",
+      "summary": "A self-hosted platform for running coding agents in separate remote workspaces.",
+      "why_included": "It’s a route to remote agent work without tying the workspace to a single model provider.",
+      "evidence": "A developer praised AgentsInTheCloud and made a personal fork of it.",
+      "evidence_sources": [{"comment_id":"50994294","comment_url":"https://news.ycombinator.com/item?id=50994294","author":"rcarmo","excerpt":"I do both piclaw and kintsugi (my personal fork of Lucas' amazing Agents In The Cloud)","kind":"recommendation","parent_comment_id":"50993689"}]
+    },
+    {
+      "name": "Aphera",
+      "category": "Photography",
+      "thing_url": "https://aphera.co/",
+      "hn_url": "https://news.ycombinator.com/item?id=50991037",
+      "source_story_title": "Darktable 5.8",
+      "summary": "A keyboard-first Mac photo editor for culling and grading RAW shoots.",
+      "why_included": "Its uncluttered controls appeal if you’d rather look at the photo than the sliders.",
+      "evidence": "A commenter switched to Aphera for light culling and post-processing and prefers that it hides sliders by default.",
+      "evidence_sources": [{"comment_id":"50999891","comment_url":"https://news.ycombinator.com/item?id=50999891","author":"PStamatiou","excerpt":"I've now moved entirely to Aphera(.co) for my light photo culling and post-processing needs.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Spektrafilm",
+      "category": "Photography",
+      "thing_url": "https://darktable-org.github.io/dtdocs/en/module-reference/processing-modules/spektrafilm",
+      "hn_url": "https://news.ycombinator.com/item?id=50991037",
+      "source_story_title": "Darktable 5.8",
+      "summary": "A darktable module that simulates analog film exposure, development, and printing.",
+      "why_included": "It models darkroom processes rather than just applying a color preset.",
+      "evidence": "A darktable commenter singles out Spektrafilm as a release highlight and explicitly recommends trying it.",
+      "evidence_sources": [{"comment_id":"50992145","comment_url":"https://news.ycombinator.com/item?id=50992145","author":"KnightHawk3","excerpt":"Spektrafilm and HDR are all massive highlights. If you haven't played with Spektrafilm before, I highly recommend it.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Ting",
+      "category": "Home & Hardware",
+      "thing_url": "https://www.tingfire.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50984976",
+      "source_story_title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "summary": "A plug-in voltage sensor designed to flag electrical hazards and outages.",
+      "why_included": "The comment shows an unexpected use for live voltage data beyond outage alerts.",
+      "evidence": "A homeowner used Ting’s real-time data to identify when their well pump was coming on.",
+      "evidence_sources": [{"comment_id":"50989281","comment_url":"https://news.ycombinator.com/item?id=50989281","author":"tclancy","excerpt":"it does include a real-time API. Using that and some patience, Claude was able to identify the well pump coming on.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"50987205"}]
+    },
+    {
+      "name": "The Man Who Killed Google Search",
+      "category": "Reading",
+      "thing_url": "https://www.wheresyoured.at/the-men-who-killed-google/",
+      "hn_url": "https://news.ycombinator.com/item?id=50984976",
+      "source_story_title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "summary": "An Ed Zitron essay tracing Google Search’s decline through internal fights over growth.",
+      "why_included": "It offers an account of why Search quality may have slipped before AI answers arrived.",
+      "evidence": "A commenter recommends the essay in a discussion about when Google Search quality declined.",
+      "evidence_sources": [{"comment_id":"50990426","comment_url":"https://news.ycombinator.com/item?id=50990426","author":"Forgeties79","excerpt":"There was an inflection point. Great piece on it","kind":"recommendation","parent_comment_id":"50985703"}]
+    },
+    {
+      "name": "Pivot to AI",
+      "category": "Reading",
+      "thing_url": "https://pivot-to-ai.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50991112",
+      "source_story_title": "A protein-folding expert would like a word with mathematicians",
+      "summary": "David Gerard’s publication covering AI products, companies, and claims from a skeptical perspective.",
+      "why_included": "It’s a counterweight to coverage that takes AI companies’ claims at face value.",
+      "evidence": "A commenter explicitly recommends David Gerard’s site as skeptical reading before investing in AI.",
+      "evidence_sources": [{"comment_id":"50992937","comment_url":"https://news.ycombinator.com/item?id=50992937","author":"giardini","excerpt":"tl;dr highly recommend visiting David Gerard's website","kind":"recommendation","parent_comment_id":"50991895"}]
+    }
+  ]
+}

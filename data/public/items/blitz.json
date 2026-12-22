@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-22T05:16:35+01:00",
+  "id": "blitz",
+  "last_seen_at": "2026-12-22T05:16:35+01:00",
+  "latest_mention_id": "2026-12-22:blitz:50988234",
+  "mention_ids": [
+    "2026-12-22:blitz:50988234"
+  ],
+  "name": "Blitz",
+  "slug": "blitz",
+  "summary": "An embeddable HTML and CSS renderer for apps that don\u2019t need a full browser.",
+  "thing_url": "https://github.com/DioxusLabs/blitz",
+  "times_seen": 1,
+  "why_included": "It\u2019s worth considering when a small part of an app needs web rendering."
+}

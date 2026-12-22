@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-22T05:16:35+01:00",
+  "id": "ting",
+  "last_seen_at": "2026-12-22T05:16:35+01:00",
+  "latest_mention_id": "2026-12-22:ting:50984976",
+  "mention_ids": [
+    "2026-12-22:ting:50984976"
+  ],
+  "name": "Ting",
+  "slug": "ting",
+  "summary": "A plug-in voltage sensor designed to flag electrical hazards and outages.",
+  "thing_url": "https://www.tingfire.com/",
+  "times_seen": 1,
+  "why_included": "The comment shows an unexpected use for live voltage data beyond outage alerts."
+}

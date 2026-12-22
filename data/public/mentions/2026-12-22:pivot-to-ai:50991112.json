@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter explicitly recommends David Gerard\u2019s site as skeptical reading before investing in AI.",
+  "evidence_sources": [
+    {
+      "author": "giardini",
+      "comment_id": "50992937",
+      "comment_url": "https://news.ycombinator.com/item?id=50992937",
+      "excerpt": "tl;dr highly recommend visiting David Gerard's website",
+      "kind": "recommendation",
+      "parent_comment_id": "50991895"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50991112",
+  "id": "2026-12-22:pivot-to-ai:50991112",
+  "is_repeat": false,
+  "issue_id": "2026-12-22",
+  "item_id": "pivot-to-ai",
+  "rank": 8,
+  "seen_at": "2026-12-22T05:16:35+01:00",
+  "source_story_id": "50991112",
+  "source_story_title": "A protein-folding expert would like a word with mathematicians"
+}

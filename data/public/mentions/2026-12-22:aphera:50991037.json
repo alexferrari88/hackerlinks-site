@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter switched to Aphera for light culling and post-processing and prefers that it hides sliders by default.",
+  "evidence_sources": [
+    {
+      "author": "PStamatiou",
+      "comment_id": "50999891",
+      "comment_url": "https://news.ycombinator.com/item?id=50999891",
+      "context": "first_hand_use",
+      "excerpt": "I've now moved entirely to Aphera(.co) for my light photo culling and post-processing needs.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50991037",
+  "id": "2026-12-22:aphera:50991037",
+  "is_repeat": false,
+  "issue_id": "2026-12-22",
+  "item_id": "aphera",
+  "rank": 4,
+  "seen_at": "2026-12-22T05:16:35+01:00",
+  "source_story_id": "50991037",
+  "source_story_title": "Darktable 5.8"
+}
