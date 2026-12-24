@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-24T05:17:54+01:00",
+  "id": "markpad",
+  "last_seen_at": "2026-12-24T05:17:54+01:00",
+  "latest_mention_id": "2026-12-24:markpad:50999769",
+  "mention_ids": [
+    "2026-12-24:markpad:50999769"
+  ],
+  "name": "Markpad",
+  "slug": "markpad",
+  "summary": "A lightweight Markdown editor and viewer for Windows, macOS, and Linux.",
+  "thing_url": "https://github.com/sftwrdotdev/Markpad",
+  "times_seen": 1,
+  "why_included": "A user ranked it above every Markdown editor they had tried."
+}

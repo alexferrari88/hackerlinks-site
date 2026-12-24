@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter uses the plugin, built by a friend, and prefers searching full chat history to maintaining separate memories.",
+  "evidence_sources": [
+    {
+      "author": "winxton",
+      "comment_id": "51030951",
+      "comment_url": "https://news.ycombinator.com/item?id=51030951",
+      "context": "first_hand_use",
+      "excerpt": "Rather than store a separate set of memories, it's better to index and search on the entire chat history.",
+      "kind": "recommendation",
+      "parent_comment_id": "51020638"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51017768",
+  "id": "2026-12-24:memhole:51017768",
+  "is_repeat": false,
+  "issue_id": "2026-12-24",
+  "item_id": "memhole",
+  "rank": 2,
+  "seen_at": "2026-12-24T05:17:54+01:00",
+  "source_story_id": "51017768",
+  "source_story_title": "The bitter lesson is still upon us"
+}

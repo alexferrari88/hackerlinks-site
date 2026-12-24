@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-24T05:17:54+01:00",
+  "id": "memhole",
+  "last_seen_at": "2026-12-24T05:17:54+01:00",
+  "latest_mention_id": "2026-12-24:memhole:51017768",
+  "mention_ids": [
+    "2026-12-24:memhole:51017768"
+  ],
+  "name": "memhole",
+  "slug": "memhole",
+  "summary": "A local plugin that lets coding agents search previous conversations.",
+  "thing_url": "https://github.com/nanafy/memhole",
+  "times_seen": 1,
+  "why_included": "It offers an alternative to curating separate memory notes for coding agents."
+}

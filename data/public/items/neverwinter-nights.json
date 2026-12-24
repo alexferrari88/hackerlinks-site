@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-24T05:17:54+01:00",
+  "id": "neverwinter-nights",
+  "last_seen_at": "2026-12-24T05:17:54+01:00",
+  "latest_mention_id": "2026-12-24:neverwinter-nights:51019482",
+  "mention_ids": [
+    "2026-12-24:neverwinter-nights:51019482"
+  ],
+  "name": "Neverwinter Nights",
+  "slug": "neverwinter-nights",
+  "summary": "A Dungeons & Dragons RPG with tools for building player-run online worlds.",
+  "thing_url": "https://www.beamdog.com/games/neverwinter-nights-enhanced",
+  "times_seen": 1,
+  "why_included": "A longtime player singled out the original game's server toolkit, which the current edition carries forward."
+}

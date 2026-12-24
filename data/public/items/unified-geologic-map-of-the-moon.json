@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-24T05:17:54+01:00",
+  "id": "unified-geologic-map-of-the-moon",
+  "last_seen_at": "2026-12-24T05:17:54+01:00",
+  "latest_mention_id": "2026-12-24:unified-geologic-map-of-the-moon:51016173",
+  "mention_ids": [
+    "2026-12-24:unified-geologic-map-of-the-moon:51016173"
+  ],
+  "name": "Unified Geologic Map of the Moon",
+  "slug": "unified-geologic-map-of-the-moon",
+  "summary": "A USGS lunar geology map with downloadable data for making your own maps.",
+  "thing_url": "https://astrogeology.usgs.gov/search/map/unified_geologic_map_of_the_moon_1_5m_2020",
+  "times_seen": 1,
+  "why_included": "The thread pointed to a concrete, reusable lunar mapping resource."
+}

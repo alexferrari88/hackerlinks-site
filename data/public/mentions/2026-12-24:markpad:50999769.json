@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter called it their favorite Markdown editor after trying alternatives.",
+  "evidence_sources": [
+    {
+      "author": "copperscrewer",
+      "comment_id": "51032853",
+      "comment_url": "https://news.ycombinator.com/item?id=51032853",
+      "context": "first_hand_use",
+      "excerpt": "and its the best markdown editor I've used in my life",
+      "kind": "recommendation",
+      "parent_comment_id": "51031279"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=50999769",
+  "id": "2026-12-24:markpad:50999769",
+  "is_repeat": false,
+  "issue_id": "2026-12-24",
+  "item_id": "markpad",
+  "rank": 1,
+  "seen_at": "2026-12-24T05:17:54+01:00",
+  "source_story_id": "50999769",
+  "source_story_title": "We are entering the software singularity"
+}

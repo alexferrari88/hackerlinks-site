@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-24T05:17:54+01:00",
+  "id": "news-from-nowhere-kelmscott-press-edition",
+  "last_seen_at": "2026-12-24T05:17:54+01:00",
+  "latest_mention_id": "2026-12-24:news-from-nowhere-kelmscott-press-edition:51016158",
+  "mention_ids": [
+    "2026-12-24:news-from-nowhere-kelmscott-press-edition:51016158"
+  ],
+  "name": "News from Nowhere \u2014 Kelmscott Press edition",
+  "slug": "news-from-nowhere-kelmscott-press-edition",
+  "summary": "A digitized copy of William Morris's ornate Kelmscott Press edition of his utopian novel.",
+  "thing_url": "https://www.loc.gov/item/49038168",
+  "times_seen": 1,
+  "why_included": "A commenter recommended looking at the edition Morris designed and printed himself."
+}

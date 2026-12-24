@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter pointed readers to burn-flex for CPU optimizations similar to those under discussion.",
+  "evidence_sources": [
+    {
+      "author": "antimora",
+      "comment_id": "51028516",
+      "comment_url": "https://news.ycombinator.com/item?id=51028516",
+      "excerpt": "a lot of similar optimizations for CPU based backend for Burn (deep learning in Rust).",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51025260",
+  "id": "2026-12-24:burn-flex:51025260",
+  "is_repeat": false,
+  "issue_id": "2026-12-24",
+  "item_id": "burn-flex",
+  "rank": 4,
+  "seen_at": "2026-12-24T05:17:54+01:00",
+  "source_story_id": "51025260",
+  "source_story_title": "Beating optimized CUDA with ordinary Rust"
+}

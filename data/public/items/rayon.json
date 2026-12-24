@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-24T05:17:54+01:00",
+  "id": "rayon",
+  "last_seen_at": "2026-12-24T05:17:54+01:00",
+  "latest_mention_id": "2026-12-24:rayon:51025260",
+  "mention_ids": [
+    "2026-12-24:rayon:51025260"
+  ],
+  "name": "Rayon",
+  "slug": "rayon",
+  "summary": "A Rust library for parallel iterators and other CPU data-parallel work.",
+  "thing_url": "https://github.com/rayon-rs/rayon",
+  "times_seen": 1,
+  "why_included": "A commenter recommended it in a discussion about checking CPU and GPU behavior."
+}

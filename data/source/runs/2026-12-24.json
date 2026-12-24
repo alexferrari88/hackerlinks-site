@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "run_date": "2026-12-24",
+  "generated_at": "2026-12-24T05:17:54+01:00",
+  "summary": "Nine HN recommendations, from a minimalist Markdown editor and filtered feeds to a lunar geology map and a hand-printed utopian novel.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "9 items surfaced | 30/30 current front-page stories processed | run artifact saved; history unchanged",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-24.json", "sha256": "001d6d4338635222558fd2a8274c5283009883f0a48e1c416b1e6ecdd8f2ba83", "bytes": 3340093, "crawl_complete": true, "story_count": 30, "comment_count": 5444, "fetched_item_count": 5474, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "Markpad", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/sftwrdotdev/Markpad", "hn_url": "https://news.ycombinator.com/item?id=50999769", "source_story_title": "We are entering the software singularity",
+      "summary": "A lightweight Markdown editor and viewer for Windows, macOS, and Linux.", "why_included": "A user ranked it above every Markdown editor they had tried.", "evidence": "A commenter called it their favorite Markdown editor after trying alternatives.",
+      "evidence_sources": [{"comment_id":"51032853","comment_url":"https://news.ycombinator.com/item?id=51032853","author":"copperscrewer","excerpt":"and its the best markdown editor I've used in my life","kind":"recommendation","context":"first_hand_use","parent_comment_id":"51031279"}]
+    },
+    {
+      "name": "memhole", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/nanafy/memhole", "hn_url": "https://news.ycombinator.com/item?id=51017768", "source_story_title": "The bitter lesson is still upon us",
+      "summary": "A local plugin that lets coding agents search previous conversations.", "why_included": "It offers an alternative to curating separate memory notes for coding agents.", "evidence": "A commenter uses the plugin, built by a friend, and prefers searching full chat history to maintaining separate memories.",
+      "evidence_sources": [{"comment_id":"51030951","comment_url":"https://news.ycombinator.com/item?id=51030951","author":"winxton","excerpt":"Rather than store a separate set of memories, it's better to index and search on the entire chat history.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"51020638"}]
+    },
+    {
+      "name": "Rayon", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/rayon-rs/rayon", "hn_url": "https://news.ycombinator.com/item?id=51025260", "source_story_title": "Beating optimized CUDA with ordinary Rust",
+      "summary": "A Rust library for parallel iterators and other CPU data-parallel work.", "why_included": "A commenter recommended it in a discussion about checking CPU and GPU behavior.", "evidence": "A commenter who worked on CPU and GPU verification for text layout explicitly recommended Rayon.",
+      "evidence_sources": [{"comment_id":"51028400","comment_url":"https://news.ycombinator.com/item?id=51028400","author":"tikimcfee","excerpt":"and I highly recommend it, as well as the incredibly useful Rayon!","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "burn-flex", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/tracel-ai/burn/tree/main/crates/burn-flex", "hn_url": "https://news.ycombinator.com/item?id=51025260", "source_story_title": "Beating optimized CUDA with ordinary Rust",
+      "summary": "A CPU backend for the Burn deep learning framework in Rust.", "why_included": "It gives Rust developers a concrete example of CPU-side deep learning optimizations.", "evidence": "A commenter pointed readers to burn-flex for CPU optimizations similar to those under discussion.",
+      "evidence_sources": [{"comment_id":"51028516","comment_url":"https://news.ycombinator.com/item?id=51028516","author":"antimora","excerpt":"a lot of similar optimizations for CPU based backend for Burn (deep learning in Rust).","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "hcker.news Feeds", "category": "Web & Reference", "thing_url": "https://hcker.news/feeds", "hn_url": "https://news.ycombinator.com/item?id=51022690", "source_story_title": "Undocumented Hacker News Features",
+      "summary": "A Hacker News feed builder that filters topics, post types, and URLs.", "why_included": "A regular user found it useful for keeping up with HN while taking a break from AI posts.", "evidence": "A commenter uses hcker.news feeds to filter AI topics, post types, and specific URLs.",
+      "evidence_sources": [{"comment_id":"51023801","comment_url":"https://news.ycombinator.com/item?id=51023801","author":"rdmuser","excerpt":"Lately I've been using hcker.news for feeds since it lets you filter out stuff like ai topics, post types and specific urls","kind":"recommendation","context":"first_hand_use","parent_comment_id":"51023300"}]
+    },
+    {
+      "name": "Unified Geologic Map of the Moon", "category": "Web & Reference", "thing_url": "https://astrogeology.usgs.gov/search/map/unified_geologic_map_of_the_moon_1_5m_2020", "hn_url": "https://news.ycombinator.com/item?id=51016173", "source_story_title": "A woman who mapped the moon",
+      "summary": "A USGS lunar geology map with downloadable data for making your own maps.", "why_included": "The thread pointed to a concrete, reusable lunar mapping resource.", "evidence": "One commenter shared the USGS GIS resource for making lunar maps, and another welcomed it as new to them.",
+      "evidence_sources": [{"comment_id":"51018630","comment_url":"https://news.ycombinator.com/item?id=51018630","author":"willtemperley","excerpt":"USGS also publish GIS resources for the moon if you want to make your own selenographic maps.","kind":"recommendation","parent_comment_id":null},{"comment_id":"51019214","comment_url":"https://news.ycombinator.com/item?id=51019214","author":"david_shaw","excerpt":"This is really cool; thank you for the link!","kind":"recommendation","parent_comment_id":"51018630"}]
+    },
+    {
+      "name": "Neverwinter Nights", "category": "Books, Film & Games", "thing_url": "https://www.beamdog.com/games/neverwinter-nights-enhanced", "hn_url": "https://news.ycombinator.com/item?id=51019482", "source_story_title": "Baldur's Gate II",
+      "summary": "A Dungeons & Dragons RPG with tools for building player-run online worlds.", "why_included": "A longtime player singled out the original game's server toolkit, which the current edition carries forward.", "evidence": "A commenter praised the original game's server-creation toolkit and preferred it to the sequel's.",
+      "evidence_sources": [{"comment_id":"51028161","comment_url":"https://news.ycombinator.com/item?id=51028161","author":"gavmor","excerpt":"Neverwinter Nights for my birthday, and THAT remains probably the coolest MMO of all time because of its powerful server-creation toolkit. Unmatched by the sequel's.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Letters from Iwo Jima", "category": "Books, Film & Games", "thing_url": "https://www.warnerbros.com/movies/letters-iwo-jima", "hn_url": "https://news.ycombinator.com/item?id=51017091", "source_story_title": "Clint Eastwood has died",
+      "summary": "Clint Eastwood's war drama tells the Battle of Iwo Jima from the Japanese soldiers' perspective.", "why_included": "A commenter singled it out for the humanity of its portrayal.", "evidence": "A commenter recommended Letters from Iwo Jima for its human portrayal of war.",
+      "evidence_sources": [{"comment_id":"51017962","comment_url":"https://news.ycombinator.com/item?id=51017962","author":"ninjin","excerpt":"Letters from Iwo Jima [1] which I personally hold is very high regards for its very human portrayal of a war.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "News from Nowhere — Kelmscott Press edition", "category": "Books, Film & Games", "thing_url": "https://www.loc.gov/item/49038168", "hn_url": "https://news.ycombinator.com/item?id=51016158", "source_story_title": "I love you, William Morris",
+      "summary": "A digitized copy of William Morris's ornate Kelmscott Press edition of his utopian novel.", "why_included": "A commenter recommended looking at the edition Morris designed and printed himself.", "evidence": "A commenter singled out the beauty of Morris's own edition of News from Nowhere.",
+      "evidence_sources": [{"comment_id":"51018779","comment_url":"https://news.ycombinator.com/item?id=51018779","author":"acabal","excerpt":"Just look at the outrageous beauty of this, his edition of his own novel News from Nowhere:","kind":"recommendation","parent_comment_id":null}]
+    }
+  ]
+}

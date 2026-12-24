@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter praised the original game's server-creation toolkit and preferred it to the sequel's.",
+  "evidence_sources": [
+    {
+      "author": "gavmor",
+      "comment_id": "51028161",
+      "comment_url": "https://news.ycombinator.com/item?id=51028161",
+      "context": "first_hand_use",
+      "excerpt": "Neverwinter Nights for my birthday, and THAT remains probably the coolest MMO of all time because of its powerful server-creation toolkit. Unmatched by the sequel's.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51019482",
+  "id": "2026-12-24:neverwinter-nights:51019482",
+  "is_repeat": false,
+  "issue_id": "2026-12-24",
+  "item_id": "neverwinter-nights",
+  "rank": 7,
+  "seen_at": "2026-12-24T05:17:54+01:00",
+  "source_story_id": "51019482",
+  "source_story_title": "Baldur's Gate II"
+}

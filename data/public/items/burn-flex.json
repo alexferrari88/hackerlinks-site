@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-24T05:17:54+01:00",
+  "id": "burn-flex",
+  "last_seen_at": "2026-12-24T05:17:54+01:00",
+  "latest_mention_id": "2026-12-24:burn-flex:51025260",
+  "mention_ids": [
+    "2026-12-24:burn-flex:51025260"
+  ],
+  "name": "burn-flex",
+  "slug": "burn-flex",
+  "summary": "A CPU backend for the Burn deep learning framework in Rust.",
+  "thing_url": "https://github.com/tracel-ai/burn/tree/main/crates/burn-flex",
+  "times_seen": 1,
+  "why_included": "It gives Rust developers a concrete example of CPU-side deep learning optimizations."
+}

@@ -1,0 +1,30 @@
+{
+  "evidence": "One commenter shared the USGS GIS resource for making lunar maps, and another welcomed it as new to them.",
+  "evidence_sources": [
+    {
+      "author": "willtemperley",
+      "comment_id": "51018630",
+      "comment_url": "https://news.ycombinator.com/item?id=51018630",
+      "excerpt": "USGS also publish GIS resources for the moon if you want to make your own selenographic maps.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "david_shaw",
+      "comment_id": "51019214",
+      "comment_url": "https://news.ycombinator.com/item?id=51019214",
+      "excerpt": "This is really cool; thank you for the link!",
+      "kind": "recommendation",
+      "parent_comment_id": "51018630"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51016173",
+  "id": "2026-12-24:unified-geologic-map-of-the-moon:51016173",
+  "is_repeat": false,
+  "issue_id": "2026-12-24",
+  "item_id": "unified-geologic-map-of-the-moon",
+  "rank": 6,
+  "seen_at": "2026-12-24T05:17:54+01:00",
+  "source_story_id": "51016173",
+  "source_story_title": "A woman who mapped the moon"
+}
