@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-25T05:32:51+01:00",
+  "id": "gemini-4-neon",
+  "last_seen_at": "2026-12-25T05:32:51+01:00",
+  "latest_mention_id": "2026-12-25:gemini-4-neon:51030851",
+  "mention_ids": [
+    "2026-12-25:gemini-4-neon:51030851"
+  ],
+  "name": "Gemini 4 Neon",
+  "slug": "gemini-4-neon",
+  "summary": "Google's AI model for coding and other tasks, available in Devin.",
+  "thing_url": "https://devin.ai/blog/gemini-4-neon",
+  "times_seen": 1,
+  "why_included": "The first-hand reports suggest a useful role in design and documentation even when another model writes the code."
+}

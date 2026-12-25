@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-25T05:32:51+01:00",
+  "id": "esv-study-bible",
+  "last_seen_at": "2026-12-25T05:32:51+01:00",
+  "latest_mention_id": "2026-12-25:esv-study-bible:51039205",
+  "mention_ids": [
+    "2026-12-25:esv-study-bible:51039205"
+  ],
+  "name": "ESV Study Bible",
+  "slug": "esv-study-bible",
+  "summary": "An English Standard Version Bible with study notes, maps, and timelines.",
+  "thing_url": "https://www.crossway.org/bibles/esv-study-bible-case/",
+  "times_seen": 1,
+  "why_included": "A Christmas thread yielded a concrete edition for readers looking for an annotated Bible."
+}

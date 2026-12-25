@@ -1,0 +1,22 @@
+{
+  "evidence": "One commenter found the virtual walk evocative but argued that generated artwork weakened it.",
+  "evidence_sources": [
+    {
+      "author": "doginasuit",
+      "comment_id": "51044149",
+      "comment_url": "https://news.ycombinator.com/item?id=51044149",
+      "excerpt": "Using the generated art undermines its own impact. It's a fantastic idea, the digital experience of walking along the wall is evocative in a way that other media could not replicate.",
+      "kind": "recommendation",
+      "parent_comment_id": "51042492"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51035998",
+  "id": "2026-12-25:the-berlin-wall-reconstructed:51035998",
+  "is_repeat": false,
+  "issue_id": "2026-12-25",
+  "item_id": "the-berlin-wall-reconstructed",
+  "rank": 6,
+  "seen_at": "2026-12-25T05:32:51+01:00",
+  "source_story_id": "51035998",
+  "source_story_title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti"
+}

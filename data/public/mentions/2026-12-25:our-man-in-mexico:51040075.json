@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended Morley's book specifically for readers interested in the CIA station and its longtime chief.",
+  "evidence_sources": [
+    {
+      "author": "mukmuk",
+      "comment_id": "51042116",
+      "comment_url": "https://news.ycombinator.com/item?id=51042116",
+      "excerpt": "A good book on this specific topic is Our Man in Mexico by Jefferson Morley, about longtime station chief Winston Scott.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51040075",
+  "id": "2026-12-25:our-man-in-mexico:51040075",
+  "is_repeat": false,
+  "issue_id": "2026-12-25",
+  "item_id": "our-man-in-mexico",
+  "rank": 7,
+  "seen_at": "2026-12-25T05:32:51+01:00",
+  "source_story_id": "51040075",
+  "source_story_title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets"
+}

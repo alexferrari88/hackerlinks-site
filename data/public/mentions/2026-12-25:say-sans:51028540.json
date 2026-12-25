@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter building a reading and writing device for children thought the font would be a good way to provide hints.",
+  "evidence_sources": [
+    {
+      "author": "nanliu",
+      "comment_id": "51045512",
+      "comment_url": "https://news.ycombinator.com/item?id=51045512",
+      "excerpt": "I'm building an eink device for teaching kids how to read/write and this seems like a good way to provide hints",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51028540",
+  "id": "2026-12-25:say-sans:51028540",
+  "is_repeat": false,
+  "issue_id": "2026-12-25",
+  "item_id": "say-sans",
+  "rank": 4,
+  "seen_at": "2026-12-25T05:32:51+01:00",
+  "source_story_id": "51028540",
+  "source_story_title": "Show HN: Say Sans \u2013 see how English sounds"
+}

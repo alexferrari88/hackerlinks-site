@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-25T05:32:51+01:00",
+  "id": "tinyrink",
+  "last_seen_at": "2026-12-25T05:32:51+01:00",
+  "latest_mention_id": "2026-12-25:tinyrink:51035762",
+  "mention_ids": [
+    "2026-12-25:tinyrink:51035762"
+  ],
+  "name": "TinyRink",
+  "slug": "tinyrink",
+  "summary": "An iPhone prototype that tracks table hockey and calls the game live.",
+  "thing_url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+  "times_seen": 1,
+  "why_included": "The write-up shows how a phone camera can turn a toy game into a tiny sports broadcast."
+}

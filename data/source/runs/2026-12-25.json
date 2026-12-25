@@ -1,0 +1,128 @@
+{
+  "version": 2,
+  "run_date": "2026-12-25",
+  "generated_at": "2026-12-25T05:32:51+01:00",
+  "summary": "Two fonts do unexpected work: one highlights source code without JavaScript, the other marks English pronunciation. The rest ranges from dedicated servers to a table-hockey prototype and Cold War history.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "8 items surfaced | 30/30 current front-page stories processed | run artifact updated; history not updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {
+    "frontpage_url": "https://news.ycombinator.com/front",
+    "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-25.json",
+    "sha256": "bf0dcc3f46118d3167b954294ef79a7c8dc467db392f504b2268e36498bf224e",
+    "bytes": 4200389,
+    "crawl_complete": true,
+    "story_count": 30,
+    "comment_count": 7111,
+    "fetched_item_count": 7141,
+    "fetch_error_count": 0
+  },
+  "items": [
+    {
+      "name": "ChromaType",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://paulirish.github.io/chromatype/",
+      "hn_url": "https://news.ycombinator.com/item?id=51016384",
+      "source_story_title": "ChromaType: Syntax Highlighting Baked into the Font",
+      "summary": "An OpenType font patcher that highlights code without JavaScript or extra markup.",
+      "why_included": "It offers a different way to highlight editable code and static snippets.",
+      "evidence": "A commenter saw it as a practical alternative to JavaScript highlighting but noted that multiline comments weren't highlighted.",
+      "evidence_sources": [
+        {"comment_id":"51033843","comment_url":"https://news.ycombinator.com/item?id=51033843","author":"rtpg","excerpt":"I was expecting this to \"merely\" be a fun exercise but the fact that it can say something like \"we're good enough to be used if you want to avoid using JS syntax highlighting\" is very cool! Sad to see multiline comments not get highlighted but we can't win em all","kind":"recommendation","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Gemini 4 Neon",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://devin.ai/blog/gemini-4-neon",
+      "hn_url": "https://news.ycombinator.com/item?id=51030851",
+      "source_story_title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "summary": "Google's AI model for coding and other tasks, available in Devin.",
+      "why_included": "The first-hand reports suggest a useful role in design and documentation even when another model writes the code.",
+      "evidence": "One commenter found Neon more pleasant to work with than Claude; another uses it daily for brainstorming, design and documentation but finds Opus writes more compact code.",
+      "evidence_sources": [
+        {"comment_id":"51031822","comment_url":"https://news.ycombinator.com/item?id=51031822","author":"glimshe","excerpt":"But Neon is just more pleasant. It annoys less and acts in a less \"arrogant\" manner.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null},
+        {"comment_id":"51031295","comment_url":"https://news.ycombinator.com/item?id=51031295","author":"geertj","excerpt":"I use Neon and Opus as my daily drivers. I use Neon for brainstorming, design, as a swarm coordinator, and for writing documentation, and Opus for code generation. Opus writes more compact code than Neon","kind":"comparison","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "DataPacket",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://datapacket.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51031812",
+      "source_story_title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "summary": "A dedicated server host with data centers around the world.",
+      "why_included": "The recommendation comes from someone who ran a sizable fleet rather than from a plan comparison.",
+      "evidence": "A longtime customer running roughly 30 or more servers reported rare unplanned outages and good communication.",
+      "evidence_sources": [
+        {"comment_id":"51033891","comment_url":"https://news.ycombinator.com/item?id=51033891","author":"samcrawford","excerpt":"I've used Datapacket for years, for about 30+ servers all over the world. They've been very good. They occasionally have planned maintenance, and extremely rarely an unplanned outage, but always communicate well.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"51033711"}
+      ]
+    },
+    {
+      "name": "Say Sans",
+      "category": "Design & Learning",
+      "thing_url": "https://adam.am/saysans/",
+      "hn_url": "https://news.ycombinator.com/item?id=51028540",
+      "source_story_title": "Show HN: Say Sans – see how English sounds",
+      "summary": "A font that adds English pronunciation hints without changing the spelling.",
+      "why_included": "Its adjustable hints suggest uses for literacy tools beyond the browser demo.",
+      "evidence": "A commenter building a reading and writing device for children thought the font would be a good way to provide hints.",
+      "evidence_sources": [
+        {"comment_id":"51045512","comment_url":"https://news.ycombinator.com/item?id=51045512","author":"nanliu","excerpt":"I'm building an eink device for teaching kids how to read/write and this seems like a good way to provide hints","kind":"recommendation","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "TinyRink",
+      "category": "Design & Learning",
+      "thing_url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "hn_url": "https://news.ycombinator.com/item?id=51035762",
+      "source_story_title": "I built a live commentator for my kids' table hockey game",
+      "summary": "An iPhone prototype that tracks table hockey and calls the game live.",
+      "why_included": "The write-up shows how a phone camera can turn a toy game into a tiny sports broadcast.",
+      "evidence": "A commenter liked the family project and singled out the prototype's funny scoreboard mistake.",
+      "evidence_sources": [
+        {"comment_id":"51035880","comment_url":"https://news.ycombinator.com/item?id=51035880","author":"Growtika","excerpt":"Such a great idea. With all the different benchmarks and crazy use cases I see for AI and coding lately, making your kids happier is the best one by far. Also love that the app said you lost 0–2 when you actually won 3–2.","kind":"recommendation","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "The Berlin Wall, Reconstructed",
+      "category": "Books & History",
+      "thing_url": "https://mackgrenfell.com/berlin-wall",
+      "hn_url": "https://news.ycombinator.com/item?id=51035998",
+      "source_story_title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "summary": "An interactive walk along a reconstructed section of the Berlin Wall.",
+      "why_included": "The walkthrough lets readers explore the wall in context and consult linked archival photographs.",
+      "evidence": "One commenter found the virtual walk evocative but argued that generated artwork weakened it.",
+      "evidence_sources": [
+        {"comment_id":"51044149","comment_url":"https://news.ycombinator.com/item?id=51044149","author":"doginasuit","excerpt":"Using the generated art undermines its own impact. It's a fantastic idea, the digital experience of walking along the wall is evocative in a way that other media could not replicate.","kind":"recommendation","parent_comment_id":"51042492"}
+      ]
+    },
+    {
+      "name": "Our Man in Mexico",
+      "category": "Books & History",
+      "thing_url": "https://kansaspress.ku.edu/9780700617906",
+      "hn_url": "https://news.ycombinator.com/item?id=51040075",
+      "source_story_title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "summary": "Jefferson Morley's biography of CIA Mexico City station chief Winston Scott.",
+      "why_included": "It gives a book-length route into the history behind the declassified records.",
+      "evidence": "A commenter recommended Morley's book specifically for readers interested in the CIA station and its longtime chief.",
+      "evidence_sources": [
+        {"comment_id":"51042116","comment_url":"https://news.ycombinator.com/item?id=51042116","author":"mukmuk","excerpt":"A good book on this specific topic is Our Man in Mexico by Jefferson Morley, about longtime station chief Winston Scott.","kind":"recommendation","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "ESV Study Bible",
+      "category": "Books & History",
+      "thing_url": "https://www.crossway.org/bibles/esv-study-bible-case/",
+      "hn_url": "https://news.ycombinator.com/item?id=51039205",
+      "source_story_title": "Tell HN: Merry Christmas",
+      "summary": "An English Standard Version Bible with study notes, maps, and timelines.",
+      "why_included": "A Christmas thread yielded a concrete edition for readers looking for an annotated Bible.",
+      "evidence": "A commenter explicitly recommended this edition and said it was the one most recommended in their circles.",
+      "evidence_sources": [
+        {"comment_id":"51041889","comment_url":"https://news.ycombinator.com/item?id=51041889","author":"TimTheTinker","excerpt":"I would highly recommend the ESV Study Bible. It's the one most recommended in the circles I run in","kind":"recommendation","parent_comment_id":"51040663"}
+      ]
+    }
+  ]
+}

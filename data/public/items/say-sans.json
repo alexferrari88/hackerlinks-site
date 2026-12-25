@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-25T05:32:51+01:00",
+  "id": "say-sans",
+  "last_seen_at": "2026-12-25T05:32:51+01:00",
+  "latest_mention_id": "2026-12-25:say-sans:51028540",
+  "mention_ids": [
+    "2026-12-25:say-sans:51028540"
+  ],
+  "name": "Say Sans",
+  "slug": "say-sans",
+  "summary": "A font that adds English pronunciation hints without changing the spelling.",
+  "thing_url": "https://adam.am/saysans/",
+  "times_seen": 1,
+  "why_included": "Its adjustable hints suggest uses for literacy tools beyond the browser demo."
+}

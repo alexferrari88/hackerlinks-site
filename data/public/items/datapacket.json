@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-25T05:32:51+01:00",
+  "id": "datapacket",
+  "last_seen_at": "2026-12-25T05:32:51+01:00",
+  "latest_mention_id": "2026-12-25:datapacket:51031812",
+  "mention_ids": [
+    "2026-12-25:datapacket:51031812"
+  ],
+  "name": "DataPacket",
+  "slug": "datapacket",
+  "summary": "A dedicated server host with data centers around the world.",
+  "thing_url": "https://datapacket.com/",
+  "times_seen": 1,
+  "why_included": "The recommendation comes from someone who ran a sizable fleet rather than from a plan comparison."
+}

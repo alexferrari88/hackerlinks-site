@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter liked the family project and singled out the prototype's funny scoreboard mistake.",
+  "evidence_sources": [
+    {
+      "author": "Growtika",
+      "comment_id": "51035880",
+      "comment_url": "https://news.ycombinator.com/item?id=51035880",
+      "excerpt": "Such a great idea. With all the different benchmarks and crazy use cases I see for AI and coding lately, making your kids happier is the best one by far. Also love that the app said you lost 0\u20132 when you actually won 3\u20132.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51035762",
+  "id": "2026-12-25:tinyrink:51035762",
+  "is_repeat": false,
+  "issue_id": "2026-12-25",
+  "item_id": "tinyrink",
+  "rank": 5,
+  "seen_at": "2026-12-25T05:32:51+01:00",
+  "source_story_id": "51035762",
+  "source_story_title": "I built a live commentator for my kids' table hockey game"
+}

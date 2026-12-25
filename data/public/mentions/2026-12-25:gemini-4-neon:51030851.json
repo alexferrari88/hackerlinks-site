@@ -1,0 +1,32 @@
+{
+  "evidence": "One commenter found Neon more pleasant to work with than Claude; another uses it daily for brainstorming, design and documentation but finds Opus writes more compact code.",
+  "evidence_sources": [
+    {
+      "author": "glimshe",
+      "comment_id": "51031822",
+      "comment_url": "https://news.ycombinator.com/item?id=51031822",
+      "context": "first_hand_use",
+      "excerpt": "But Neon is just more pleasant. It annoys less and acts in a less \"arrogant\" manner.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "geertj",
+      "comment_id": "51031295",
+      "comment_url": "https://news.ycombinator.com/item?id=51031295",
+      "context": "first_hand_use",
+      "excerpt": "I use Neon and Opus as my daily drivers. I use Neon for brainstorming, design, as a swarm coordinator, and for writing documentation, and Opus for code generation. Opus writes more compact code than Neon",
+      "kind": "comparison",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51030851",
+  "id": "2026-12-25:gemini-4-neon:51030851",
+  "is_repeat": false,
+  "issue_id": "2026-12-25",
+  "item_id": "gemini-4-neon",
+  "rank": 2,
+  "seen_at": "2026-12-25T05:32:51+01:00",
+  "source_story_id": "51030851",
+  "source_story_title": "Neon vs. Opus: we measured what benchmarks can't tell you"
+}

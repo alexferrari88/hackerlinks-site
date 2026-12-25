@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-25T05:32:51+01:00",
+  "id": "the-berlin-wall-reconstructed",
+  "last_seen_at": "2026-12-25T05:32:51+01:00",
+  "latest_mention_id": "2026-12-25:the-berlin-wall-reconstructed:51035998",
+  "mention_ids": [
+    "2026-12-25:the-berlin-wall-reconstructed:51035998"
+  ],
+  "name": "The Berlin Wall, Reconstructed",
+  "slug": "the-berlin-wall-reconstructed",
+  "summary": "An interactive walk along a reconstructed section of the Berlin Wall.",
+  "thing_url": "https://mackgrenfell.com/berlin-wall",
+  "times_seen": 1,
+  "why_included": "The walkthrough lets readers explore the wall in context and consult linked archival photographs."
+}

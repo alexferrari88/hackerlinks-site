@@ -1,0 +1,23 @@
+{
+  "evidence": "A longtime customer running roughly 30 or more servers reported rare unplanned outages and good communication.",
+  "evidence_sources": [
+    {
+      "author": "samcrawford",
+      "comment_id": "51033891",
+      "comment_url": "https://news.ycombinator.com/item?id=51033891",
+      "context": "first_hand_use",
+      "excerpt": "I've used Datapacket for years, for about 30+ servers all over the world. They've been very good. They occasionally have planned maintenance, and extremely rarely an unplanned outage, but always communicate well.",
+      "kind": "recommendation",
+      "parent_comment_id": "51033711"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51031812",
+  "id": "2026-12-25:datapacket:51031812",
+  "is_repeat": false,
+  "issue_id": "2026-12-25",
+  "item_id": "datapacket",
+  "rank": 3,
+  "seen_at": "2026-12-25T05:32:51+01:00",
+  "source_story_id": "51031812",
+  "source_story_title": "Warn HN: Vultr server down for 3 days, support unreachable"
+}

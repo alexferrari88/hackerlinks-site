@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter saw it as a practical alternative to JavaScript highlighting but noted that multiline comments weren't highlighted.",
+  "evidence_sources": [
+    {
+      "author": "rtpg",
+      "comment_id": "51033843",
+      "comment_url": "https://news.ycombinator.com/item?id=51033843",
+      "excerpt": "I was expecting this to \"merely\" be a fun exercise but the fact that it can say something like \"we're good enough to be used if you want to avoid using JS syntax highlighting\" is very cool! Sad to see multiline comments not get highlighted but we can't win em all",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51016384",
+  "id": "2026-12-25:chromatype:51016384",
+  "is_repeat": false,
+  "issue_id": "2026-12-25",
+  "item_id": "chromatype",
+  "rank": 1,
+  "seen_at": "2026-12-25T05:32:51+01:00",
+  "source_story_id": "51016384",
+  "source_story_title": "ChromaType: Syntax Highlighting Baked into the Font"
+}

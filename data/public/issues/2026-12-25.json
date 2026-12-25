@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T05:32:51+01:00",
+  "headline": "8 interesting things surfaced from HN on 2026-12-25",
+  "id": "2026-12-25",
+  "mention_ids": [
+    "2026-12-25:chromatype:51016384",
+    "2026-12-25:gemini-4-neon:51030851",
+    "2026-12-25:datapacket:51031812",
+    "2026-12-25:say-sans:51028540",
+    "2026-12-25:tinyrink:51035762",
+    "2026-12-25:the-berlin-wall-reconstructed:51035998",
+    "2026-12-25:our-man-in-mexico:51040075",
+    "2026-12-25:esv-study-bible:51039205"
+  ],
+  "summary": {
+    "items_surfaced": 8,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

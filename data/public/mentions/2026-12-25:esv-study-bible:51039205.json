@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter explicitly recommended this edition and said it was the one most recommended in their circles.",
+  "evidence_sources": [
+    {
+      "author": "TimTheTinker",
+      "comment_id": "51041889",
+      "comment_url": "https://news.ycombinator.com/item?id=51041889",
+      "excerpt": "I would highly recommend the ESV Study Bible. It's the one most recommended in the circles I run in",
+      "kind": "recommendation",
+      "parent_comment_id": "51040663"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51039205",
+  "id": "2026-12-25:esv-study-bible:51039205",
+  "is_repeat": false,
+  "issue_id": "2026-12-25",
+  "item_id": "esv-study-bible",
+  "rank": 8,
+  "seen_at": "2026-12-25T05:32:51+01:00",
+  "source_story_id": "51039205",
+  "source_story_title": "Tell HN: Merry Christmas"
+}

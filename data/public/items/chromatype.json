@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-25T05:32:51+01:00",
+  "id": "chromatype",
+  "last_seen_at": "2026-12-25T05:32:51+01:00",
+  "latest_mention_id": "2026-12-25:chromatype:51016384",
+  "mention_ids": [
+    "2026-12-25:chromatype:51016384"
+  ],
+  "name": "ChromaType",
+  "slug": "chromatype",
+  "summary": "An OpenType font patcher that highlights code without JavaScript or extra markup.",
+  "thing_url": "https://paulirish.github.io/chromatype/",
+  "times_seen": 1,
+  "why_included": "It offers a different way to highlight editable code and static snippets."
+}
