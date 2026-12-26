@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter singled out Fail-Safe C as a favorite example of Japanese software engineering.",
+  "evidence_sources": [
+    {
+      "author": "musicale",
+      "comment_id": "51051258",
+      "comment_url": "https://news.ycombinator.com/item?id=51051258",
+      "excerpt": "Another favorite of mine is Fail-Safe C, a memory-safe ANSI C compiler:",
+      "kind": "recommendation",
+      "parent_comment_id": "51049755"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51048325",
+  "id": "2026-12-26:fail-safe-c:51048325",
+  "is_repeat": false,
+  "issue_id": "2026-12-26",
+  "item_id": "fail-safe-c",
+  "rank": 2,
+  "seen_at": "2026-12-26T05:16:49+01:00",
+  "source_story_id": "51048325",
+  "source_story_title": "KFC Japan breach exposes up to 17.45M app accounts"
+}

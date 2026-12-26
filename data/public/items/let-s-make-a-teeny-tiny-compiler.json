@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-26T05:16:49+01:00",
+  "id": "let-s-make-a-teeny-tiny-compiler",
+  "last_seen_at": "2026-12-26T05:16:49+01:00",
+  "latest_mention_id": "2026-12-26:let-s-make-a-teeny-tiny-compiler:51052301",
+  "mention_ids": [
+    "2026-12-26:let-s-make-a-teeny-tiny-compiler:51052301"
+  ],
+  "name": "Let's Make a Teeny Tiny Compiler",
+  "slug": "let-s-make-a-teeny-tiny-compiler",
+  "summary": "A tutorial series for writing a compiler in Python that emits C.",
+  "thing_url": "https://austinhenley.com/blog/teenytinycompiler1.html",
+  "times_seen": 1,
+  "why_included": "It turns a suggested programming challenge into a guided project."
+}

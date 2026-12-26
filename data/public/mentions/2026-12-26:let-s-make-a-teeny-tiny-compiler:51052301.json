@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter explicitly praised and linked the follow-along series.",
+  "evidence_sources": [
+    {
+      "author": "andai",
+      "comment_id": "51054276",
+      "comment_url": "https://news.ycombinator.com/item?id=51054276",
+      "excerpt": "The article links to a great series by the same author, Let's make a Teeny Tiny Compiler:",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51052301",
+  "id": "2026-12-26:let-s-make-a-teeny-tiny-compiler:51052301",
+  "is_repeat": false,
+  "issue_id": "2026-12-26",
+  "item_id": "let-s-make-a-teeny-tiny-compiler",
+  "rank": 3,
+  "seen_at": "2026-12-26T05:16:49+01:00",
+  "source_story_id": "51052301",
+  "source_story_title": "Challenging projects every programmer should try (2019)"
+}

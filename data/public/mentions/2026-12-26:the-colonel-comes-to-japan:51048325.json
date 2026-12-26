@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter recommended the episode and fondly recalled watching it.",
+  "evidence_sources": [
+    {
+      "author": "kotaKat",
+      "comment_id": "51049349",
+      "comment_url": "https://news.ycombinator.com/item?id=51049349",
+      "context": "first_hand_use",
+      "excerpt": "The Colonel Comes to Japan. It was really cool watching this back in the day.",
+      "kind": "recommendation",
+      "parent_comment_id": "51049286"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51048325",
+  "id": "2026-12-26:the-colonel-comes-to-japan:51048325",
+  "is_repeat": false,
+  "issue_id": "2026-12-26",
+  "item_id": "the-colonel-comes-to-japan",
+  "rank": 7,
+  "seen_at": "2026-12-26T05:16:49+01:00",
+  "source_story_id": "51048325",
+  "source_story_title": "KFC Japan breach exposes up to 17.45M app accounts"
+}

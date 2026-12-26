@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T05:16:49+01:00",
+  "headline": "8 interesting things surfaced from HN on 2026-12-26",
+  "id": "2026-12-26",
+  "mention_ids": [
+    "2026-12-26:ztnet:51045551",
+    "2026-12-26:fail-safe-c:51048325",
+    "2026-12-26:let-s-make-a-teeny-tiny-compiler:51052301",
+    "2026-12-26:c-portify:51047663",
+    "2026-12-26:rejigged:51051252",
+    "2026-12-26:l-affaire-siloxane:51052363",
+    "2026-12-26:the-colonel-comes-to-japan:51048325",
+    "2026-12-26:simple-generational-garbage-collection-and-fast-allocation:51052301"
+  ],
+  "summary": {
+    "items_surfaced": 8,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

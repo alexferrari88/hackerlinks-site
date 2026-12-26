@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "run_date": "2026-12-26",
+  "generated_at": "2026-12-26T05:16:49+01:00",
+  "summary": "Eight HN recommendations span self-hosted networking, compilers, hardware, LEGO, and science and business history.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "8 items surfaced | 30/30 current front-page stories processed | run artifact updated; history not updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-26.json", "sha256": "68d306ae582d400949ccd98804b81c524f3d2dd283baf15283cb40cad7dba516", "bytes": 2710789, "crawl_complete": true, "story_count": 30, "comment_count": 4525, "fetched_item_count": 4555, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "ZTNET", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/sinamics/ztnet", "hn_url": "https://news.ycombinator.com/item?id=51045551", "source_story_title": "Zerotier Data Security Incident",
+      "summary": "A web interface for managing a self-hosted ZeroTier network controller.", "why_included": "A user recommended it as a friendly interface for running your own controller.", "evidence": "A commenter reported using ZTNET and praised its interface and features.",
+      "evidence_sources": [{"comment_id":"51045964","comment_url":"https://news.ycombinator.com/item?id=51045964","author":"antoniomika","excerpt":"If you want a nice UI, I've been using ztnet [0] which is pretty great and has a good number of unique features.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Fail-Safe C", "category": "Dev Tools & Workflows", "thing_url": "https://staff.aist.go.jp/y.oiwa/FailSafeC/index-en.html", "hn_url": "https://news.ycombinator.com/item?id=51048325", "source_story_title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "summary": "A research compiler that adds memory-safety checks to ANSI C programs.", "why_included": "It’s a concrete example of enforcing memory safety in C rather than switching languages.", "evidence": "A commenter singled out Fail-Safe C as a favorite example of Japanese software engineering.",
+      "evidence_sources": [{"comment_id":"51051258","comment_url":"https://news.ycombinator.com/item?id=51051258","author":"musicale","excerpt":"Another favorite of mine is Fail-Safe C, a memory-safe ANSI C compiler:","kind":"recommendation","parent_comment_id":"51049755"}]
+    },
+    {
+      "name": "Let's Make a Teeny Tiny Compiler", "category": "Dev Tools & Workflows", "thing_url": "https://austinhenley.com/blog/teenytinycompiler1.html", "hn_url": "https://news.ycombinator.com/item?id=51052301", "source_story_title": "Challenging projects every programmer should try (2019)",
+      "summary": "A tutorial series for writing a compiler in Python that emits C.", "why_included": "It turns a suggested programming challenge into a guided project.", "evidence": "A commenter explicitly praised and linked the follow-along series.",
+      "evidence_sources": [{"comment_id":"51054276","comment_url":"https://news.ycombinator.com/item?id=51054276","author":"andai","excerpt":"The article links to a great series by the same author, Let's make a Teeny Tiny Compiler:","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "C-Portify", "category": "Hardware & Hobbies", "thing_url": "https://github.com/1c3d1v3r/C-Portify", "hn_url": "https://news.ycombinator.com/item?id=51047663", "source_story_title": "C-Portify: USB-B to USB-C conversion kit",
+      "summary": "A hardware conversion kit for replacing USB-B sockets with USB-C.", "why_included": "The thread gave a concrete use case: updating music gear that still ships with USB-B.", "evidence": "A commenter enthusiastically identified a MIDI keyboard and a looper they planned to convert.",
+      "evidence_sources": [{"comment_id":"51052010","comment_url":"https://news.ycombinator.com/item?id=51052010","author":"ElijahLynn","excerpt":"This is amazing!! I have devices that I am definitely going to convert, like my Akai Play Mini midi keyboard and my Sheeran Looper +.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Rejigged", "category": "Hardware & Hobbies", "thing_url": "https://rejigged.app/", "hn_url": "https://news.ycombinator.com/item?id=51051252", "source_story_title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "summary": "A site that generates alternate builds from LEGO Technic sets you own.", "why_included": "A commenter tried it on a specific set and got a moving dragonfly design.", "evidence": "A commenter liked the moving dragonfly design generated for Technic backhoe set 42004-1.",
+      "evidence_sources": [{"comment_id":"51054409","comment_url":"https://news.ycombinator.com/item?id=51054409","author":"dpedu","excerpt":"Very cool! I used my freebie on backhoe set 42004-1 and it came up with a moving dragonfly.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "L'Affaire Siloxane", "category": "Reading & Watching", "thing_url": "https://mceglowski.substack.com/p/laffaire-siloxane", "hn_url": "https://news.ycombinator.com/item?id=51052363", "source_story_title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "summary": "A short account of how antiperspirant fumes disrupted the ISS water recycling system.", "why_included": "It’s an unexpected example of why life-support hardware needs testing in orbit.", "evidence": "A commenter recommended the article as a short, well-written read in a discussion of ISS water recycling.",
+      "evidence_sources": [{"comment_id":"51057210","comment_url":"https://news.ycombinator.com/item?id=51057210","author":"db48x","excerpt":"Here’s a well written, if short, article on the subject:","kind":"recommendation","parent_comment_id":"51056925"}]
+    },
+    {
+      "name": "The Colonel Comes to Japan", "category": "Reading & Watching", "thing_url": "https://www.youtube.com/watch?v=uwwmKcFVji8", "hn_url": "https://news.ycombinator.com/item?id=51048325", "source_story_title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "summary": "A 1981 episode of Enterprise about Kentucky Fried Chicken’s Japanese franchise.", "why_included": "A breach thread took a worthwhile detour into archival footage of KFC in Japan.", "evidence": "A commenter recommended the episode and fondly recalled watching it.",
+      "evidence_sources": [{"comment_id":"51049349","comment_url":"https://news.ycombinator.com/item?id=51049349","author":"kotaKat","excerpt":"The Colonel Comes to Japan. It was really cool watching this back in the day.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"51049286"}]
+    },
+    {
+      "name": "Simple Generational Garbage Collection and Fast Allocation", "category": "Reading & Watching", "thing_url": "https://www.cs.princeton.edu/~appel/papers/143.pdf", "hn_url": "https://news.ycombinator.com/item?id=51052301", "source_story_title": "Challenging projects every programmer should try (2019)",
+      "summary": "Andrew Appel’s paper on generational garbage collection and fast memory allocation.", "why_included": "A reader reported a performance improvement after applying the approach.", "evidence": "A commenter recommended Appel’s two-stage generational collector and reported improved performance over a basic collector in their own system.",
+      "evidence_sources": [{"comment_id":"51053587","comment_url":"https://news.ycombinator.com/item?id=51053587","author":"taolson","excerpt":"a fairly simple improvement to it is to make it into a 2-stage generational collector, as described in Appel's paper:","kind":"recommendation","context":"first_hand_use","parent_comment_id":"51053492"}]
+    }
+  ]
+}

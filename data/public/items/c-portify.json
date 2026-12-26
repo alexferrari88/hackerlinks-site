@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-26T05:16:49+01:00",
+  "id": "c-portify",
+  "last_seen_at": "2026-12-26T05:16:49+01:00",
+  "latest_mention_id": "2026-12-26:c-portify:51047663",
+  "mention_ids": [
+    "2026-12-26:c-portify:51047663"
+  ],
+  "name": "C-Portify",
+  "slug": "c-portify",
+  "summary": "A hardware conversion kit for replacing USB-B sockets with USB-C.",
+  "thing_url": "https://github.com/1c3d1v3r/C-Portify",
+  "times_seen": 1,
+  "why_included": "The thread gave a concrete use case: updating music gear that still ships with USB-B."
+}

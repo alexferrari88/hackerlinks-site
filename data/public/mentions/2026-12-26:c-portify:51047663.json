@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter enthusiastically identified a MIDI keyboard and a looper they planned to convert.",
+  "evidence_sources": [
+    {
+      "author": "ElijahLynn",
+      "comment_id": "51052010",
+      "comment_url": "https://news.ycombinator.com/item?id=51052010",
+      "excerpt": "This is amazing!! I have devices that I am definitely going to convert, like my Akai Play Mini midi keyboard and my Sheeran Looper +.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51047663",
+  "id": "2026-12-26:c-portify:51047663",
+  "is_repeat": false,
+  "issue_id": "2026-12-26",
+  "item_id": "c-portify",
+  "rank": 4,
+  "seen_at": "2026-12-26T05:16:49+01:00",
+  "source_story_id": "51047663",
+  "source_story_title": "C-Portify: USB-B to USB-C conversion kit"
+}

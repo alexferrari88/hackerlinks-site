@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter liked the moving dragonfly design generated for Technic backhoe set 42004-1.",
+  "evidence_sources": [
+    {
+      "author": "dpedu",
+      "comment_id": "51054409",
+      "comment_url": "https://news.ycombinator.com/item?id=51054409",
+      "context": "first_hand_use",
+      "excerpt": "Very cool! I used my freebie on backhoe set 42004-1 and it came up with a moving dragonfly.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51051252",
+  "id": "2026-12-26:rejigged:51051252",
+  "is_repeat": false,
+  "issue_id": "2026-12-26",
+  "item_id": "rejigged",
+  "rank": 5,
+  "seen_at": "2026-12-26T05:16:49+01:00",
+  "source_story_id": "51051252",
+  "source_story_title": "Show HN: Rejigged - New Designs from Technic sets you already own"
+}

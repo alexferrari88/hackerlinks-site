@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter recommended Appel\u2019s two-stage generational collector and reported improved performance over a basic collector in their own system.",
+  "evidence_sources": [
+    {
+      "author": "taolson",
+      "comment_id": "51053587",
+      "comment_url": "https://news.ycombinator.com/item?id=51053587",
+      "context": "first_hand_use",
+      "excerpt": "a fairly simple improvement to it is to make it into a 2-stage generational collector, as described in Appel's paper:",
+      "kind": "recommendation",
+      "parent_comment_id": "51053492"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51052301",
+  "id": "2026-12-26:simple-generational-garbage-collection-and-fast-allocation:51052301",
+  "is_repeat": false,
+  "issue_id": "2026-12-26",
+  "item_id": "simple-generational-garbage-collection-and-fast-allocation",
+  "rank": 8,
+  "seen_at": "2026-12-26T05:16:49+01:00",
+  "source_story_id": "51052301",
+  "source_story_title": "Challenging projects every programmer should try (2019)"
+}

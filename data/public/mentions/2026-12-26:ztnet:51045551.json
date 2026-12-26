@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter reported using ZTNET and praised its interface and features.",
+  "evidence_sources": [
+    {
+      "author": "antoniomika",
+      "comment_id": "51045964",
+      "comment_url": "https://news.ycombinator.com/item?id=51045964",
+      "context": "first_hand_use",
+      "excerpt": "If you want a nice UI, I've been using ztnet [0] which is pretty great and has a good number of unique features.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51045551",
+  "id": "2026-12-26:ztnet:51045551",
+  "is_repeat": false,
+  "issue_id": "2026-12-26",
+  "item_id": "ztnet",
+  "rank": 1,
+  "seen_at": "2026-12-26T05:16:49+01:00",
+  "source_story_id": "51045551",
+  "source_story_title": "Zerotier Data Security Incident"
+}

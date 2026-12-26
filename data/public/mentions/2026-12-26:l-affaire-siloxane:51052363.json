@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended the article as a short, well-written read in a discussion of ISS water recycling.",
+  "evidence_sources": [
+    {
+      "author": "db48x",
+      "comment_id": "51057210",
+      "comment_url": "https://news.ycombinator.com/item?id=51057210",
+      "excerpt": "Here\u2019s a well written, if short, article on the subject:",
+      "kind": "recommendation",
+      "parent_comment_id": "51056925"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51052363",
+  "id": "2026-12-26:l-affaire-siloxane:51052363",
+  "is_repeat": false,
+  "issue_id": "2026-12-26",
+  "item_id": "l-affaire-siloxane",
+  "rank": 6,
+  "seen_at": "2026-12-26T05:16:49+01:00",
+  "source_story_id": "51052363",
+  "source_story_title": "Astronauts conduct Christmas Eve spacewalk to repair ISS"
+}

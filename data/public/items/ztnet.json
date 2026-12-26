@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-26T05:16:49+01:00",
+  "id": "ztnet",
+  "last_seen_at": "2026-12-26T05:16:49+01:00",
+  "latest_mention_id": "2026-12-26:ztnet:51045551",
+  "mention_ids": [
+    "2026-12-26:ztnet:51045551"
+  ],
+  "name": "ZTNET",
+  "slug": "ztnet",
+  "summary": "A web interface for managing a self-hosted ZeroTier network controller.",
+  "thing_url": "https://github.com/sinamics/ztnet",
+  "times_seen": 1,
+  "why_included": "A user recommended it as a friendly interface for running your own controller."
+}
