@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-27T05:31:55+01:00",
+  "id": "apollo-expeditions-to-the-moon",
+  "last_seen_at": "2026-12-27T05:31:55+01:00",
+  "latest_mention_id": "2026-12-27:apollo-expeditions-to-the-moon:51032454",
+  "mention_ids": [
+    "2026-12-27:apollo-expeditions-to-the-moon:51032454"
+  ],
+  "name": "Apollo Expeditions to the Moon",
+  "slug": "apollo-expeditions-to-the-moon",
+  "summary": "A freely available NASA book tracing Apollo from early planning through Apollo 17.",
+  "thing_url": "https://ntrs.nasa.gov/citations/19760005868",
+  "times_seen": 1,
+  "why_included": "A reader recommended it for its photographs, documentary research, and interviews."
+}

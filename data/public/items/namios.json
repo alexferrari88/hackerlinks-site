@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-27T05:31:55+01:00",
+  "id": "namios",
+  "last_seen_at": "2026-12-27T05:31:55+01:00",
+  "latest_mention_id": "2026-12-27:namios:51060641",
+  "mention_ids": [
+    "2026-12-27:namios:51060641"
+  ],
+  "name": "namiOS",
+  "slug": "namios",
+  "summary": "An alpha Linux distribution that declares its desktop, apps, and settings in one file.",
+  "thing_url": "https://namios.dev/welcome",
+  "times_seen": 1,
+  "why_included": "A user found the alpha surprisingly polished and got Wayland running without tweaks on an old iMac."
+}

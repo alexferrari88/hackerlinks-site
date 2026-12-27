@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter called the alpha polished despite bugs and reported that Wayland worked out of the box on their old iMac.",
+  "evidence_sources": [
+    {
+      "author": "tamimio",
+      "comment_id": "51064666",
+      "comment_url": "https://news.ycombinator.com/item?id=51064666",
+      "context": "first_hand_use",
+      "excerpt": "I used the NamiOS (not just the package manager) the other day and the overall experience was pleasant: clean, polished, attention to detail despite few bugs which is ok for an alpha release, and it\u2019s the only distribution with wayland that worked out of the box on an old iMac I have",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51060641",
+  "id": "2026-12-27:namios:51060641",
+  "is_repeat": false,
+  "issue_id": "2026-12-27",
+  "item_id": "namios",
+  "rank": 1,
+  "seen_at": "2026-12-27T05:31:55+01:00",
+  "source_story_id": "51060641",
+  "source_story_title": "Simpler, Faster, Alternative to Nix"
+}

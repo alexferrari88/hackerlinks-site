@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter said nix-darwin worked well for them and integrated directly with their Nix flake.",
+  "evidence_sources": [
+    {
+      "author": "alexghr",
+      "comment_id": "51064557",
+      "comment_url": "https://news.ycombinator.com/item?id=51064557",
+      "context": "first_hand_use",
+      "excerpt": "For me it actually works really well. I use nix-darwin and the whole config integrates directly into my nix config flake",
+      "kind": "recommendation",
+      "parent_comment_id": "51064396"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51060641",
+  "id": "2026-12-27:nix-darwin:51060641",
+  "is_repeat": false,
+  "issue_id": "2026-12-27",
+  "item_id": "nix-darwin",
+  "rank": 3,
+  "seen_at": "2026-12-27T05:31:55+01:00",
+  "source_story_id": "51060641",
+  "source_story_title": "Simpler, Faster, Alternative to Nix"
+}

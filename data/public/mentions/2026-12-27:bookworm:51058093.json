@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter tried Bookworm and found it more readable and pleasant than they had expected.",
+  "evidence_sources": [
+    {
+      "author": "boltzmann64",
+      "comment_id": "51060845",
+      "comment_url": "https://news.ycombinator.com/item?id=51060845",
+      "context": "first_hand_use",
+      "excerpt": "i went in expecting it to be a ai vibecoded gimmick, but it turns out to be surprisingly readable and pleasant.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51058093",
+  "id": "2026-12-27:bookworm:51058093",
+  "is_repeat": false,
+  "issue_id": "2026-12-27",
+  "item_id": "bookworm",
+  "rank": 5,
+  "seen_at": "2026-12-27T05:31:55+01:00",
+  "source_story_id": "51058093",
+  "source_story_title": "Bookworm is a 3D PDF reader"
+}

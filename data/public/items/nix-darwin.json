@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-27T05:31:55+01:00",
+  "id": "nix-darwin",
+  "last_seen_at": "2026-12-27T05:31:55+01:00",
+  "latest_mention_id": "2026-12-27:nix-darwin:51060641",
+  "mention_ids": [
+    "2026-12-27:nix-darwin:51060641"
+  ],
+  "name": "nix-darwin",
+  "slug": "nix-darwin",
+  "summary": "A collection of Nix modules for declaratively managing macOS settings and software.",
+  "thing_url": "https://github.com/nix-darwin/nix-darwin",
+  "times_seen": 1,
+  "why_included": "A user reported folding their entire Mac configuration into their existing Nix flake."
+}

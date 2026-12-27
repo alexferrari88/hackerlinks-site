@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter suggested GNU Stow as an alternative that avoids leaving Debian.",
+  "evidence_sources": [
+    {
+      "author": "beepbooptheory",
+      "comment_id": "51063803",
+      "comment_url": "https://news.ycombinator.com/item?id=51063803",
+      "excerpt": "Yeah but there is a lot of solutions here we used to use back in the day without leaving Debian land that your AI thing-ey probably would like even more. Something like GNU Stow would give you the best of both worlds here probably!",
+      "kind": "recommendation",
+      "parent_comment_id": "51062937"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51060641",
+  "id": "2026-12-27:gnu-stow:51060641",
+  "is_repeat": false,
+  "issue_id": "2026-12-27",
+  "item_id": "gnu-stow",
+  "rank": 2,
+  "seen_at": "2026-12-27T05:31:55+01:00",
+  "source_story_id": "51060641",
+  "source_story_title": "Simpler, Faster, Alternative to Nix"
+}

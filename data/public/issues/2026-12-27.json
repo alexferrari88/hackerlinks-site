@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T05:31:55+01:00",
+  "headline": "10 interesting things surfaced from HN on 2026-12-27",
+  "id": "2026-12-27",
+  "mention_ids": [
+    "2026-12-27:namios:51060641",
+    "2026-12-27:gnu-stow:51060641",
+    "2026-12-27:nix-darwin:51060641",
+    "2026-12-27:guition-esp32-s3-4848s040:51059526",
+    "2026-12-27:bookworm:51058093",
+    "2026-12-27:apollo-expeditions-to-the-moon:51032454",
+    "2026-12-27:what-is-impressionism:51051835",
+    "2026-12-27:the-browns-and-the-smiths:51053147",
+    "2026-12-27:the-case-of-the-500-mile-email:51053815",
+    "2026-12-27:spangles-muldoon:51066416"
+  ],
+  "summary": {
+    "items_surfaced": 10,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

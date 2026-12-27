@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter recommended the NASA volume and singled out its photographs, research, and interviews.",
+  "evidence_sources": [
+    {
+      "author": "decasia",
+      "comment_id": "51067874",
+      "comment_url": "https://news.ycombinator.com/item?id=51067874",
+      "context": "first_hand_use",
+      "excerpt": "I would highly recommend it to anyone who is interested in this stuff. Amazing photos, amazing documentary research and interviews.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51032454",
+  "id": "2026-12-27:apollo-expeditions-to-the-moon:51032454",
+  "is_repeat": false,
+  "issue_id": "2026-12-27",
+  "item_id": "apollo-expeditions-to-the-moon",
+  "rank": 6,
+  "seen_at": "2026-12-27T05:31:55+01:00",
+  "source_story_id": "51032454",
+  "source_story_title": "We Built the Saturn V"
+}

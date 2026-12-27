@@ -1,0 +1,133 @@
+{
+  "version": 2,
+  "run_date": "2026-12-27",
+  "generated_at": "2026-12-27T05:31:55+01:00",
+  "summary": "Ten HN recommendations span declarative system tools, a Home Assistant touch panel, a 3D reader, and books and stories about Apollo, music, radio, and networking.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "10 items surfaced | 30/30 current front-page stories processed | run artifact updated; history not updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {
+    "frontpage_url": "https://news.ycombinator.com/front",
+    "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-27.json",
+    "sha256": "48ec24c3f1729cd89c7b9e63ab2caf9738aebafd41cd2795d8dc916c63eed951",
+    "bytes": 3799471,
+    "crawl_complete": true,
+    "story_count": 30,
+    "comment_count": 5896,
+    "fetched_item_count": 5926,
+    "fetch_error_count": 0
+  },
+  "items": [
+    {
+      "name": "namiOS",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://namios.dev/welcome",
+      "hn_url": "https://news.ycombinator.com/item?id=51060641",
+      "source_story_title": "Simpler, Faster, Alternative to Nix",
+      "summary": "An alpha Linux distribution that declares its desktop, apps, and settings in one file.",
+      "why_included": "A user found the alpha surprisingly polished and got Wayland running without tweaks on an old iMac.",
+      "evidence": "A commenter called the alpha polished despite bugs and reported that Wayland worked out of the box on their old iMac.",
+      "evidence_sources": [{"comment_id":"51064666","comment_url":"https://news.ycombinator.com/item?id=51064666","author":"tamimio","excerpt":"I used the NamiOS (not just the package manager) the other day and the overall experience was pleasant: clean, polished, attention to detail despite few bugs which is ok for an alpha release, and it’s the only distribution with wayland that worked out of the box on an old iMac I have","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "GNU Stow",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://www.gnu.org/software/stow/",
+      "hn_url": "https://news.ycombinator.com/item?id=51060641",
+      "source_story_title": "Simpler, Faster, Alternative to Nix",
+      "summary": "A symlink manager that keeps dotfiles organized without moving where applications look for them.",
+      "why_included": "It was recommended as a simpler option for people who want to stay on Debian.",
+      "evidence": "A commenter suggested GNU Stow as an alternative that avoids leaving Debian.",
+      "evidence_sources": [{"comment_id":"51063803","comment_url":"https://news.ycombinator.com/item?id=51063803","author":"beepbooptheory","excerpt":"Yeah but there is a lot of solutions here we used to use back in the day without leaving Debian land that your AI thing-ey probably would like even more. Something like GNU Stow would give you the best of both worlds here probably!","kind":"recommendation","parent_comment_id":"51062937"}]
+    },
+    {
+      "name": "nix-darwin",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://github.com/nix-darwin/nix-darwin",
+      "hn_url": "https://news.ycombinator.com/item?id=51060641",
+      "source_story_title": "Simpler, Faster, Alternative to Nix",
+      "summary": "A collection of Nix modules for declaratively managing macOS settings and software.",
+      "why_included": "A user reported folding their entire Mac configuration into their existing Nix flake.",
+      "evidence": "A commenter said nix-darwin worked well for them and integrated directly with their Nix flake.",
+      "evidence_sources": [{"comment_id":"51064557","comment_url":"https://news.ycombinator.com/item?id=51064557","author":"alexghr","excerpt":"For me it actually works really well. I use nix-darwin and the whole config integrates directly into my nix config flake","kind":"recommendation","context":"first_hand_use","parent_comment_id":"51064396"}]
+    },
+    {
+      "name": "Guition ESP32-S3-4848S040",
+      "category": "Hardware & Home Automation",
+      "thing_url": "https://tessera-maxgramser.on-forge.com/screens/guition",
+      "hn_url": "https://news.ycombinator.com/item?id=51059526",
+      "source_story_title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "summary": "A four-inch square ESP32 touchscreen for building compact Home Assistant wall controls.",
+      "why_included": "A buyer recommended it when someone asked for affordable touchscreen hardware.",
+      "evidence": "A commenter identified the four-inch Guition used in the project docs and said three units they bought worked well.",
+      "evidence_sources": [{"comment_id":"51060638","comment_url":"https://news.ycombinator.com/item?id=51060638","author":"mbesto","excerpt":"These are the Guition 4\" that are heavily referenced throughout their docs. I bought 3 of them recently and work great:","kind":"recommendation","context":"first_hand_use","parent_comment_id":"51060105"}]
+    },
+    {
+      "name": "Bookworm",
+      "category": "Reading & Media",
+      "thing_url": "https://resarytrew.github.io/bookworm/",
+      "hn_url": "https://news.ycombinator.com/item?id=51058093",
+      "source_story_title": "Bookworm is a 3D PDF reader",
+      "summary": "A browser-based reader that renders PDFs and ebooks as a 3D book.",
+      "why_included": "A skeptical first-time reader found it surprisingly pleasant rather than gimmicky.",
+      "evidence": "A commenter tried Bookworm and found it more readable and pleasant than they had expected.",
+      "evidence_sources": [{"comment_id":"51060845","comment_url":"https://news.ycombinator.com/item?id=51060845","author":"boltzmann64","excerpt":"i went in expecting it to be a ai vibecoded gimmick, but it turns out to be surprisingly readable and pleasant.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Apollo Expeditions to the Moon",
+      "category": "Reading & Media",
+      "thing_url": "https://ntrs.nasa.gov/citations/19760005868",
+      "hn_url": "https://news.ycombinator.com/item?id=51032454",
+      "source_story_title": "We Built the Saturn V",
+      "summary": "A freely available NASA book tracing Apollo from early planning through Apollo 17.",
+      "why_included": "A reader recommended it for its photographs, documentary research, and interviews.",
+      "evidence": "A commenter recommended the NASA volume and singled out its photographs, research, and interviews.",
+      "evidence_sources": [{"comment_id":"51067874","comment_url":"https://news.ycombinator.com/item?id=51067874","author":"decasia","excerpt":"I would highly recommend it to anyone who is interested in this stuff. Amazing photos, amazing documentary research and interviews.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "What Is Impressionism?",
+      "category": "Reading & Media",
+      "thing_url": "https://leonardbernstein.com/lectures/television-scripts/young-peoples-concerts/what-is-impressionism",
+      "hn_url": "https://news.ycombinator.com/item?id=51051835",
+      "source_story_title": "Leonard Bernstein – What is a Melody? [video]",
+      "summary": "A Leonard Bernstein Young People’s Concert connecting Monet’s painting with Debussy’s music.",
+      "why_included": "A viewer named it their favorite Bernstein concert and recalled his onstage Monet example.",
+      "evidence": "A commenter named the Impressionism episode their favorite and remembered Bernstein bringing a large Monet print onto the Carnegie Hall stage.",
+      "evidence_sources": [{"comment_id":"51056600","comment_url":"https://news.ycombinator.com/item?id=51056600","author":"a19486","excerpt":"Of the Young People’s Concerts, the one on Impressionism is my favorite, where he drags a giant Monet print onto the Carnegie Hall stage.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "The Browns and the Smiths",
+      "category": "Reading & Media",
+      "thing_url": "https://www.gally.net/forgotten-novels/books/browns-and-the-smiths-davies/",
+      "hn_url": "https://news.ycombinator.com/item?id=51053147",
+      "source_story_title": "Ask HN: What fiction books have you been reading in 2026?",
+      "summary": "An 1863 novel about rival families and their children’s attachments in an English market town.",
+      "why_included": "A reader singled it out as an enjoyable rediscovery, and the linked edition is free to read.",
+      "evidence": "A commenter named Christiana Jane Davies’s book as one of two novels they had recently enjoyed.",
+      "evidence_sources": [{"comment_id":"51056210","comment_url":"https://news.ycombinator.com/item?id=51056210","author":"tkgally","excerpt":"Two novels I have enjoyed recently: The Browns and the Smiths by Christiana Jane Davies (1863)","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "The Case of the 500-Mile Email",
+      "category": "Reading & Media",
+      "thing_url": "https://www.ibiblio.org/harris/500milemail.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51053815",
+      "source_story_title": "Roughly Here: Finds where you are from network delay alone",
+      "summary": "A sysadmin’s account of troubleshooting email that seemed unable to travel beyond 500 miles.",
+      "why_included": "A reader enthusiastically seconded the story in a discussion about network latency.",
+      "evidence": "One commenter linked the 500-mile email story, and a reply enthusiastically endorsed it.",
+      "evidence_sources": [{"comment_id":"51059184","comment_url":"https://news.ycombinator.com/item?id=51059184","author":"RadiozRadioz","excerpt":"Reminds me of the 500-mile email:","kind":"comparison","parent_comment_id":null},{"comment_id":"51065273","comment_url":"https://news.ycombinator.com/item?id=51065273","author":"serious_angel","excerpt":"Thank you! This is a dear freaking awesome one, and is much related, indeed!","kind":"recommendation","parent_comment_id":"51059184"}]
+    },
+    {
+      "name": "Spangles Muldoon",
+      "category": "Reading & Media",
+      "thing_url": "https://nostalgiacentral.com/pop-culture/radio/spangles-muldoon/",
+      "hn_url": "https://news.ycombinator.com/item?id=51066416",
+      "source_story_title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "summary": "A profile of Chris Cary, the pirate-radio DJ who went into the microcomputer business.",
+      "why_included": "A commenter recommended it as a side trip through pirate radio and early personal computing.",
+      "evidence": "A commenter recommended the profile, highlighting Chris Cary’s route from TV repair to Radio Caroline and early microcomputers.",
+      "evidence_sources": [{"comment_id":"51068530","comment_url":"https://news.ycombinator.com/item?id=51068530","author":"TheOtherHobbes","excerpt":"I recommend the story of Caroline DJ Spangles Muldoon (Chris Cary) who started out as a TV repair man, became a famous-ish DJ, made a fortune from a semi-pirated design of an early microcomputer","kind":"recommendation","parent_comment_id":null}]
+    }
+  ]
+}

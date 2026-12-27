@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-27T05:31:55+01:00",
+  "id": "gnu-stow",
+  "last_seen_at": "2026-12-27T05:31:55+01:00",
+  "latest_mention_id": "2026-12-27:gnu-stow:51060641",
+  "mention_ids": [
+    "2026-12-27:gnu-stow:51060641"
+  ],
+  "name": "GNU Stow",
+  "slug": "gnu-stow",
+  "summary": "A symlink manager that keeps dotfiles organized without moving where applications look for them.",
+  "thing_url": "https://www.gnu.org/software/stow/",
+  "times_seen": 1,
+  "why_included": "It was recommended as a simpler option for people who want to stay on Debian."
+}

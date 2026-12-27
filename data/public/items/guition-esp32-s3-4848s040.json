@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-27T05:31:55+01:00",
+  "id": "guition-esp32-s3-4848s040",
+  "last_seen_at": "2026-12-27T05:31:55+01:00",
+  "latest_mention_id": "2026-12-27:guition-esp32-s3-4848s040:51059526",
+  "mention_ids": [
+    "2026-12-27:guition-esp32-s3-4848s040:51059526"
+  ],
+  "name": "Guition ESP32-S3-4848S040",
+  "slug": "guition-esp32-s3-4848s040",
+  "summary": "A four-inch square ESP32 touchscreen for building compact Home Assistant wall controls.",
+  "thing_url": "https://tessera-maxgramser.on-forge.com/screens/guition",
+  "times_seen": 1,
+  "why_included": "A buyer recommended it when someone asked for affordable touchscreen hardware."
+}

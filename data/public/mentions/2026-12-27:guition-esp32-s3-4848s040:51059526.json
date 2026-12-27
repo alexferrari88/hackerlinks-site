@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter identified the four-inch Guition used in the project docs and said three units they bought worked well.",
+  "evidence_sources": [
+    {
+      "author": "mbesto",
+      "comment_id": "51060638",
+      "comment_url": "https://news.ycombinator.com/item?id=51060638",
+      "context": "first_hand_use",
+      "excerpt": "These are the Guition 4\" that are heavily referenced throughout their docs. I bought 3 of them recently and work great:",
+      "kind": "recommendation",
+      "parent_comment_id": "51060105"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51059526",
+  "id": "2026-12-27:guition-esp32-s3-4848s040:51059526",
+  "is_repeat": false,
+  "issue_id": "2026-12-27",
+  "item_id": "guition-esp32-s3-4848s040",
+  "rank": 4,
+  "seen_at": "2026-12-27T05:31:55+01:00",
+  "source_story_id": "51059526",
+  "source_story_title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl"
+}

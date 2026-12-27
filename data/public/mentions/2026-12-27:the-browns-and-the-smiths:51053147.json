@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter named Christiana Jane Davies\u2019s book as one of two novels they had recently enjoyed.",
+  "evidence_sources": [
+    {
+      "author": "tkgally",
+      "comment_id": "51056210",
+      "comment_url": "https://news.ycombinator.com/item?id=51056210",
+      "context": "first_hand_use",
+      "excerpt": "Two novels I have enjoyed recently: The Browns and the Smiths by Christiana Jane Davies (1863)",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51053147",
+  "id": "2026-12-27:the-browns-and-the-smiths:51053147",
+  "is_repeat": false,
+  "issue_id": "2026-12-27",
+  "item_id": "the-browns-and-the-smiths",
+  "rank": 8,
+  "seen_at": "2026-12-27T05:31:55+01:00",
+  "source_story_id": "51053147",
+  "source_story_title": "Ask HN: What fiction books have you been reading in 2026?"
+}

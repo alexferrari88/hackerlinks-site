@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-27T05:31:55+01:00",
+  "id": "the-case-of-the-500-mile-email",
+  "last_seen_at": "2026-12-27T05:31:55+01:00",
+  "latest_mention_id": "2026-12-27:the-case-of-the-500-mile-email:51053815",
+  "mention_ids": [
+    "2026-12-27:the-case-of-the-500-mile-email:51053815"
+  ],
+  "name": "The Case of the 500-Mile Email",
+  "slug": "the-case-of-the-500-mile-email",
+  "summary": "A sysadmin\u2019s account of troubleshooting email that seemed unable to travel beyond 500 miles.",
+  "thing_url": "https://www.ibiblio.org/harris/500milemail.html",
+  "times_seen": 1,
+  "why_included": "A reader enthusiastically seconded the story in a discussion about network latency."
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-27T05:31:55+01:00",
+  "id": "bookworm",
+  "last_seen_at": "2026-12-27T05:31:55+01:00",
+  "latest_mention_id": "2026-12-27:bookworm:51058093",
+  "mention_ids": [
+    "2026-12-27:bookworm:51058093"
+  ],
+  "name": "Bookworm",
+  "slug": "bookworm",
+  "summary": "A browser-based reader that renders PDFs and ebooks as a 3D book.",
+  "thing_url": "https://resarytrew.github.io/bookworm/",
+  "times_seen": 1,
+  "why_included": "A skeptical first-time reader found it surprisingly pleasant rather than gimmicky."
+}

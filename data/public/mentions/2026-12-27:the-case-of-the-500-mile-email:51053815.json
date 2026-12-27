@@ -1,0 +1,30 @@
+{
+  "evidence": "One commenter linked the 500-mile email story, and a reply enthusiastically endorsed it.",
+  "evidence_sources": [
+    {
+      "author": "RadiozRadioz",
+      "comment_id": "51059184",
+      "comment_url": "https://news.ycombinator.com/item?id=51059184",
+      "excerpt": "Reminds me of the 500-mile email:",
+      "kind": "comparison",
+      "parent_comment_id": null
+    },
+    {
+      "author": "serious_angel",
+      "comment_id": "51065273",
+      "comment_url": "https://news.ycombinator.com/item?id=51065273",
+      "excerpt": "Thank you! This is a dear freaking awesome one, and is much related, indeed!",
+      "kind": "recommendation",
+      "parent_comment_id": "51059184"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51053815",
+  "id": "2026-12-27:the-case-of-the-500-mile-email:51053815",
+  "is_repeat": false,
+  "issue_id": "2026-12-27",
+  "item_id": "the-case-of-the-500-mile-email",
+  "rank": 9,
+  "seen_at": "2026-12-27T05:31:55+01:00",
+  "source_story_id": "51053815",
+  "source_story_title": "Roughly Here: Finds where you are from network delay alone"
+}
