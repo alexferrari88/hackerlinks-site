@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter praised the original decorative initials and vignettes and pointed readers to the project repository.",
+  "evidence_sources": [
+    {
+      "author": "bazzargh",
+      "comment_id": "51072619",
+      "comment_url": "https://news.ycombinator.com/item?id=51072619",
+      "excerpt": "the ones in git now are quite different from his original versions, which he said he was unhappy with (but were still pretty good!) - scroll down",
+      "kind": "recommendation",
+      "parent_comment_id": "51071011"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51065904",
+  "id": "2026-12-28:jemmybuttons-byrneeuclid:51065904",
+  "is_repeat": false,
+  "issue_id": "2026-12-28",
+  "item_id": "jemmybuttons-byrneeuclid",
+  "rank": 9,
+  "seen_at": "2026-12-28T05:17:09+01:00",
+  "source_story_id": "51065904",
+  "source_story_title": "Filling arbitrary shapes with non-overlapping procedural floral patterns"
+}

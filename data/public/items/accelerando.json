@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-28T05:17:09+01:00",
+  "id": "accelerando",
+  "last_seen_at": "2026-12-28T05:17:09+01:00",
+  "latest_mention_id": "2026-12-28:accelerando:51073598",
+  "mention_ids": [
+    "2026-12-28:accelerando:51073598"
+  ],
+  "name": "Accelerando",
+  "slug": "accelerando",
+  "summary": "A free Charles Stross science-fiction novel about three generations living through the technological singularity.",
+  "thing_url": "https://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando-intro.html",
+  "times_seen": 1,
+  "why_included": "It earned a direct recommendation in an unlikely setting: a discussion about chipmaking capacity."
+}

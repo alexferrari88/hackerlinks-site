@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter said they like using keynav alongside other keyboard-based mouse tools.",
+  "evidence_sources": [
+    {
+      "author": "alembic_fumes",
+      "comment_id": "51072669",
+      "comment_url": "https://news.ycombinator.com/item?id=51072669",
+      "context": "first_hand_use",
+      "excerpt": "I like to use various keyboard-based mouse input methods like keyd (warpd), keynav",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51035710",
+  "id": "2026-12-28:keynav:51035710",
+  "is_repeat": false,
+  "issue_id": "2026-12-28",
+  "item_id": "keynav",
+  "rank": 3,
+  "seen_at": "2026-12-28T05:17:09+01:00",
+  "source_story_id": "51035710",
+  "source_story_title": "I spent 4 days trying to fake a human mouse"
+}

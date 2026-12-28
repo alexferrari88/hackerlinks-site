@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-28T05:17:09+01:00",
+  "id": "scooping-the-loop-snooper",
+  "last_seen_at": "2026-12-28T05:17:09+01:00",
+  "latest_mention_id": "2026-12-28:scooping-the-loop-snooper:51073273",
+  "mention_ids": [
+    "2026-12-28:scooping-the-loop-snooper:51073273"
+  ],
+  "name": "Scooping the Loop Snooper",
+  "slug": "scooping-the-loop-snooper",
+  "summary": "Geoffrey K. Pullum\u2019s poem proves in verse that the halting problem is undecidable.",
+  "thing_url": "https://www.lel.ed.ac.uk/~gpullum/loopsnoop.html",
+  "times_seen": 1,
+  "why_included": "A commenter explicitly recommended it as a beautiful meeting of mathematics and art."
+}

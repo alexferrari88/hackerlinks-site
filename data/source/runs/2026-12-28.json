@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "run_date": "2026-12-28",
+  "generated_at": "2026-12-28T05:17:09+01:00",
+  "summary": "Ten HN recommendations span lightweight desktop tools, local inference, and memorable ways to teach math and computing.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "10 items surfaced | 30/30 current front-page stories processed | run artifact updated; history not updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-28.json", "sha256": "91eb804449ca56542731d9b4d0a98c1eac8e9fe659f8aab2cfa46cdfbe3e5805", "bytes": 2519572, "crawl_complete": true, "story_count": 30, "comment_count": 4090, "fetched_item_count": 4120, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "TailRemote", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/LewisOrton/tailremote", "hn_url": "https://news.ycombinator.com/item?id=51036693", "source_story_title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "summary": "A tiny WebRTC remote desktop host for Tailscale or your local network.", "why_included": "An independent remote desktop developer liked the project while questioning its frame-rate claim.", "evidence": "A commenter working on remote desktop software liked the project but warned that capture rate does not guarantee sustained delivery at that quality over a network.", "evidence_sources": [
+        {"comment_id":"51075001","comment_url":"https://news.ycombinator.com/item?id=51075001","author":"jarym","excerpt":"that might be the capture rate but it’s unlikely you’ll get that maintained at any quality over a network connection. That bugbear aside, this is pretty neat.","kind":"recommendation","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Xenithium", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/Niluthon/Xenithium", "hn_url": "https://news.ycombinator.com/item?id=51070459", "source_story_title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "summary": "A local language-model inference server for one or more Intel Arc Pro GPUs.", "why_included": "The recommendation comes from someone who ran it on Arc Pro B70 hardware.", "evidence": "A user reported good performance with both single-card and multi-card B70 setups.", "evidence_sources": [
+        {"comment_id":"51074926","comment_url":"https://news.ycombinator.com/item?id=51074926","author":"FloatArtifact","excerpt":"I've been using Xenithium it's like radiance but for intel. The performance has been great with one B70 or two or more.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "keynav", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/jordansissel/keynav", "hn_url": "https://news.ycombinator.com/item?id=51035710", "source_story_title": "I spent 4 days trying to fake a human mouse",
+      "summary": "An X11 utility that moves the pointer by subdividing the screen with keystrokes.", "why_included": "A commenter who prefers keyboard-driven pointer navigation named it among their tools.", "evidence": "A commenter said they like using keynav alongside other keyboard-based mouse tools.", "evidence_sources": [
+        {"comment_id":"51072669","comment_url":"https://news.ycombinator.com/item?id=51072669","author":"alembic_fumes","excerpt":"I like to use various keyboard-based mouse input methods like keyd (warpd), keynav","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "TinyApps.org", "category": "Dev Tools & Workflows", "thing_url": "https://tinyapps.org/", "hn_url": "https://news.ycombinator.com/item?id=51073734", "source_story_title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "summary": "A long-running catalog of small utilities, primarily for Windows, with a Mac section.", "why_included": "The catalog drew both explicit praise and a report of repeated past use.", "evidence": "One commenter praised the collection; another said it used to be their first stop when looking for utilities.", "evidence_sources": [
+        {"comment_id":"51074632","comment_url":"https://news.ycombinator.com/item?id=51074632","author":"huhtenberg","excerpt":"Excellent collection, great looking website, what's not to like? :)","kind":"recommendation","parent_comment_id":null},
+        {"comment_id":"51077219","comment_url":"https://news.ycombinator.com/item?id=51077219","author":"omnibs","excerpt":"back then i used to browse tinyapps.org first when searching for utility apps","kind":"recommendation","context":"first_hand_use","parent_comment_id":"51077143"}
+      ]
+    },
+    {
+      "name": "2026 Schedule C CSV Categorizer", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer", "hn_url": "https://news.ycombinator.com/item?id=51069516", "source_story_title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "summary": "An offline Python script that sorts bank CSV transactions into US Schedule C categories.", "why_included": "A commenter singled out offline operation, an advantage when handling financial exports.", "evidence": "A commenter explicitly praised the fact that the categorizer runs offline.", "evidence_sources": [
+        {"comment_id":"51070415","comment_url":"https://news.ycombinator.com/item?id=51070415","author":"yieldcrv","excerpt":"Love that its offline","kind":"recommendation","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "The Coding Train", "category": "Books, Talks & Learning", "thing_url": "https://thecodingtrain.com/", "hn_url": "https://news.ycombinator.com/item?id=51070142", "source_story_title": "Dither is a programming language for creative coding",
+      "summary": "Daniel Shiffman’s creative-coding tutorials teach through projects in p5.js and Processing.", "why_included": "It was explicitly recommended as a way to learn creative coding through examples.", "evidence": "A commenter recommended the channel for its educational projects using p5.js and Processing.", "evidence_sources": [
+        {"comment_id":"51071626","comment_url":"https://news.ycombinator.com/item?id=51071626","author":"cl3misch","excerpt":"I came to the comments looking for p5.js / processing. Shoutout to The Coding Train, a great educational Youtube channel using them for various projects!","kind":"recommendation","parent_comment_id":"51071287"}
+      ]
+    },
+    {
+      "name": "Amar G. Bose: 6.312 Lecture 05", "category": "Books, Talks & Learning", "thing_url": "https://infinite.mit.edu/video/amar-g--bose--6-312-lecture-05/", "hn_url": "https://news.ycombinator.com/item?id=51073273", "source_story_title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "summary": "An MIT acoustics lecture connecting wave behavior with electrical circuit models.", "why_included": "A former attendee remembered the derivation as the moment waves and current clicked together.", "evidence": "A commenter called Bose’s derivation a favorite lecture and shared a recorded version, distinguishing it from the session they attended.", "evidence_sources": [
+        {"comment_id":"51074030","comment_url":"https://news.ycombinator.com/item?id=51074030","author":"neomantra","excerpt":"One of my favorite lectures was Dr Amar Bose deriving Kirchoff's Current Laws from Maxwell's Equations. I had never connected waves with current like that and he just banged it out on the board. This wasn't the lecture I was at, but here's an OCW of a version of it:","kind":"recommendation","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Scooping the Loop Snooper", "category": "Books, Talks & Learning", "thing_url": "https://www.lel.ed.ac.uk/~gpullum/loopsnoop.html", "hn_url": "https://news.ycombinator.com/item?id=51073273", "source_story_title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "summary": "Geoffrey K. Pullum’s poem proves in verse that the halting problem is undecidable.", "why_included": "A commenter explicitly recommended it as a beautiful meeting of mathematics and art.", "evidence": "A commenter described Pullum’s proof poem as beautiful and worth sharing for its blend of math and art.", "evidence_sources": [
+        {"comment_id":"51078570","comment_url":"https://news.ycombinator.com/item?id=51078570","author":"silviot","excerpt":"I'm not sure it really falls into the requested theme but I find it so beautiful I wish to share it. It sits at the crossroads of maths and art.","kind":"recommendation","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Jemmybutton’s Byrne–Euclid", "category": "Books, Talks & Learning", "thing_url": "https://github.com/jemmybutton/byrne-euclid/", "hn_url": "https://news.ycombinator.com/item?id=51065904", "source_story_title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "summary": "A MetaPost and TeX recreation of Oliver Byrne’s illustrated edition of Euclid.", "why_included": "A commenter pointed to the project’s decorative initials and vignettes as a concrete example of algorithmic ornament.", "evidence": "A commenter praised the original decorative initials and vignettes and pointed readers to the project repository.", "evidence_sources": [
+        {"comment_id":"51072619","comment_url":"https://news.ycombinator.com/item?id=51072619","author":"bazzargh","excerpt":"the ones in git now are quite different from his original versions, which he said he was unhappy with (but were still pretty good!) - scroll down","kind":"recommendation","parent_comment_id":"51071011"}
+      ]
+    },
+    {
+      "name": "Accelerando", "category": "Books, Talks & Learning", "thing_url": "https://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando-intro.html", "hn_url": "https://news.ycombinator.com/item?id=51073598", "source_story_title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "summary": "A free Charles Stross science-fiction novel about three generations living through the technological singularity.", "why_included": "It earned a direct recommendation in an unlikely setting: a discussion about chipmaking capacity.", "evidence": "A commenter praised the book and recalled its use of computing operations per unit mass as a measure of stellar-scale computing.", "evidence_sources": [
+        {"comment_id":"51076884","comment_url":"https://news.ycombinator.com/item?id=51076884","author":"fnordpiglet","excerpt":"In Accelerando one of the metrics is compute capacity around a star in operations per unit of mass. Great book.","kind":"recommendation","parent_comment_id":"51076175"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter working on remote desktop software liked the project but warned that capture rate does not guarantee sustained delivery at that quality over a network.",
+  "evidence_sources": [
+    {
+      "author": "jarym",
+      "comment_id": "51075001",
+      "comment_url": "https://news.ycombinator.com/item?id=51075001",
+      "excerpt": "that might be the capture rate but it\u2019s unlikely you\u2019ll get that maintained at any quality over a network connection. That bugbear aside, this is pretty neat.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51036693",
+  "id": "2026-12-28:tailremote:51036693",
+  "is_repeat": false,
+  "issue_id": "2026-12-28",
+  "item_id": "tailremote",
+  "rank": 1,
+  "seen_at": "2026-12-28T05:17:09+01:00",
+  "source_story_id": "51036693",
+  "source_story_title": "Tailremote, a WebRTC desktop streaming that fits on a floppy"
+}

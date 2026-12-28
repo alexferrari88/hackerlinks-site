@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-28T05:17:09+01:00",
+  "id": "2026-schedule-c-csv-categorizer",
+  "last_seen_at": "2026-12-28T05:17:09+01:00",
+  "latest_mention_id": "2026-12-28:2026-schedule-c-csv-categorizer:51069516",
+  "mention_ids": [
+    "2026-12-28:2026-schedule-c-csv-categorizer:51069516"
+  ],
+  "name": "2026 Schedule C CSV Categorizer",
+  "slug": "2026-schedule-c-csv-categorizer",
+  "summary": "An offline Python script that sorts bank CSV transactions into US Schedule C categories.",
+  "thing_url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+  "times_seen": 1,
+  "why_included": "A commenter singled out offline operation, an advantage when handling financial exports."
+}

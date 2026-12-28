@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-28T05:17:09+01:00",
+  "id": "the-coding-train",
+  "last_seen_at": "2026-12-28T05:17:09+01:00",
+  "latest_mention_id": "2026-12-28:the-coding-train:51070142",
+  "mention_ids": [
+    "2026-12-28:the-coding-train:51070142"
+  ],
+  "name": "The Coding Train",
+  "slug": "the-coding-train",
+  "summary": "Daniel Shiffman\u2019s creative-coding tutorials teach through projects in p5.js and Processing.",
+  "thing_url": "https://thecodingtrain.com/",
+  "times_seen": 1,
+  "why_included": "It was explicitly recommended as a way to learn creative coding through examples."
+}

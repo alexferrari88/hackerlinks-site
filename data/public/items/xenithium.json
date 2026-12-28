@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-28T05:17:09+01:00",
+  "id": "xenithium",
+  "last_seen_at": "2026-12-28T05:17:09+01:00",
+  "latest_mention_id": "2026-12-28:xenithium:51070459",
+  "mention_ids": [
+    "2026-12-28:xenithium:51070459"
+  ],
+  "name": "Xenithium",
+  "slug": "xenithium",
+  "summary": "A local language-model inference server for one or more Intel Arc Pro GPUs.",
+  "thing_url": "https://github.com/Niluthon/Xenithium",
+  "times_seen": 1,
+  "why_included": "The recommendation comes from someone who ran it on Arc Pro B70 hardware."
+}

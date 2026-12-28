@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter praised the book and recalled its use of computing operations per unit mass as a measure of stellar-scale computing.",
+  "evidence_sources": [
+    {
+      "author": "fnordpiglet",
+      "comment_id": "51076884",
+      "comment_url": "https://news.ycombinator.com/item?id=51076884",
+      "excerpt": "In Accelerando one of the metrics is compute capacity around a star in operations per unit of mass. Great book.",
+      "kind": "recommendation",
+      "parent_comment_id": "51076175"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51073598",
+  "id": "2026-12-28:accelerando:51073598",
+  "is_repeat": false,
+  "issue_id": "2026-12-28",
+  "item_id": "accelerando",
+  "rank": 10,
+  "seen_at": "2026-12-28T05:17:09+01:00",
+  "source_story_id": "51073598",
+  "source_story_title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023"
+}

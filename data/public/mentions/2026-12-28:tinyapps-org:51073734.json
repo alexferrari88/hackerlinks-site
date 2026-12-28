@@ -1,0 +1,31 @@
+{
+  "evidence": "One commenter praised the collection; another said it used to be their first stop when looking for utilities.",
+  "evidence_sources": [
+    {
+      "author": "huhtenberg",
+      "comment_id": "51074632",
+      "comment_url": "https://news.ycombinator.com/item?id=51074632",
+      "excerpt": "Excellent collection, great looking website, what's not to like? :)",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "omnibs",
+      "comment_id": "51077219",
+      "comment_url": "https://news.ycombinator.com/item?id=51077219",
+      "context": "first_hand_use",
+      "excerpt": "back then i used to browse tinyapps.org first when searching for utility apps",
+      "kind": "recommendation",
+      "parent_comment_id": "51077143"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51073734",
+  "id": "2026-12-28:tinyapps-org:51073734",
+  "is_repeat": false,
+  "issue_id": "2026-12-28",
+  "item_id": "tinyapps-org",
+  "rank": 4,
+  "seen_at": "2026-12-28T05:17:09+01:00",
+  "source_story_id": "51073734",
+  "source_story_title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac"
+}

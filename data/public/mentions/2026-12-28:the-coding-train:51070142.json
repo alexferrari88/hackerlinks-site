@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended the channel for its educational projects using p5.js and Processing.",
+  "evidence_sources": [
+    {
+      "author": "cl3misch",
+      "comment_id": "51071626",
+      "comment_url": "https://news.ycombinator.com/item?id=51071626",
+      "excerpt": "I came to the comments looking for p5.js / processing. Shoutout to The Coding Train, a great educational Youtube channel using them for various projects!",
+      "kind": "recommendation",
+      "parent_comment_id": "51071287"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51070142",
+  "id": "2026-12-28:the-coding-train:51070142",
+  "is_repeat": false,
+  "issue_id": "2026-12-28",
+  "item_id": "the-coding-train",
+  "rank": 6,
+  "seen_at": "2026-12-28T05:17:09+01:00",
+  "source_story_id": "51070142",
+  "source_story_title": "Dither is a programming language for creative coding"
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-28T05:17:09+01:00",
+  "id": "jemmybuttons-byrneeuclid",
+  "last_seen_at": "2026-12-28T05:17:09+01:00",
+  "latest_mention_id": "2026-12-28:jemmybuttons-byrneeuclid:51065904",
+  "mention_ids": [
+    "2026-12-28:jemmybuttons-byrneeuclid:51065904"
+  ],
+  "name": "Jemmybutton\u2019s Byrne\u2013Euclid",
+  "slug": "jemmybuttons-byrneeuclid",
+  "summary": "A MetaPost and TeX recreation of Oliver Byrne\u2019s illustrated edition of Euclid.",
+  "thing_url": "https://github.com/jemmybutton/byrne-euclid/",
+  "times_seen": 1,
+  "why_included": "A commenter pointed to the project\u2019s decorative initials and vignettes as a concrete example of algorithmic ornament."
+}

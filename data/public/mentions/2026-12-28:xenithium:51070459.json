@@ -1,0 +1,23 @@
+{
+  "evidence": "A user reported good performance with both single-card and multi-card B70 setups.",
+  "evidence_sources": [
+    {
+      "author": "FloatArtifact",
+      "comment_id": "51074926",
+      "comment_url": "https://news.ycombinator.com/item?id=51074926",
+      "context": "first_hand_use",
+      "excerpt": "I've been using Xenithium it's like radiance but for intel. The performance has been great with one B70 or two or more.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51070459",
+  "id": "2026-12-28:xenithium:51070459",
+  "is_repeat": false,
+  "issue_id": "2026-12-28",
+  "item_id": "xenithium",
+  "rank": 2,
+  "seen_at": "2026-12-28T05:17:09+01:00",
+  "source_story_id": "51070459",
+  "source_story_title": "Intel GPU D270: Software Ready for Evolving AI Models"
+}

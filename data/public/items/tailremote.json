@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-28T05:17:09+01:00",
+  "id": "tailremote",
+  "last_seen_at": "2026-12-28T05:17:09+01:00",
+  "latest_mention_id": "2026-12-28:tailremote:51036693",
+  "mention_ids": [
+    "2026-12-28:tailremote:51036693"
+  ],
+  "name": "TailRemote",
+  "slug": "tailremote",
+  "summary": "A tiny WebRTC remote desktop host for Tailscale or your local network.",
+  "thing_url": "https://github.com/LewisOrton/tailremote",
+  "times_seen": 1,
+  "why_included": "An independent remote desktop developer liked the project while questioning its frame-rate claim."
+}

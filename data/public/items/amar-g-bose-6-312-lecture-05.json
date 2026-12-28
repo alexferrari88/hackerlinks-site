@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-28T05:17:09+01:00",
+  "id": "amar-g-bose-6-312-lecture-05",
+  "last_seen_at": "2026-12-28T05:17:09+01:00",
+  "latest_mention_id": "2026-12-28:amar-g-bose-6-312-lecture-05:51073273",
+  "mention_ids": [
+    "2026-12-28:amar-g-bose-6-312-lecture-05:51073273"
+  ],
+  "name": "Amar G. Bose: 6.312 Lecture 05",
+  "slug": "amar-g-bose-6-312-lecture-05",
+  "summary": "An MIT acoustics lecture connecting wave behavior with electrical circuit models.",
+  "thing_url": "https://infinite.mit.edu/video/amar-g--bose--6-312-lecture-05/",
+  "times_seen": 1,
+  "why_included": "A former attendee remembered the derivation as the moment waves and current clicked together."
+}

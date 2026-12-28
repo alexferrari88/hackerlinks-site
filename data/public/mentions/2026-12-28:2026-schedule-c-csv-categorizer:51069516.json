@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter explicitly praised the fact that the categorizer runs offline.",
+  "evidence_sources": [
+    {
+      "author": "yieldcrv",
+      "comment_id": "51070415",
+      "comment_url": "https://news.ycombinator.com/item?id=51070415",
+      "excerpt": "Love that its offline",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51069516",
+  "id": "2026-12-28:2026-schedule-c-csv-categorizer:51069516",
+  "is_repeat": false,
+  "issue_id": "2026-12-28",
+  "item_id": "2026-schedule-c-csv-categorizer",
+  "rank": 5,
+  "seen_at": "2026-12-28T05:17:09+01:00",
+  "source_story_id": "51069516",
+  "source_story_title": "Offline 2026 IRS Schedule C bank CSV categorizer"
+}

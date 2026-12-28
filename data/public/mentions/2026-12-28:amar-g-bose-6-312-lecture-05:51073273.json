@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter called Bose\u2019s derivation a favorite lecture and shared a recorded version, distinguishing it from the session they attended.",
+  "evidence_sources": [
+    {
+      "author": "neomantra",
+      "comment_id": "51074030",
+      "comment_url": "https://news.ycombinator.com/item?id=51074030",
+      "excerpt": "One of my favorite lectures was Dr Amar Bose deriving Kirchoff's Current Laws from Maxwell's Equations. I had never connected waves with current like that and he just banged it out on the board. This wasn't the lecture I was at, but here's an OCW of a version of it:",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51073273",
+  "id": "2026-12-28:amar-g-bose-6-312-lecture-05:51073273",
+  "is_repeat": false,
+  "issue_id": "2026-12-28",
+  "item_id": "amar-g-bose-6-312-lecture-05",
+  "rank": 7,
+  "seen_at": "2026-12-28T05:17:09+01:00",
+  "source_story_id": "51073273",
+  "source_story_title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?"
+}
