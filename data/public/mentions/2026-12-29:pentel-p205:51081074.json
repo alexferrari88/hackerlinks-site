@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter singled out the P205 and said they had used it for most of their life.",
+  "evidence_sources": [
+    {
+      "author": "bigbuppo",
+      "comment_id": "51083923",
+      "comment_url": "https://news.ycombinator.com/item?id=51083923",
+      "context": "first_hand_use",
+      "excerpt": "I'm a big fan of the Pentel P205. I've been using those pretty much my entire life.",
+      "kind": "recommendation",
+      "parent_comment_id": "51082892"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51081074",
+  "id": "2026-12-29:pentel-p205:51081074",
+  "is_repeat": false,
+  "issue_id": "2026-12-29",
+  "item_id": "pentel-p205",
+  "rank": 9,
+  "seen_at": "2026-12-29T05:17:41+01:00",
+  "source_story_id": "51081074",
+  "source_story_title": "Writing Leads to Thinking"
+}

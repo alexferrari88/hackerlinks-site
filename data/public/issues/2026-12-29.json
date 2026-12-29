@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T05:17:41+01:00",
+  "headline": "9 interesting things surfaced from HN on 2026-12-29",
+  "id": "2026-12-29",
+  "mention_ids": [
+    "2026-12-29:opencode-go:51093837",
+    "2026-12-29:noise-protocol-framework:51087429",
+    "2026-12-29:qbasically:51089265",
+    "2026-12-29:migrating-from-aws-to-self-hosting:51079983",
+    "2026-12-29:creativity-inc:51080492",
+    "2026-12-29:dietary-reference-intake-reports-and-tables:51085572",
+    "2026-12-29:apollo-8-day-6-the-green-team:51036649",
+    "2026-12-29:chatbot-chess-championship-2026:51083908",
+    "2026-12-29:pentel-p205:51081074"
+  ],
+  "summary": {
+    "items_surfaced": 9,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

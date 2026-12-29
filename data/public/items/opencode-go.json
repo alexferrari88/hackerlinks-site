@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-29T05:17:41+01:00",
+  "id": "opencode-go",
+  "last_seen_at": "2026-12-29T05:17:41+01:00",
+  "latest_mention_id": "2026-12-29:opencode-go:51093837",
+  "mention_ids": [
+    "2026-12-29:opencode-go:51093837"
+  ],
+  "name": "OpenCode Go",
+  "slug": "opencode-go",
+  "summary": "A coding-model subscription that works with the agent you already use.",
+  "thing_url": "https://opencode.ai/go",
+  "times_seen": 1,
+  "why_included": "It separates the model subscription from the choice of coding agent."
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-29T05:17:41+01:00",
+  "id": "apollo-8-day-6-the-green-team",
+  "last_seen_at": "2026-12-29T05:17:41+01:00",
+  "latest_mention_id": "2026-12-29:apollo-8-day-6-the-green-team:51036649",
+  "mention_ids": [
+    "2026-12-29:apollo-8-day-6-the-green-team:51036649"
+  ],
+  "name": "Apollo 8: Day 6 \u2014 The Green Team",
+  "slug": "apollo-8-day-6-the-green-team",
+  "summary": "An annotated Apollo 8 mission transcript with audio from the final day in flight.",
+  "thing_url": "https://apollojournals.org/afj/ap08fj/27day6_green.html",
+  "times_seen": 1,
+  "why_included": "It pairs mission audio with a searchable transcript and historical commentary."
+}

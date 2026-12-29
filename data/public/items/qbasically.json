@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-29T05:17:41+01:00",
+  "id": "qbasically",
+  "last_seen_at": "2026-12-29T05:17:41+01:00",
+  "latest_mention_id": "2026-12-29:qbasically:51089265",
+  "mention_ids": [
+    "2026-12-29:qbasically:51089265"
+  ],
+  "name": "QBasically",
+  "slug": "qbasically",
+  "summary": "A browser-based editor and runtime for writing and running QBasic programs.",
+  "thing_url": "https://www.qbasically.com/",
+  "times_seen": 1,
+  "why_included": "It makes an old teaching environment easy to revisit without setting up DOS."
+}

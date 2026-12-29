@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-29T05:17:41+01:00",
+  "id": "dietary-reference-intake-reports-and-tables",
+  "last_seen_at": "2026-12-29T05:17:41+01:00",
+  "latest_mention_id": "2026-12-29:dietary-reference-intake-reports-and-tables:51085572",
+  "mention_ids": [
+    "2026-12-29:dietary-reference-intake-reports-and-tables:51085572"
+  ],
+  "name": "Dietary Reference Intake Reports and Tables",
+  "slug": "dietary-reference-intake-reports-and-tables",
+  "summary": "A reference collection covering nutrient needs and upper intake limits by life stage.",
+  "thing_url": "https://ods.od.nih.gov/HealthInformation/nutrientrecommendations.aspx#dri",
+  "times_seen": 1,
+  "why_included": "It is a place to look up both recommended intake and how much is too much."
+}

@@ -1,0 +1,22 @@
+{
+  "evidence": "A reader who learned QBasic on school PCs called the browser recreation a highlight of the year.",
+  "evidence_sources": [
+    {
+      "author": "Iridiumkoivu",
+      "comment_id": "51093934",
+      "comment_url": "https://news.ycombinator.com/item?id=51093934",
+      "excerpt": "Ok, this is definitely the highlight of 2026 for me. Absolutely love this because we used to have simple MS-DOS / Win3.11 computers in lower secondary school with QBasic on them.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51089265",
+  "id": "2026-12-29:qbasically:51089265",
+  "is_repeat": false,
+  "issue_id": "2026-12-29",
+  "item_id": "qbasically",
+  "rank": 3,
+  "seen_at": "2026-12-29T05:17:41+01:00",
+  "source_story_id": "51089265",
+  "source_story_title": "QBasically"
+}

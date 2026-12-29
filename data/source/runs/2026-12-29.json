@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "run_date": "2026-12-29",
+  "generated_at": "2026-12-29T05:17:41+01:00",
+  "summary": "Bring-your-own-agent model access, QBasic in the browser, and a mechanical pencil with a lifelong fan.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "9 items surfaced | 30/30 current front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {
+    "frontpage_url": "https://news.ycombinator.com/front",
+    "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-29.json",
+    "sha256": "ea77268822c28765da77e478a8d0ae12ae0e59e86af60657a785bddf01319f61",
+    "bytes": 5613230,
+    "crawl_complete": true,
+    "story_count": 30,
+    "comment_count": 9119,
+    "fetched_item_count": 9149,
+    "fetch_error_count": 0
+  },
+  "items": [
+    {
+      "name": "OpenCode Go",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://opencode.ai/go",
+      "hn_url": "https://news.ycombinator.com/item?id=51093837",
+      "source_story_title": "Time to DeClaude",
+      "summary": "A coding-model subscription that works with the agent you already use.",
+      "why_included": "It separates the model subscription from the choice of coding agent.",
+      "evidence": "A subscriber uses it exclusively through a custom agent harness.",
+      "evidence_sources": [{"comment_id":"51095619","comment_url":"https://news.ycombinator.com/item?id=51095619","author":"verdverm","excerpt":"OpenCode Go does not make such restrictions, I use it exclusively through my personal harness.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"51095566"}]
+    },
+    {
+      "name": "Noise Protocol Framework",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://noiseprotocol.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=51087429",
+      "source_story_title": "OpenSSH 10.7",
+      "summary": "A framework for secure handshakes that lets applications manage their own I/O.",
+      "why_included": "It is useful when an application already has a carefully managed networking stack.",
+      "evidence": "An RPC library developer likes that the handshake uses a few fixed messages and lets them supply pinned buffers.",
+      "evidence_sources": [{"comment_id":"51092675","comment_url":"https://news.ycombinator.com/item?id=51092675","author":"ashvardanian","excerpt":"With Noise it's just a few fixed messages, and you can bring your own pinned buffers - much less headache :)","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "QBasically",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://www.qbasically.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51089265",
+      "source_story_title": "QBasically",
+      "summary": "A browser-based editor and runtime for writing and running QBasic programs.",
+      "why_included": "It makes an old teaching environment easy to revisit without setting up DOS.",
+      "evidence": "A reader who learned QBasic on school PCs called the browser recreation a highlight of the year.",
+      "evidence_sources": [{"comment_id":"51093934","comment_url":"https://news.ycombinator.com/item?id=51093934","author":"Iridiumkoivu","excerpt":"Ok, this is definitely the highlight of 2026 for me. Absolutely love this because we used to have simple MS-DOS / Win3.11 computers in lower secondary school with QBasic on them.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Migrating from AWS to Self-Hosting",
+      "category": "Books & Reading",
+      "thing_url": "https://ziglang.org/news/migrate-to-self-hosting/",
+      "hn_url": "https://news.ycombinator.com/item?id=51079983",
+      "source_story_title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "summary": "Zig’s account of moving its website and release downloads from AWS to one machine.",
+      "why_included": "It offers a concrete example of keeping release downloads mirrorable without keeping all traffic on the origin.",
+      "evidence": "A commenter praised Zig’s approach to overload, highlighting signed artifacts that can be served by mirrors.",
+      "evidence_sources": [{"comment_id":"51082567","comment_url":"https://news.ycombinator.com/item?id=51082567","author":"anttiharju","excerpt":"Ziglang has a refreshingly level-headed approach to the problem: > If the website is temporarily unavailable because of too much traffic, so be it. If it gets accidentally DDoS’d by too many people not properly caching their CI runs, so be it. That’s why we sign artifacts with a static public key, so that you can use mirrors.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Creativity, Inc.",
+      "category": "Books & Reading",
+      "thing_url": "https://www.randomhousebooks.com/books/216369",
+      "hn_url": "https://news.ycombinator.com/item?id=51080492",
+      "source_story_title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "summary": "Ed Catmull and Amy Wallace’s book about how Pixar built its creative culture.",
+      "why_included": "The early Pixar story offers a useful example of openly sharing what a team has yet to learn.",
+      "evidence": "A reader singled out the account of early Pixar admitting its gaps in 3D art and inviting outsiders to talk.",
+      "evidence_sources": [{"comment_id":"51082334","comment_url":"https://news.ycombinator.com/item?id=51082334","author":"r0ze-at-hn","excerpt":"Something I really liked about the story of pixar (\"Creativity, Inc\" by Amy Wallace and Edwin Catmull) was how at the start they recognized that they didn't know how to do 3d art and a big part of the initial work was simply saying that out loud. Publishing everything they had, inviting people to talk etc.","kind":"recommendation","parent_comment_id":"51081459"}]
+    },
+    {
+      "name": "Dietary Reference Intake Reports and Tables",
+      "category": "Books & Reading",
+      "thing_url": "https://ods.od.nih.gov/HealthInformation/nutrientrecommendations.aspx#dri",
+      "hn_url": "https://news.ycombinator.com/item?id=51085572",
+      "source_story_title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "summary": "A reference collection covering nutrient needs and upper intake limits by life stage.",
+      "why_included": "It is a place to look up both recommended intake and how much is too much.",
+      "evidence": "A reader found the reports approachable without specialist training and recommended browsing them.",
+      "evidence_sources": [{"comment_id":"51091025","comment_url":"https://news.ycombinator.com/item?id=51091025","author":"GrantMoyer","excerpt":"I find the Dietary Reference Intake reports surprisingly approachable as a layman. For most nutrients, we have a good idea of how much people need at what stages of life, how much is too much, and what the variance is between individuals. I recommend browsing through them if you're at all interested in nutrition.","kind":"recommendation","parent_comment_id":"51088060"}]
+    },
+    {
+      "name": "Apollo 8: Day 6 — The Green Team",
+      "category": "Books & Reading",
+      "thing_url": "https://apollojournals.org/afj/ap08fj/27day6_green.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51036649",
+      "source_story_title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+      "summary": "An annotated Apollo 8 mission transcript with audio from the final day in flight.",
+      "why_included": "It pairs mission audio with a searchable transcript and historical commentary.",
+      "evidence": "A commenter praised the write-up for exploring whether the disputed photograph was more than a coincidence.",
+      "evidence_sources": [{"comment_id":"51097136","comment_url":"https://news.ycombinator.com/item?id=51097136","author":"goosejuice","excerpt":"Pretty good write up that it may not have been a coincidence at all.","kind":"recommendation","parent_comment_id":"51095933"}]
+    },
+    {
+      "name": "Chatbot Chess Championship 2026",
+      "category": "Games & Media",
+      "thing_url": "https://www.youtube.com/playlist?list=PLBRObSmbZluQwBIvxyiWfm_b495AnpzDn",
+      "hn_url": "https://news.ycombinator.com/item?id=51083908",
+      "source_story_title": "Playing chess with Astra and Fable",
+      "summary": "A GothamChess video series that pits general-purpose chatbots against one another at chess.",
+      "why_included": "The final is a quick way to sample the tournament without watching the entire bracket.",
+      "evidence": "A viewer who linked both seasons recommends jumping to the finals if short on time.",
+      "evidence_sources": [{"comment_id":"51086395","comment_url":"https://news.ycombinator.com/item?id=51086395","author":"gus_massa","excerpt":"(If you don't have time, just watch the final game of each season.)","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Pentel P205",
+      "category": "Physical Tools",
+      "thing_url": "https://pentel.ca/product/p205",
+      "hn_url": "https://news.ycombinator.com/item?id=51081074",
+      "source_story_title": "Writing Leads to Thinking",
+      "summary": "A refillable 0.5 mm mechanical pencil for writing, drafting, and template work.",
+      "why_included": "It earned a specific recommendation from a lifelong user rather than a passing brand mention.",
+      "evidence": "A commenter singled out the P205 and said they had used it for most of their life.",
+      "evidence_sources": [{"comment_id":"51083923","comment_url":"https://news.ycombinator.com/item?id=51083923","author":"bigbuppo","excerpt":"I'm a big fan of the Pentel P205. I've been using those pretty much my entire life.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"51082892"}]
+    }
+  ]
+}

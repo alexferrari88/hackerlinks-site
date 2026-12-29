@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-29T05:17:41+01:00",
+  "id": "migrating-from-aws-to-self-hosting",
+  "last_seen_at": "2026-12-29T05:17:41+01:00",
+  "latest_mention_id": "2026-12-29:migrating-from-aws-to-self-hosting:51079983",
+  "mention_ids": [
+    "2026-12-29:migrating-from-aws-to-self-hosting:51079983"
+  ],
+  "name": "Migrating from AWS to Self-Hosting",
+  "slug": "migrating-from-aws-to-self-hosting",
+  "summary": "Zig\u2019s account of moving its website and release downloads from AWS to one machine.",
+  "thing_url": "https://ziglang.org/news/migrate-to-self-hosting/",
+  "times_seen": 1,
+  "why_included": "It offers a concrete example of keeping release downloads mirrorable without keeping all traffic on the origin."
+}

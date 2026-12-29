@@ -1,0 +1,23 @@
+{
+  "evidence": "An RPC library developer likes that the handshake uses a few fixed messages and lets them supply pinned buffers.",
+  "evidence_sources": [
+    {
+      "author": "ashvardanian",
+      "comment_id": "51092675",
+      "comment_url": "https://news.ycombinator.com/item?id=51092675",
+      "context": "first_hand_use",
+      "excerpt": "With Noise it's just a few fixed messages, and you can bring your own pinned buffers - much less headache :)",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51087429",
+  "id": "2026-12-29:noise-protocol-framework:51087429",
+  "is_repeat": false,
+  "issue_id": "2026-12-29",
+  "item_id": "noise-protocol-framework",
+  "rank": 2,
+  "seen_at": "2026-12-29T05:17:41+01:00",
+  "source_story_id": "51087429",
+  "source_story_title": "OpenSSH 10.7"
+}

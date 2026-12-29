@@ -1,0 +1,23 @@
+{
+  "evidence": "A subscriber uses it exclusively through a custom agent harness.",
+  "evidence_sources": [
+    {
+      "author": "verdverm",
+      "comment_id": "51095619",
+      "comment_url": "https://news.ycombinator.com/item?id=51095619",
+      "context": "first_hand_use",
+      "excerpt": "OpenCode Go does not make such restrictions, I use it exclusively through my personal harness.",
+      "kind": "recommendation",
+      "parent_comment_id": "51095566"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51093837",
+  "id": "2026-12-29:opencode-go:51093837",
+  "is_repeat": false,
+  "issue_id": "2026-12-29",
+  "item_id": "opencode-go",
+  "rank": 1,
+  "seen_at": "2026-12-29T05:17:41+01:00",
+  "source_story_id": "51093837",
+  "source_story_title": "Time to DeClaude"
+}

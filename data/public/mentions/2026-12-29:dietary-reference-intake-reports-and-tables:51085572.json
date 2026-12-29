@@ -1,0 +1,22 @@
+{
+  "evidence": "A reader found the reports approachable without specialist training and recommended browsing them.",
+  "evidence_sources": [
+    {
+      "author": "GrantMoyer",
+      "comment_id": "51091025",
+      "comment_url": "https://news.ycombinator.com/item?id=51091025",
+      "excerpt": "I find the Dietary Reference Intake reports surprisingly approachable as a layman. For most nutrients, we have a good idea of how much people need at what stages of life, how much is too much, and what the variance is between individuals. I recommend browsing through them if you're at all interested in nutrition.",
+      "kind": "recommendation",
+      "parent_comment_id": "51088060"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51085572",
+  "id": "2026-12-29:dietary-reference-intake-reports-and-tables:51085572",
+  "is_repeat": false,
+  "issue_id": "2026-12-29",
+  "item_id": "dietary-reference-intake-reports-and-tables",
+  "rank": 6,
+  "seen_at": "2026-12-29T05:17:41+01:00",
+  "source_story_id": "51085572",
+  "source_story_title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x"
+}

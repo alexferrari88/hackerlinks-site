@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter praised the write-up for exploring whether the disputed photograph was more than a coincidence.",
+  "evidence_sources": [
+    {
+      "author": "goosejuice",
+      "comment_id": "51097136",
+      "comment_url": "https://news.ycombinator.com/item?id=51097136",
+      "excerpt": "Pretty good write up that it may not have been a coincidence at all.",
+      "kind": "recommendation",
+      "parent_comment_id": "51095933"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51036649",
+  "id": "2026-12-29:apollo-8-day-6-the-green-team:51036649",
+  "is_repeat": false,
+  "issue_id": "2026-12-29",
+  "item_id": "apollo-8-day-6-the-green-team",
+  "rank": 7,
+  "seen_at": "2026-12-29T05:17:41+01:00",
+  "source_story_id": "51036649",
+  "source_story_title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test"
+}
