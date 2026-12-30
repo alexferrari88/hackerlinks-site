@@ -1,0 +1,30 @@
+{
+  "evidence": "One commenter brought up the comic in a discussion of imitating a deceased loved one, and another explicitly recommended following the link.",
+  "evidence_sources": [
+    {
+      "author": "Nzen",
+      "comment_id": "51110962",
+      "comment_url": "https://news.ycombinator.com/item?id=51110962",
+      "excerpt": "On the more fantastic side, it could enable something like Winston Rowntree's just A minute comic [4] of imitating a (desceased) loved one in a limited capacity.",
+      "kind": "comparison",
+      "parent_comment_id": null
+    },
+    {
+      "author": "jrussino",
+      "comment_id": "51112161",
+      "comment_url": "https://news.ycombinator.com/item?id=51112161",
+      "excerpt": "To anyone else reading: that viruscomix link is well worth a click.",
+      "kind": "recommendation",
+      "parent_comment_id": "51110962"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51106023",
+  "id": "2026-12-30:just-a-minute:51106023",
+  "is_repeat": false,
+  "issue_id": "2026-12-30",
+  "item_id": "just-a-minute",
+  "rank": 9,
+  "seen_at": "2026-12-30T05:17:20+01:00",
+  "source_story_id": "51106023",
+  "source_story_title": "Small, quirky, needy: building language models from scratch [video]"
+}

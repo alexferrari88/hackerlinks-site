@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-30T05:17:20+01:00",
+  "id": "fiftyhertz",
+  "last_seen_at": "2026-12-30T05:17:20+01:00",
+  "latest_mention_id": "2026-12-30:fiftyhertz:51106419",
+  "mention_ids": [
+    "2026-12-30:fiftyhertz:51106419"
+  ],
+  "name": "fiftyhertz",
+  "slug": "fiftyhertz",
+  "summary": "A live map of electricity generation and grid flows in Britain and Ireland.",
+  "thing_url": "https://fiftyhertz.uk/",
+  "times_seen": 1,
+  "why_included": "It gives the electricity discussion a regional dashboard readers can explore themselves."
+}

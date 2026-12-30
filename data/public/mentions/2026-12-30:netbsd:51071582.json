@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter liked its packet filter, clean filesystem layout, and lean operation.",
+  "evidence_sources": [
+    {
+      "author": "user3939382",
+      "comment_id": "51099534",
+      "comment_url": "https://news.ycombinator.com/item?id=51099534",
+      "excerpt": "New packet filter npf is nice, good clean file system layout, lean running, great architecture from its goal to run on so many architectures.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51071582",
+  "id": "2026-12-30:netbsd:51071582",
+  "is_repeat": false,
+  "issue_id": "2026-12-30",
+  "item_id": "netbsd",
+  "rank": 2,
+  "seen_at": "2026-12-30T05:17:20+01:00",
+  "source_story_id": "51071582",
+  "source_story_title": "NetBSD: The operating system that refuses to retire"
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-30T05:17:20+01:00",
+  "id": "inside-the-mind-of-a-deepseek-engineer",
+  "last_seen_at": "2026-12-30T05:17:20+01:00",
+  "latest_mention_id": "2026-12-30:inside-the-mind-of-a-deepseek-engineer:51093131",
+  "mention_ids": [
+    "2026-12-30:inside-the-mind-of-a-deepseek-engineer:51093131"
+  ],
+  "name": "Inside the Mind of a DeepSeek Engineer",
+  "slug": "inside-the-mind-of-a-deepseek-engineer",
+  "summary": "Fred Gao\u2019s look at a DeepSeek engineer\u2019s year-end reflections on AI and uncertainty.",
+  "thing_url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+  "times_seen": 1,
+  "why_included": "It offers an engineer\u2019s personal perspective on the AI race rather than another benchmark recap."
+}

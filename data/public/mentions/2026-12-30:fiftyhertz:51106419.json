@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter singled out the linked regional map for praise.",
+  "evidence_sources": [
+    {
+      "author": "djhworld",
+      "comment_id": "51107591",
+      "comment_url": "https://news.ycombinator.com/item?id=51107591",
+      "excerpt": "The UK one links to this though which is pretty cool",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51106419",
+  "id": "2026-12-30:fiftyhertz:51106419",
+  "is_repeat": false,
+  "issue_id": "2026-12-30",
+  "item_id": "fiftyhertz",
+  "rank": 4,
+  "seen_at": "2026-12-30T05:17:20+01:00",
+  "source_story_id": "51106419",
+  "source_story_title": "Europe's Electricity, Live"
+}

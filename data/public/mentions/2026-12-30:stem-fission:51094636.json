@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter described a noticeable improvement over popular RoFormer models.",
+  "evidence_sources": [
+    {
+      "author": "jamesk_au",
+      "comment_id": "51098943",
+      "comment_url": "https://news.ycombinator.com/item?id=51098943",
+      "context": "evaluated",
+      "excerpt": "Looks like excellent work and a noticeable improvement on popular roformer models.",
+      "kind": "comparison",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51094636",
+  "id": "2026-12-30:stem-fission:51094636",
+  "is_repeat": false,
+  "issue_id": "2026-12-30",
+  "item_id": "stem-fission",
+  "rank": 3,
+  "seen_at": "2026-12-30T05:17:20+01:00",
+  "source_story_id": "51094636",
+  "source_story_title": "Show HN: Stem Fission, a new music source separation model"
+}

@@ -1,0 +1,23 @@
+{
+  "evidence": "A game porter found it easy to transfer packages and logs over FTP and paired it with an emulator for quick testing.",
+  "evidence_sources": [
+    {
+      "author": "ecliptik",
+      "comment_id": "51112101",
+      "comment_url": "https://news.ycombinator.com/item?id=51112101",
+      "context": "first_hand_use",
+      "excerpt": "VitaShell makes it relatively easy to get .vpk packages and logs on/off it with FTP, and pairing with an emulator makes for a tight build/test loop.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51110905",
+  "id": "2026-12-30:vitashell:51110905",
+  "is_repeat": false,
+  "issue_id": "2026-12-30",
+  "item_id": "vitashell",
+  "rank": 1,
+  "seen_at": "2026-12-30T05:17:20+01:00",
+  "source_story_id": "51110905",
+  "source_story_title": "Why is everyone making the same game?"
+}

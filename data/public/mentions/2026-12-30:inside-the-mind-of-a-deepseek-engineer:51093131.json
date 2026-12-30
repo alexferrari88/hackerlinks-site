@@ -1,0 +1,22 @@
+{
+  "evidence": "A reader strongly endorsed the piece and singled out its reflection on how hard it has become to see what comes next.",
+  "evidence_sources": [
+    {
+      "author": "jacquesm",
+      "comment_id": "51096320",
+      "comment_url": "https://news.ycombinator.com/item?id=51096320",
+      "excerpt": "That's a fantastic read. This line really jumped out at me: > The future is becoming increasingly difficult to make out.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51093131",
+  "id": "2026-12-30:inside-the-mind-of-a-deepseek-engineer:51093131",
+  "is_repeat": false,
+  "issue_id": "2026-12-30",
+  "item_id": "inside-the-mind-of-a-deepseek-engineer",
+  "rank": 8,
+  "seen_at": "2026-12-30T05:17:20+01:00",
+  "source_story_id": "51093131",
+  "source_story_title": "The Mind of a DeepSeek Engineer"
+}

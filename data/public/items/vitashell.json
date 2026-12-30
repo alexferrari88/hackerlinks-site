@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-30T05:17:20+01:00",
+  "id": "vitashell",
+  "last_seen_at": "2026-12-30T05:17:20+01:00",
+  "latest_mention_id": "2026-12-30:vitashell:51110905",
+  "mention_ids": [
+    "2026-12-30:vitashell:51110905"
+  ],
+  "name": "VitaShell",
+  "slug": "vitashell",
+  "summary": "A PlayStation Vita file manager and package installer with built-in FTP.",
+  "thing_url": "https://github.com/TheOfficialFloW/VitaShell",
+  "times_seen": 1,
+  "why_included": "It takes friction out of testing homebrew directly on a Vita."
+}

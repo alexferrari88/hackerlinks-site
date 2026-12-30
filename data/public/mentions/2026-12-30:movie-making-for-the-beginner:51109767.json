@@ -1,0 +1,23 @@
+{
+  "evidence": "A reader praised a roughly ten-page chapter on image capture and processing, noting that much of it applies to still cameras.",
+  "evidence_sources": [
+    {
+      "author": "utopianism",
+      "comment_id": "51113266",
+      "comment_url": "https://news.ycombinator.com/item?id=51113266",
+      "context": "first_hand_use",
+      "excerpt": "chapter 3, in ten pages or so, provides maybe the best explanation of how film captures an image, and how film developing and printing works, that I've seen, with almost all that info also applying to still film cameras.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51109767",
+  "id": "2026-12-30:movie-making-for-the-beginner:51109767",
+  "is_repeat": false,
+  "issue_id": "2026-12-30",
+  "item_id": "movie-making-for-the-beginner",
+  "rank": 7,
+  "seen_at": "2026-12-30T05:17:20+01:00",
+  "source_story_id": "51109767",
+  "source_story_title": "Ask HN: Best short but information dense books?"
+}

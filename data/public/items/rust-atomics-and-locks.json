@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-30T05:17:20+01:00",
+  "id": "rust-atomics-and-locks",
+  "last_seen_at": "2026-12-30T05:17:20+01:00",
+  "latest_mention_id": "2026-12-30:rust-atomics-and-locks:51069475",
+  "mention_ids": [
+    "2026-12-30:rust-atomics-and-locks:51069475"
+  ],
+  "name": "Rust Atomics and Locks",
+  "slug": "rust-atomics-and-locks",
+  "summary": "Mara Bos\u2019s practical guide to atomics, memory ordering, and locks.",
+  "thing_url": "https://mara.nl/atomics/",
+  "times_seen": 1,
+  "why_included": "The hardware examples make it useful beyond the Rust ecosystem."
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T05:17:20+01:00",
+  "headline": "9 interesting things surfaced from HN on 2026-12-30",
+  "id": "2026-12-30",
+  "mention_ids": [
+    "2026-12-30:vitashell:51110905",
+    "2026-12-30:netbsd:51071582",
+    "2026-12-30:stem-fission:51094636",
+    "2026-12-30:fiftyhertz:51106419",
+    "2026-12-30:rust-atomics-and-locks:51069475",
+    "2026-12-30:designing-great-beers:51109767",
+    "2026-12-30:movie-making-for-the-beginner:51109767",
+    "2026-12-30:inside-the-mind-of-a-deepseek-engineer:51093131",
+    "2026-12-30:just-a-minute:51106023"
+  ],
+  "summary": {
+    "items_surfaced": 9,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

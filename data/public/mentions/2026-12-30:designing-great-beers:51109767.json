@@ -1,0 +1,23 @@
+{
+  "evidence": "A homebrewer said the book taught them to work backward from the beer they wanted using math.",
+  "evidence_sources": [
+    {
+      "author": "raddan",
+      "comment_id": "51112756",
+      "comment_url": "https://news.ycombinator.com/item?id=51112756",
+      "context": "first_hand_use",
+      "excerpt": "Reading this book was the first time in my life where I was able to work backward from what I wanted and derive, through math, how to do it.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51109767",
+  "id": "2026-12-30:designing-great-beers:51109767",
+  "is_repeat": false,
+  "issue_id": "2026-12-30",
+  "item_id": "designing-great-beers",
+  "rank": 6,
+  "seen_at": "2026-12-30T05:17:20+01:00",
+  "source_story_id": "51109767",
+  "source_story_title": "Ask HN: Best short but information dense books?"
+}

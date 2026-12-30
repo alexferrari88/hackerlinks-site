@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-30T05:17:20+01:00",
+  "id": "just-a-minute",
+  "last_seen_at": "2026-12-30T05:17:20+01:00",
+  "latest_mention_id": "2026-12-30:just-a-minute:51106023",
+  "mention_ids": [
+    "2026-12-30:just-a-minute:51106023"
+  ],
+  "name": "Just a Minute",
+  "slug": "just-a-minute",
+  "summary": "A Winston Rowntree webcomic about imitating a loved one after their death.",
+  "thing_url": "https://www.viruscomix.com/page599.html",
+  "times_seen": 1,
+  "why_included": "It gives a human angle to a thread about training small language models."
+}

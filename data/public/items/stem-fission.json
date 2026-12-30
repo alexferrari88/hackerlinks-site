@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-30T05:17:20+01:00",
+  "id": "stem-fission",
+  "last_seen_at": "2026-12-30T05:17:20+01:00",
+  "latest_mention_id": "2026-12-30:stem-fission:51094636",
+  "mention_ids": [
+    "2026-12-30:stem-fission:51094636"
+  ],
+  "name": "Stem Fission",
+  "slug": "stem-fission",
+  "summary": "An audio separation model that isolates vocals, bass, drums, and other instruments.",
+  "thing_url": "https://github.com/facebookresearch/stem-fission",
+  "times_seen": 1,
+  "why_included": "It drew a favorable comparison from someone experimenting with it locally."
+}

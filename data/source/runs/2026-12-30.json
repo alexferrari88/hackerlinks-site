@@ -1,0 +1,125 @@
+{
+  "version": 2,
+  "run_date": "2026-12-30",
+  "generated_at": "2026-12-30T05:17:20+01:00",
+  "summary": "Nine HN recommendations, from a portable Unix and a live electricity map to a pocket guide to film and a comic about loss.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "9 items surfaced | 30/30 current front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {
+    "frontpage_url": "https://news.ycombinator.com/front",
+    "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-30.json",
+    "sha256": "78db908f2c4945fd8b046ba6b37dd4a350fcf73244d393503aeba07ccac54ea0",
+    "bytes": 4265967,
+    "crawl_complete": true,
+    "story_count": 30,
+    "comment_count": 7215,
+    "fetched_item_count": 7245,
+    "fetch_error_count": 0
+  },
+  "items": [
+    {
+      "name": "VitaShell",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://github.com/TheOfficialFloW/VitaShell",
+      "hn_url": "https://news.ycombinator.com/item?id=51110905",
+      "source_story_title": "Why is everyone making the same game?",
+      "summary": "A PlayStation Vita file manager and package installer with built-in FTP.",
+      "why_included": "It takes friction out of testing homebrew directly on a Vita.",
+      "evidence": "A game porter found it easy to transfer packages and logs over FTP and paired it with an emulator for quick testing.",
+      "evidence_sources": [{"comment_id":"51112101","comment_url":"https://news.ycombinator.com/item?id=51112101","author":"ecliptik","excerpt":"VitaShell makes it relatively easy to get .vpk packages and logs on/off it with FTP, and pairing with an emulator makes for a tight build/test loop.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "NetBSD",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://www.netbsd.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=51071582",
+      "source_story_title": "NetBSD: The operating system that refuses to retire",
+      "summary": "An open-source Unix-like operating system built to run on many hardware architectures.",
+      "why_included": "The recommendation singles out practical benefits of its portability-first design.",
+      "evidence": "A commenter liked its packet filter, clean filesystem layout, and lean operation.",
+      "evidence_sources": [{"comment_id":"51099534","comment_url":"https://news.ycombinator.com/item?id=51099534","author":"user3939382","excerpt":"New packet filter npf is nice, good clean file system layout, lean running, great architecture from its goal to run on so many architectures.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Stem Fission",
+      "category": "Dev Tools & Workflows",
+      "thing_url": "https://github.com/facebookresearch/stem-fission",
+      "hn_url": "https://news.ycombinator.com/item?id=51094636",
+      "source_story_title": "Show HN: Stem Fission, a new music source separation model",
+      "summary": "An audio separation model that isolates vocals, bass, drums, and other instruments.",
+      "why_included": "It drew a favorable comparison from someone experimenting with it locally.",
+      "evidence": "A commenter described a noticeable improvement over popular RoFormer models.",
+      "evidence_sources": [{"comment_id":"51098943","comment_url":"https://news.ycombinator.com/item?id=51098943","author":"jamesk_au","excerpt":"Looks like excellent work and a noticeable improvement on popular roformer models.","kind":"comparison","context":"evaluated","parent_comment_id":null}]
+    },
+    {
+      "name": "fiftyhertz",
+      "category": "Maps & Data",
+      "thing_url": "https://fiftyhertz.uk/",
+      "hn_url": "https://news.ycombinator.com/item?id=51106419",
+      "source_story_title": "Europe's Electricity, Live",
+      "summary": "A live map of electricity generation and grid flows in Britain and Ireland.",
+      "why_included": "It gives the electricity discussion a regional dashboard readers can explore themselves.",
+      "evidence": "A commenter singled out the linked regional map for praise.",
+      "evidence_sources": [{"comment_id":"51107591","comment_url":"https://news.ycombinator.com/item?id=51107591","author":"djhworld","excerpt":"The UK one links to this though which is pretty cool","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Rust Atomics and Locks",
+      "category": "Books & Reading",
+      "thing_url": "https://mara.nl/atomics/",
+      "hn_url": "https://news.ycombinator.com/item?id=51069475",
+      "source_story_title": "Lockfree Programming: A Mental Model",
+      "summary": "Mara Bos’s practical guide to atomics, memory ordering, and locks.",
+      "why_included": "The hardware examples make it useful beyond the Rust ecosystem.",
+      "evidence": "A commenter recommended it even for non-Rust readers, praising the clear treatment and examples on ARM and x86.",
+      "evidence_sources": [{"comment_id":"51107420","comment_url":"https://news.ycombinator.com/item?id=51107420","author":"wpollock","excerpt":"It is useful to read even if you don't care about Rust, clearly explaining the basic concepts with plenty of examples on ARM and x86 hardware.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Designing Great Beers",
+      "category": "Books & Reading",
+      "thing_url": "https://www.brewerspublications.com/products/designing-great-beers-the-ultimate-guide-to-brewing-classic-beer-styles",
+      "hn_url": "https://news.ycombinator.com/item?id=51109767",
+      "source_story_title": "Ask HN: Best short but information dense books?",
+      "summary": "Ray Daniels’s guide to designing homebrew recipes around classic beer styles.",
+      "why_included": "It teaches a way to design a beer rather than just follow a recipe.",
+      "evidence": "A homebrewer said the book taught them to work backward from the beer they wanted using math.",
+      "evidence_sources": [{"comment_id":"51112756","comment_url":"https://news.ycombinator.com/item?id=51112756","author":"raddan","excerpt":"Reading this book was the first time in my life where I was able to work backward from what I wanted and derive, through math, how to do it.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Movie Making for the Beginner",
+      "category": "Books & Reading",
+      "thing_url": "https://news.ycombinator.com/item?id=51109767",
+      "hn_url": "https://news.ycombinator.com/item?id=51109767",
+      "source_story_title": "Ask HN: Best short but information dense books?",
+      "summary": "A pocket-sized 1939 primer on shooting, developing, and printing motion-picture film.",
+      "why_included": "Its compact explanation of film still has value for analog photographers.",
+      "evidence": "A reader praised a roughly ten-page chapter on image capture and processing, noting that much of it applies to still cameras.",
+      "evidence_sources": [{"comment_id":"51113266","comment_url":"https://news.ycombinator.com/item?id=51113266","author":"utopianism","excerpt":"chapter 3, in ten pages or so, provides maybe the best explanation of how film captures an image, and how film developing and printing works, that I've seen, with almost all that info also applying to still film cameras.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Inside the Mind of a DeepSeek Engineer",
+      "category": "Books & Reading",
+      "thing_url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "hn_url": "https://news.ycombinator.com/item?id=51093131",
+      "source_story_title": "The Mind of a DeepSeek Engineer",
+      "summary": "Fred Gao’s look at a DeepSeek engineer’s year-end reflections on AI and uncertainty.",
+      "why_included": "It offers an engineer’s personal perspective on the AI race rather than another benchmark recap.",
+      "evidence": "A reader strongly endorsed the piece and singled out its reflection on how hard it has become to see what comes next.",
+      "evidence_sources": [{"comment_id":"51096320","comment_url":"https://news.ycombinator.com/item?id=51096320","author":"jacquesm","excerpt":"That's a fantastic read. This line really jumped out at me: > The future is becoming increasingly difficult to make out.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Just a Minute",
+      "category": "Books & Reading",
+      "thing_url": "https://www.viruscomix.com/page599.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51106023",
+      "source_story_title": "Small, quirky, needy: building language models from scratch [video]",
+      "summary": "A Winston Rowntree webcomic about imitating a loved one after their death.",
+      "why_included": "It gives a human angle to a thread about training small language models.",
+      "evidence": "One commenter brought up the comic in a discussion of imitating a deceased loved one, and another explicitly recommended following the link.",
+      "evidence_sources": [
+        {"comment_id":"51110962","comment_url":"https://news.ycombinator.com/item?id=51110962","author":"Nzen","excerpt":"On the more fantastic side, it could enable something like Winston Rowntree's just A minute comic [4] of imitating a (desceased) loved one in a limited capacity.","kind":"comparison","parent_comment_id":null},
+        {"comment_id":"51112161","comment_url":"https://news.ycombinator.com/item?id=51112161","author":"jrussino","excerpt":"To anyone else reading: that viruscomix link is well worth a click.","kind":"recommendation","parent_comment_id":"51110962"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended it even for non-Rust readers, praising the clear treatment and examples on ARM and x86.",
+  "evidence_sources": [
+    {
+      "author": "wpollock",
+      "comment_id": "51107420",
+      "comment_url": "https://news.ycombinator.com/item?id=51107420",
+      "excerpt": "It is useful to read even if you don't care about Rust, clearly explaining the basic concepts with plenty of examples on ARM and x86 hardware.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51069475",
+  "id": "2026-12-30:rust-atomics-and-locks:51069475",
+  "is_repeat": false,
+  "issue_id": "2026-12-30",
+  "item_id": "rust-atomics-and-locks",
+  "rank": 5,
+  "seen_at": "2026-12-30T05:17:20+01:00",
+  "source_story_id": "51069475",
+  "source_story_title": "Lockfree Programming: A Mental Model"
+}

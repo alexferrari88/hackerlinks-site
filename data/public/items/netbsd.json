@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-30T05:17:20+01:00",
+  "id": "netbsd",
+  "last_seen_at": "2026-12-30T05:17:20+01:00",
+  "latest_mention_id": "2026-12-30:netbsd:51071582",
+  "mention_ids": [
+    "2026-12-30:netbsd:51071582"
+  ],
+  "name": "NetBSD",
+  "slug": "netbsd",
+  "summary": "An open-source Unix-like operating system built to run on many hardware architectures.",
+  "thing_url": "https://www.netbsd.org/",
+  "times_seen": 1,
+  "why_included": "The recommendation singles out practical benefits of its portability-first design."
+}

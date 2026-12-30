@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-30T05:17:20+01:00",
+  "id": "movie-making-for-the-beginner",
+  "last_seen_at": "2026-12-30T05:17:20+01:00",
+  "latest_mention_id": "2026-12-30:movie-making-for-the-beginner:51109767",
+  "mention_ids": [
+    "2026-12-30:movie-making-for-the-beginner:51109767"
+  ],
+  "name": "Movie Making for the Beginner",
+  "slug": "movie-making-for-the-beginner",
+  "summary": "A pocket-sized 1939 primer on shooting, developing, and printing motion-picture film.",
+  "thing_url": "https://news.ycombinator.com/item?id=51109767",
+  "times_seen": 1,
+  "why_included": "Its compact explanation of film still has value for analog photographers."
+}
