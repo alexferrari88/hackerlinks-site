@@ -1,0 +1,23 @@
+{
+  "evidence": "An owner bought a second unit and recommended it for handling devices being plugged in and out.",
+  "evidence_sources": [
+    {
+      "author": "radicality",
+      "comment_id": "51122415",
+      "comment_url": "https://news.ycombinator.com/item?id=51122415",
+      "context": "first_hand_use",
+      "excerpt": "At least for the problem you describe, I\u2019m a fan of the Sabrent \u2018Voltik\u2019, it\u2019s 8 ports total 4 usbc 4 usba, and does not seem to have this problem and handles well other devices being plugged in / out, and also has per port metrics. I bought a second one recently, can recommend.",
+      "kind": "recommendation",
+      "parent_comment_id": "51121805"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51121362",
+  "id": "2026-12-31:sabrent-voltik:51121362",
+  "is_repeat": false,
+  "issue_id": "2026-12-31",
+  "item_id": "sabrent-voltik",
+  "rank": 5,
+  "seen_at": "2026-12-31T05:15:56+01:00",
+  "source_story_id": "51121362",
+  "source_story_title": "Down the USB-C rabbit hole"
+}

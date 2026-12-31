@@ -1,0 +1,23 @@
+{
+  "evidence": "A reader recommended the book and highlighted its account of the disagreement between technologists and test pilots over who should fly spacecraft.",
+  "evidence_sources": [
+    {
+      "author": "kqr",
+      "comment_id": "51117007",
+      "comment_url": "https://news.ycombinator.com/item?id=51117007",
+      "context": "first_hand_use",
+      "excerpt": "The book Digital Apollo (which is very good) portrays a conflict between - technologists, who argued remotely-controlled computers could fly spacecraft better than humans; and - test pilots, who argued human astroauts are more flexible and capable of more nuanced decisions than computers.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51091116",
+  "id": "2026-12-31:digital-apollo:51091116",
+  "is_repeat": false,
+  "issue_id": "2026-12-31",
+  "item_id": "digital-apollo",
+  "rank": 6,
+  "seen_at": "2026-12-31T05:15:56+01:00",
+  "source_story_id": "51091116",
+  "source_story_title": "The Usefulness of Useless Knowledge (1939)"
+}

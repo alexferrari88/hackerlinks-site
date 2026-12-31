@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter singled out Popcorn as a neat way to run Elixir and Erlang applications in a browser.",
+  "evidence_sources": [
+    {
+      "author": "abrookewood",
+      "comment_id": "51113872",
+      "comment_url": "https://news.ycombinator.com/item?id=51113872",
+      "excerpt": "As an aside, Popcorn is really cool: an open-source runtime created by Software Mansion that compiles the Erlang VM (BEAM) to WebAssembly, allowing Elixir and Erlang applications to execute directly inside a web browser",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51100388",
+  "id": "2026-12-31:popcorn:51100388",
+  "is_repeat": false,
+  "issue_id": "2026-12-31",
+  "item_id": "popcorn",
+  "rank": 2,
+  "seen_at": "2026-12-31T05:15:56+01:00",
+  "source_story_id": "51100388",
+  "source_story_title": "Building a joyful and extensive font-testing machine"
+}

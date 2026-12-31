@@ -1,15 +1,16 @@
 {
   "first_seen_at": "2026-09-05T05:17:43+02:00",
   "id": "ladybird",
-  "last_seen_at": "2026-09-05T05:17:43+02:00",
-  "latest_mention_id": "2026-09-05:ladybird:49570669",
+  "last_seen_at": "2026-12-31T05:15:56+01:00",
+  "latest_mention_id": "2026-12-31:ladybird:51120999",
   "mention_ids": [
-    "2026-09-05:ladybird:49570669"
+    "2026-09-05:ladybird:49570669",
+    "2026-12-31:ladybird:51120999"
   ],
   "name": "Ladybird",
   "slug": "ladybird",
-  "summary": "An independent open-source browser built around its own standards-based web engine.",
-  "thing_url": "https://ladybird.org/",
-  "times_seen": 1,
-  "why_included": "A source-build tester found it promising and said it rendered personal sites perfectly."
+  "summary": "An independent web browser with its own engine, now in alpha on Windows.",
+  "thing_url": "https://ladybird.org/posts/windows-alpha/",
+  "times_seen": 2,
+  "why_included": "The first native Windows alpha gives more people a chance to test a non-Chromium engine."
 }

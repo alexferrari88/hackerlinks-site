@@ -1,0 +1,32 @@
+{
+  "evidence": "One commenter praised its embedding APIs and runtime size, while another switched from Firefox after a test drive and kept Firefox for corner cases.",
+  "evidence_sources": [
+    {
+      "author": "Rezo",
+      "comment_id": "51123651",
+      "comment_url": "https://news.ycombinator.com/item?id=51123651",
+      "context": "first_hand_use",
+      "excerpt": "It has great performance, a small runtime, good APIs and a suitable license.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "PLenz",
+      "comment_id": "51125648",
+      "comment_url": "https://news.ycombinator.com/item?id=51125648",
+      "context": "first_hand_use",
+      "excerpt": "Today I switched to Ladybird. I'll keep FF around for corner cases but after test driving LB this afternoon I can see that pretty soon I'll be gone for good.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51120999",
+  "id": "2026-12-31:ladybird:51120999",
+  "is_repeat": true,
+  "issue_id": "2026-12-31",
+  "item_id": "ladybird",
+  "rank": 1,
+  "seen_at": "2026-12-31T05:15:56+01:00",
+  "source_story_id": "51120999",
+  "source_story_title": "Ladybird is now available for Windows"
+}

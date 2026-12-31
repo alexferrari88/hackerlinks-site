@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter recommended Wolfram's essay alongside the visual guide under discussion.",
+  "evidence_sources": [
+    {
+      "author": "jonahx",
+      "comment_id": "51123927",
+      "comment_url": "https://news.ycombinator.com/item?id=51123927",
+      "excerpt": "Wolfram's \"What Is ChatGPT Doing\u2026 and Why Does It Work?\" (2023) is also good:",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51120884",
+  "id": "2026-12-31:what-is-chatgpt-doing-and-why-does-it-work:51120884",
+  "is_repeat": false,
+  "issue_id": "2026-12-31",
+  "item_id": "what-is-chatgpt-doing-and-why-does-it-work",
+  "rank": 10,
+  "seen_at": "2026-12-31T05:15:56+01:00",
+  "source_story_id": "51120884",
+  "source_story_title": "How LLMs work, an intuitive and visual guide"
+}

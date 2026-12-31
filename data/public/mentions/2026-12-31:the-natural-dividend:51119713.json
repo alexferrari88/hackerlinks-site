@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter explicitly recommended it as a guide to allocating scarce, location-dependent resources fairly and efficiently.",
+  "evidence_sources": [
+    {
+      "author": "larsiusprime",
+      "comment_id": "51122924",
+      "comment_url": "https://news.ycombinator.com/item?id=51122924",
+      "excerpt": "An excellent book on how to justly and efficiently allocate such resources is \"The Natural Dividend\", by Norwegian researchers Brigham & Moses:",
+      "kind": "recommendation",
+      "parent_comment_id": "51121810"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51119713",
+  "id": "2026-12-31:the-natural-dividend:51119713",
+  "is_repeat": false,
+  "issue_id": "2026-12-31",
+  "item_id": "the-natural-dividend",
+  "rank": 7,
+  "seen_at": "2026-12-31T05:15:56+01:00",
+  "source_story_id": "51119713",
+  "source_story_title": "Who gets the moon's radio spectrum?"
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-31T05:15:56+01:00",
+  "id": "popcorn",
+  "last_seen_at": "2026-12-31T05:15:56+01:00",
+  "latest_mention_id": "2026-12-31:popcorn:51100388",
+  "mention_ids": [
+    "2026-12-31:popcorn:51100388"
+  ],
+  "name": "Popcorn",
+  "slug": "popcorn",
+  "summary": "A WebAssembly runtime that runs Elixir and Erlang directly in the browser.",
+  "thing_url": "https://popcorn.swmansion.com/",
+  "times_seen": 1,
+  "why_included": "It lets Elixir developers reuse code on the frontend instead of rewriting it entirely in JavaScript."
+}

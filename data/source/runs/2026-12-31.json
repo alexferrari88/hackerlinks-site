@@ -1,0 +1,89 @@
+{
+  "version": 2,
+  "run_date": "2026-12-31",
+  "generated_at": "2026-12-31T05:15:56+01:00",
+  "summary": "An independent browser reaches Windows, Erlang runs in the browser, and a mail carrier keeps a diary.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "10 items surfaced | 30/30 current front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2026-12-31.json", "sha256": "644c1ecb1f85d64eebd9f406eb17377578d4f5bc406748ed929825336b2af8e9", "bytes": 3735308, "crawl_complete": true, "story_count": 30, "comment_count": 6083, "fetched_item_count": 6113, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "Ladybird", "category": "Dev Tools & Workflows", "thing_url": "https://ladybird.org/posts/windows-alpha/", "hn_url": "https://news.ycombinator.com/item?id=51120999", "source_story_title": "Ladybird is now available for Windows",
+      "summary": "An independent web browser with its own engine, now in alpha on Windows.",
+      "why_included": "The first native Windows alpha gives more people a chance to test a non-Chromium engine.",
+      "evidence": "One commenter praised its embedding APIs and runtime size, while another switched from Firefox after a test drive and kept Firefox for corner cases.",
+      "evidence_sources": [
+        {"comment_id":"51123651","comment_url":"https://news.ycombinator.com/item?id=51123651","author":"Rezo","excerpt":"It has great performance, a small runtime, good APIs and a suitable license.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null},
+        {"comment_id":"51125648","comment_url":"https://news.ycombinator.com/item?id=51125648","author":"PLenz","excerpt":"Today I switched to Ladybird. I'll keep FF around for corner cases but after test driving LB this afternoon I can see that pretty soon I'll be gone for good.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Popcorn", "category": "Dev Tools & Workflows", "thing_url": "https://popcorn.swmansion.com/", "hn_url": "https://news.ycombinator.com/item?id=51100388", "source_story_title": "Building a joyful and extensive font-testing machine",
+      "summary": "A WebAssembly runtime that runs Elixir and Erlang directly in the browser.",
+      "why_included": "It lets Elixir developers reuse code on the frontend instead of rewriting it entirely in JavaScript.",
+      "evidence": "A commenter singled out Popcorn as a neat way to run Elixir and Erlang applications in a browser.",
+      "evidence_sources": [{"comment_id":"51113872","comment_url":"https://news.ycombinator.com/item?id=51113872","author":"abrookewood","excerpt":"As an aside, Popcorn is really cool: an open-source runtime created by Software Mansion that compiles the Erlang VM (BEAM) to WebAssembly, allowing Elixir and Erlang applications to execute directly inside a web browser","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "SectorC", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/xorvoid/sectorc", "hn_url": "https://news.ycombinator.com/item?id=51104448", "source_story_title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+      "summary": "A compiler for a subset of C that fits in a 512-byte x86 boot sector.",
+      "why_included": "It's a compact example of what you can fit into one boot sector if you pare down the language.",
+      "evidence": "One commenter found it impressive despite its limited scope; another stressed that it compiles only a fragment of C.",
+      "evidence_sources": [
+        {"comment_id":"51123432","comment_url":"https://news.ycombinator.com/item?id=51123432","author":"hn_submit","excerpt":"It's very limited in scope, but still impressive.","kind":"recommendation","parent_comment_id":null},
+        {"comment_id":"51119827","comment_url":"https://news.ycombinator.com/item?id=51119827","author":"einpoklum","excerpt":"So, not a C compiler, but a compiler for a certain fragment of C.","kind":"caveat","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Shrooms.md", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/xraymemory/shrooms.md", "hn_url": "https://news.ycombinator.com/item?id=51120843", "source_story_title": "Shrooms.md – recreational drugs for your agent",
+      "summary": "A tongue-in-cheek prompt for nudging AI agents toward more experimental creative work.",
+      "why_included": "A joke project found an actual use in visual prototyping.",
+      "evidence": "A commenter found it useful for nudging agents toward experiments in 3D modeling, textures, and image generation.",
+      "evidence_sources": [{"comment_id":"51126480","comment_url":"https://news.ycombinator.com/item?id=51126480","author":"idempotent_","excerpt":"I've been using it during sessions to guide the agents to being more experimental and creative, such as when doing 3D modeling, textures, image gen etc. It started off purely as a joke but its pretty useful actually","kind":"recommendation","context":"first_hand_use","parent_comment_id":"51123917"}]
+    },
+    {
+      "name": "Sabrent Voltik", "category": "Hardware", "thing_url": "https://sabrent.com/products/ax-8ptc", "hn_url": "https://news.ycombinator.com/item?id=51121362", "source_story_title": "Down the USB-C rabbit hole",
+      "summary": "An eight-port desktop USB charger with a display for each port's power draw.",
+      "why_included": "Its per-port readout makes it easier to see what each device is actually drawing.",
+      "evidence": "An owner bought a second unit and recommended it for handling devices being plugged in and out.",
+      "evidence_sources": [{"comment_id":"51122415","comment_url":"https://news.ycombinator.com/item?id=51122415","author":"radicality","excerpt":"At least for the problem you describe, I’m a fan of the Sabrent ‘Voltik’, it’s 8 ports total 4 usbc 4 usba, and does not seem to have this problem and handles well other devices being plugged in / out, and also has per port metrics. I bought a second one recently, can recommend.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"51121805"}]
+    },
+    {
+      "name": "Digital Apollo", "category": "Books & Essays", "thing_url": "https://mitpress.mit.edu/9780262134972/digital-apollo", "hn_url": "https://news.ycombinator.com/item?id=51091116", "source_story_title": "The Usefulness of Useless Knowledge (1939)",
+      "summary": "A history of how Apollo divided spacecraft control between astronauts and computers.",
+      "why_included": "Apollo makes the tradeoff between automation and human control unusually concrete.",
+      "evidence": "A reader recommended the book and highlighted its account of the disagreement between technologists and test pilots over who should fly spacecraft.",
+      "evidence_sources": [{"comment_id":"51117007","comment_url":"https://news.ycombinator.com/item?id=51117007","author":"kqr","excerpt":"The book Digital Apollo (which is very good) portrays a conflict between - technologists, who argued remotely-controlled computers could fly spacecraft better than humans; and - test pilots, who argued human astroauts are more flexible and capable of more nuanced decisions than computers.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "The Natural Dividend", "category": "Books & Essays", "thing_url": "https://edinburghuniversitypress.com/book-the-natural-dividend.html", "hn_url": "https://news.ycombinator.com/item?id=51119713", "source_story_title": "Who gets the moon's radio spectrum?",
+      "summary": "A book on how to allocate scarce natural resources and share their proceeds.",
+      "why_included": "A debate about lunar radio spectrum led to a book about who benefits from scarce common resources.",
+      "evidence": "A commenter explicitly recommended it as a guide to allocating scarce, location-dependent resources fairly and efficiently.",
+      "evidence_sources": [{"comment_id":"51122924","comment_url":"https://news.ycombinator.com/item?id=51122924","author":"larsiusprime","excerpt":"An excellent book on how to justly and efficiently allocate such resources is \"The Natural Dividend\", by Norwegian researchers Brigham & Moses:","kind":"recommendation","parent_comment_id":"51121810"}]
+    },
+    {
+      "name": "Neither Snow nor Rain nor Heat nor Gloom of Night: Becoming a Mail Carrier", "category": "Books & Essays", "thing_url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/", "hn_url": "https://news.ycombinator.com/item?id=51076195", "source_story_title": "ARMing Java: digging into an obscure hardware JVM",
+      "summary": "A first-person diary about becoming a mail carrier and learning the route.",
+      "why_included": "It captures the practical details of a job most readers only see from the doorstep.",
+      "evidence": "A commenter recommended the diary and highlighted that carriers can sell stamps and money orders on their route.",
+      "evidence_sources": [{"comment_id":"51124278","comment_url":"https://news.ycombinator.com/item?id=51124278","author":"altairprime","excerpt":"you can even sell stamps and money orders to any residents on your route","kind":"recommendation","parent_comment_id":"51121218"}]
+    },
+    {
+      "name": "Spam Nation", "category": "Books & Essays", "thing_url": "https://www.sourcebooks.com/9781492603238-spam-nation-tp.html", "hn_url": "https://news.ycombinator.com/item?id=51111927", "source_story_title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "summary": "Brian Krebs's book on the business behind spam and illicit online pharmacies.",
+      "why_included": "It looks at spam as a business, down to how pharmacies tried to avoid chargebacks.",
+      "evidence": "A reader enjoyed the book and remembered its counterintuitive account of overseas pharmacies offering good customer service to reduce chargebacks.",
+      "evidence_sources": [{"comment_id":"51112581","comment_url":"https://news.ycombinator.com/item?id=51112581","author":"caleblloyd","excerpt":"I enjoyed reading Krebs’ book Spam Nation years ago. Thought it was ironic that overseas pharmaceutical sites selling RX drugs into the US had great customer service, as to reduce chargebacks so they could continue to operate.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "What Is ChatGPT Doing … and Why Does It Work?", "category": "Books & Essays", "thing_url": "https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/", "hn_url": "https://news.ycombinator.com/item?id=51120884", "source_story_title": "How LLMs work, an intuitive and visual guide",
+      "summary": "Stephen Wolfram's illustrated explanation of how language models generate text one token at a time.",
+      "why_included": "It starts with next-token prediction and builds toward the architecture behind it.",
+      "evidence": "A commenter recommended Wolfram's essay alongside the visual guide under discussion.",
+      "evidence_sources": [{"comment_id":"51123927","comment_url":"https://news.ycombinator.com/item?id=51123927","author":"jonahx","excerpt":"Wolfram's \"What Is ChatGPT Doing… and Why Does It Work?\" (2023) is also good:","kind":"recommendation","parent_comment_id":null}]
+    }
+  ]
+}

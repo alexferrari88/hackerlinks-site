@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter found it useful for nudging agents toward experiments in 3D modeling, textures, and image generation.",
+  "evidence_sources": [
+    {
+      "author": "idempotent_",
+      "comment_id": "51126480",
+      "comment_url": "https://news.ycombinator.com/item?id=51126480",
+      "context": "first_hand_use",
+      "excerpt": "I've been using it during sessions to guide the agents to being more experimental and creative, such as when doing 3D modeling, textures, image gen etc. It started off purely as a joke but its pretty useful actually",
+      "kind": "recommendation",
+      "parent_comment_id": "51123917"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51120843",
+  "id": "2026-12-31:shrooms-md:51120843",
+  "is_repeat": false,
+  "issue_id": "2026-12-31",
+  "item_id": "shrooms-md",
+  "rank": 4,
+  "seen_at": "2026-12-31T05:15:56+01:00",
+  "source_story_id": "51120843",
+  "source_story_title": "Shrooms.md \u2013 recreational drugs for your agent"
+}

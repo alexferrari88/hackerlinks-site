@@ -1,0 +1,30 @@
+{
+  "evidence": "One commenter found it impressive despite its limited scope; another stressed that it compiles only a fragment of C.",
+  "evidence_sources": [
+    {
+      "author": "hn_submit",
+      "comment_id": "51123432",
+      "comment_url": "https://news.ycombinator.com/item?id=51123432",
+      "excerpt": "It's very limited in scope, but still impressive.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "einpoklum",
+      "comment_id": "51119827",
+      "comment_url": "https://news.ycombinator.com/item?id=51119827",
+      "excerpt": "So, not a C compiler, but a compiler for a certain fragment of C.",
+      "kind": "caveat",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51104448",
+  "id": "2026-12-31:sectorc:51104448",
+  "is_repeat": false,
+  "issue_id": "2026-12-31",
+  "item_id": "sectorc",
+  "rank": 3,
+  "seen_at": "2026-12-31T05:15:56+01:00",
+  "source_story_id": "51104448",
+  "source_story_title": "SectorC: A C Compiler that fits in the 512 byte boot sector"
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-31T05:15:56+01:00",
+  "id": "digital-apollo",
+  "last_seen_at": "2026-12-31T05:15:56+01:00",
+  "latest_mention_id": "2026-12-31:digital-apollo:51091116",
+  "mention_ids": [
+    "2026-12-31:digital-apollo:51091116"
+  ],
+  "name": "Digital Apollo",
+  "slug": "digital-apollo",
+  "summary": "A history of how Apollo divided spacecraft control between astronauts and computers.",
+  "thing_url": "https://mitpress.mit.edu/9780262134972/digital-apollo",
+  "times_seen": 1,
+  "why_included": "Apollo makes the tradeoff between automation and human control unusually concrete."
+}

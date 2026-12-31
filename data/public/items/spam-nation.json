@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2026-12-31T05:15:56+01:00",
+  "id": "spam-nation",
+  "last_seen_at": "2026-12-31T05:15:56+01:00",
+  "latest_mention_id": "2026-12-31:spam-nation:51111927",
+  "mention_ids": [
+    "2026-12-31:spam-nation:51111927"
+  ],
+  "name": "Spam Nation",
+  "slug": "spam-nation",
+  "summary": "Brian Krebs's book on the business behind spam and illicit online pharmacies.",
+  "thing_url": "https://www.sourcebooks.com/9781492603238-spam-nation-tp.html",
+  "times_seen": 1,
+  "why_included": "It looks at spam as a business, down to how pharmacies tried to avoid chargebacks."
+}

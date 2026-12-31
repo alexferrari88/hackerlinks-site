@@ -1,0 +1,23 @@
+{
+  "evidence": "A reader enjoyed the book and remembered its counterintuitive account of overseas pharmacies offering good customer service to reduce chargebacks.",
+  "evidence_sources": [
+    {
+      "author": "caleblloyd",
+      "comment_id": "51112581",
+      "comment_url": "https://news.ycombinator.com/item?id=51112581",
+      "context": "first_hand_use",
+      "excerpt": "I enjoyed reading Krebs\u2019 book Spam Nation years ago. Thought it was ironic that overseas pharmaceutical sites selling RX drugs into the US had great customer service, as to reduce chargebacks so they could continue to operate.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51111927",
+  "id": "2026-12-31:spam-nation:51111927",
+  "is_repeat": false,
+  "issue_id": "2026-12-31",
+  "item_id": "spam-nation",
+  "rank": 9,
+  "seen_at": "2026-12-31T05:15:56+01:00",
+  "source_story_id": "51111927",
+  "source_story_title": "Happy 17th Birthday to Krebsonsecurity.com"
+}
