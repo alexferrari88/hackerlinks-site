@@ -1,0 +1,109 @@
+{
+  "version": 2,
+  "run_date": "2027-01-01",
+  "generated_at": "2027-01-01T05:16:49+01:00",
+  "summary": "HN readers tried an image search CLI, put local models to work, and compared two ways to hold a circuit board while soldering.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "10 items surfaced | 30/30 current front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2027-01-01.json", "sha256": "dedfe1cc34a298d7bab0a87e293db1816100a8dd982e0b526542f79959dff74e", "bytes": 3679251, "crawl_complete": true, "story_count": 30, "comment_count": 6311, "fetched_item_count": 6341, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "Picgrep", "category": "Dev Tools & Workflows",
+      "thing_url": "https://github.com/sunmodza/picgrep", "hn_url": "https://news.ycombinator.com/item?id=51129845",
+      "source_story_title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "summary": "A command-line tool that searches image folders by visual content and recognized text.",
+      "why_included": "An independent reader tried it on their own folders and reported good results.",
+      "evidence": "A commenter said it worked reasonably well on their image folders.",
+      "evidence_sources": [{"comment_id":"51135515","comment_url":"https://news.ycombinator.com/item?id=51135515","author":"Liangxianzhe","excerpt":"Tried it on my image folders and it worked reasonably well. Thanks!","kind":"recommendation","context":"evaluated","parent_comment_id":null}]
+    },
+    {
+      "name": "Niri", "category": "Dev Tools & Workflows",
+      "thing_url": "https://github.com/niri-wm/niri", "hn_url": "https://news.ycombinator.com/item?id=51133629",
+      "source_story_title": "Niri 26.12 Released",
+      "summary": "A Wayland compositor that tiles windows on horizontally scrolling workspaces.",
+      "why_included": "Version 26.12 adds key-release shortcuts that remove a longtime user's launcher workaround.",
+      "evidence": "A user welcomed key-release shortcuts after previously having to remap the Super key to open their launcher.",
+      "evidence_sources": [{"comment_id":"51134691","comment_url":"https://news.ycombinator.com/item?id=51134691","author":"starky","excerpt":"Super happy that they implemented shortcuts on release, my biggest annoyance when I set up Niri was that I couldn't just use the super key alone to bring up my program launcher and had to remap my super key to a keyboard shortcut.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Brave Origin", "category": "Dev Tools & Workflows",
+      "thing_url": "https://brave.com/origin", "hn_url": "https://news.ycombinator.com/item?id=51129807",
+      "source_story_title": "Chromium is in F-Droid",
+      "summary": "A stripped-down Brave browser that keeps ad blocking and drops extras such as the crypto wallet.",
+      "why_included": "A Linux user singled out the free Origin build for dropping the crypto features.",
+      "evidence": "A commenter uses Brave Origin on Linux and highlights that it is free there and removes the crypto features.",
+      "evidence_sources": [{"comment_id":"51136612","comment_url":"https://news.ycombinator.com/item?id=51136612","author":"ebb_earl_co","excerpt":"I use Brave Origin on Linux (free as in beer when other platforms’ packages are for purchase) which has the cryptocurrency nonsense taken out.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"51135935"}]
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash", "category": "AI & Local Models",
+      "thing_url": "https://www.deepseek.com/en/news/deepseek-v4-1-flash", "hn_url": "https://news.ycombinator.com/item?id=51132881",
+      "source_story_title": "\"Good Enough\" Local Inference on Mac",
+      "summary": "An open-weight mixture-of-experts model for coding and other agent workloads.",
+      "why_included": "A daily user reported doing nearly all their agent work locally, a new use case since the prior report.",
+      "evidence": "A commenter uses DeepSeek 4.1 Flash alongside GLM 5.3 Flash for daily software work, reports that the quantized models fit on a 256 GB Mac Studio, and notes that prefill can be slower than in the cloud.",
+      "evidence_sources": [{"comment_id":"51134153","comment_url":"https://news.ycombinator.com/item?id=51134153","author":"buffalobuffalo","excerpt":"I have been using GLM 5.3 Flash and Deepseek 4.1 Flash as my daily drivers for software work for the last 4 months. They are definitely good enough. We are now at the point where you can run the quantized versions of them on a mac studio with 256GB of RAM. The prefill can be a bit slower than using a cloud inference provider, but other than that the performance is comparable. I've kept a cheap claude subscription for more theoretical/high level discussions via the web portal, but for agentic work, I'm almost entirely local.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Inkling 2 Small", "category": "AI & Local Models",
+      "thing_url": "https://thinkingmachines.ai/news/inkling-2-small/", "hn_url": "https://news.ycombinator.com/item?id=51136885",
+      "source_story_title": "River-1-Base: 2.66T-parameter open-weight model",
+      "summary": "An open-weight mixture-of-experts model with image inputs and adjustable reasoning effort.",
+      "why_included": "A commenter specifically linked the second-generation model as an example of strong results with limited compute.",
+      "evidence": "A commenter praised Thinking Machines' results on limited compute and pointed readers to Inkling 2 Small.",
+      "evidence_sources": [{"comment_id":"51139559","comment_url":"https://news.ycombinator.com/item?id=51139559","author":"conradkay","excerpt":"There's also Thinking Machines (Dune) which has had very impressive results on limited compute:","kind":"recommendation","parent_comment_id":"51139114"}]
+    },
+    {
+      "name": "Omnifixo", "category": "Hardware & Making",
+      "thing_url": "https://omnifixo.com/", "hn_url": "https://news.ycombinator.com/item?id=51103003",
+      "source_story_title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+      "summary": "A soldering fixture with stackable magnetic clamps for holding parts at awkward angles.",
+      "why_included": "Owners praised both the practical clamp geometry and the fixture's everyday usefulness.",
+      "evidence": "One owner bought several for work, their toolkit and gifts; another found stacking the clamps useful for extra height or awkward angles.",
+      "evidence_sources": [
+        {"comment_id":"51131773","comment_url":"https://news.ycombinator.com/item?id=51131773","author":"jpatten","excerpt":"I've bought at least half a dozen of these, for use at work, in my tool kit, as gifts and so on. They are amazing.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null},
+        {"comment_id":"51128982","comment_url":"https://news.ycombinator.com/item?id=51128982","author":"dawnerd","excerpt":"The base of the clamps fits perfectly on top of each other, so if you need a little more height or a creative angle it works great for that.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Stickvise", "category": "Hardware & Making",
+      "thing_url": "https://www.stickvise.com/", "hn_url": "https://news.ycombinator.com/item?id=51103003",
+      "source_story_title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+      "summary": "A low-profile vise that grips a circuit board by its edges for soldering.",
+      "why_included": "Users described a useful tradeoff between low working height and light clamping force.",
+      "evidence": "One user preferred how low it holds the board and how quickly it rotates; another found that boards slipped under pressure.",
+      "evidence_sources": [
+        {"comment_id":"51130465","comment_url":"https://news.ycombinator.com/item?id=51130465","author":"tuetuopay","excerpt":"I've found the Stickvise works best: the board is clamped from its sides, it's ~1cm from the table, and it's very quick to move or rotate around.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"51130137"},
+        {"comment_id":"51133005","comment_url":"https://news.ycombinator.com/item?id=51133005","author":"jrmg","excerpt":"It also doesn’t have very much clamping force for a ‘vise’ - boards just pop or slide out under any sort of pressure.","kind":"caveat","context":"first_hand_use","parent_comment_id":"51130498"}
+      ]
+    },
+    {
+      "name": "iPhone 18 Pro", "category": "Hardware & Making",
+      "thing_url": "https://www.apple.com/iphone-18-pro/", "hn_url": "https://news.ycombinator.com/item?id=51103500",
+      "source_story_title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "summary": "Apple's smartphone with a 48-megapixel ultrawide camera that doubles as a macro lens.",
+      "why_included": "A pollinator observer reported a tangible macro photography upgrade over the iPhone 15 Pro.",
+      "evidence": "An iNaturalist observer reports that the new camera made sub-millimeter insects identifiable and helped them record around 30 species that were previously too hard to photograph.",
+      "evidence_sources": [{"comment_id":"51135047","comment_url":"https://news.ycombinator.com/item?id=51135047","author":"nemo","excerpt":"with the 18 Pro I can now get readily identifiable macro photos of insects that are less than 1mm long. I picked up around 30 new species with the new camera that were previously too difficult to get a decent photo of with the 15 Pro, mostly micro-moths, but various tiny insects.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Performance Prompts", "category": "Talks & Experiments",
+      "thing_url": "https://www.usenix.org/conference/srecon26emea/presentation/plenary-gregg", "hn_url": "https://news.ycombinator.com/item?id=51131787",
+      "source_story_title": "Performance Prompts",
+      "summary": "Brendan Gregg's talk on using profiling data to guide AI-assisted performance engineering.",
+      "why_included": "A viewer liked how Gregg carried established systems administration techniques into an AI workflow.",
+      "evidence": "A viewer praised the talk for connecting classic systems administration knowledge with newer AI workflows.",
+      "evidence_sources": [{"comment_id":"51138909","comment_url":"https://news.ycombinator.com/item?id=51138909","author":"gmmachine","excerpt":"This is a good video, one which integrates essential concepts of our shared pre-AI classic systems administration knowledge, then applies those concepts quite neatly into our new AI workflow.","kind":"recommendation","context":"evaluated","parent_comment_id":null}]
+    },
+    {
+      "name": "Blood Ouroboros", "category": "Talks & Experiments",
+      "thing_url": "https://github.com/ghuntley/blood-ouroboros", "hn_url": "https://news.ycombinator.com/item?id=51132740",
+      "source_story_title": "9,502 programming languages in one self-reproducing loop",
+      "summary": "A quine relay that regenerates its starting program through 9,502 programming languages.",
+      "why_included": "A fellow polyglot-project builder praised the relay and invited the creator to submit a talk.",
+      "evidence": "A commenter who built a polyglot conference website found the relay impressive and pointed the creator toward their call for speakers.",
+      "evidence_sources": [{"comment_id":"51137922","comment_url":"https://news.ycombinator.com/item?id=51137922","author":"brightball","excerpt":"That is really impressive. I love this kinda thing. I was proud when I built the Carolina Code Conference Polyglot Website out of 27 languages (including COBOL)! If you ever feel like giving a talk about this, our call for speakers will open in the next 2 weeks and remain open until the end of March.","kind":"recommendation","parent_comment_id":null}]
+    }
+  ]
+}

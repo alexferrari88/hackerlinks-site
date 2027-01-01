@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter uses DeepSeek 4.1 Flash alongside GLM 5.3 Flash for daily software work, reports that the quantized models fit on a 256 GB Mac Studio, and notes that prefill can be slower than in the cloud.",
+  "evidence_sources": [
+    {
+      "author": "buffalobuffalo",
+      "comment_id": "51134153",
+      "comment_url": "https://news.ycombinator.com/item?id=51134153",
+      "context": "first_hand_use",
+      "excerpt": "I have been using GLM 5.3 Flash and Deepseek 4.1 Flash as my daily drivers for software work for the last 4 months. They are definitely good enough. We are now at the point where you can run the quantized versions of them on a mac studio with 256GB of RAM. The prefill can be a bit slower than using a cloud inference provider, but other than that the performance is comparable. I've kept a cheap claude subscription for more theoretical/high level discussions via the web portal, but for agentic work, I'm almost entirely local.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51132881",
+  "id": "2027-01-01:deepseek-v4-1-flash:51132881",
+  "is_repeat": true,
+  "issue_id": "2027-01-01",
+  "item_id": "deepseek-v4-1-flash",
+  "rank": 4,
+  "seen_at": "2027-01-01T05:16:49+01:00",
+  "source_story_id": "51132881",
+  "source_story_title": "\"Good Enough\" Local Inference on Mac"
+}

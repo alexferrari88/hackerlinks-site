@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter said it worked reasonably well on their image folders.",
+  "evidence_sources": [
+    {
+      "author": "Liangxianzhe",
+      "comment_id": "51135515",
+      "comment_url": "https://news.ycombinator.com/item?id=51135515",
+      "context": "evaluated",
+      "excerpt": "Tried it on my image folders and it worked reasonably well. Thanks!",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51129845",
+  "id": "2027-01-01:picgrep:51129845",
+  "is_repeat": false,
+  "issue_id": "2027-01-01",
+  "item_id": "picgrep",
+  "rank": 1,
+  "seen_at": "2027-01-01T05:16:49+01:00",
+  "source_story_id": "51129845",
+  "source_story_title": "Show HN: Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP"
+}

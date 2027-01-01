@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter uses Brave Origin on Linux and highlights that it is free there and removes the crypto features.",
+  "evidence_sources": [
+    {
+      "author": "ebb_earl_co",
+      "comment_id": "51136612",
+      "comment_url": "https://news.ycombinator.com/item?id=51136612",
+      "context": "first_hand_use",
+      "excerpt": "I use Brave Origin on Linux (free as in beer when other platforms\u2019 packages are for purchase) which has the cryptocurrency nonsense taken out.",
+      "kind": "recommendation",
+      "parent_comment_id": "51135935"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51129807",
+  "id": "2027-01-01:brave-origin:51129807",
+  "is_repeat": false,
+  "issue_id": "2027-01-01",
+  "item_id": "brave-origin",
+  "rank": 3,
+  "seen_at": "2027-01-01T05:16:49+01:00",
+  "source_story_id": "51129807",
+  "source_story_title": "Chromium is in F-Droid"
+}

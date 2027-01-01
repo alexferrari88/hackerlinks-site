@@ -1,0 +1,23 @@
+{
+  "evidence": "A user welcomed key-release shortcuts after previously having to remap the Super key to open their launcher.",
+  "evidence_sources": [
+    {
+      "author": "starky",
+      "comment_id": "51134691",
+      "comment_url": "https://news.ycombinator.com/item?id=51134691",
+      "context": "first_hand_use",
+      "excerpt": "Super happy that they implemented shortcuts on release, my biggest annoyance when I set up Niri was that I couldn't just use the super key alone to bring up my program launcher and had to remap my super key to a keyboard shortcut.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51133629",
+  "id": "2027-01-01:niri:51133629",
+  "is_repeat": true,
+  "issue_id": "2027-01-01",
+  "item_id": "niri",
+  "rank": 2,
+  "seen_at": "2027-01-01T05:16:49+01:00",
+  "source_story_id": "51133629",
+  "source_story_title": "Niri 26.12 Released"
+}

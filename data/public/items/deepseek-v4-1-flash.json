@@ -1,15 +1,16 @@
 {
   "first_seen_at": "2026-09-22T05:18:06+02:00",
   "id": "deepseek-v4-1-flash",
-  "last_seen_at": "2026-09-22T05:18:06+02:00",
-  "latest_mention_id": "2026-09-22:deepseek-v4-1-flash:49789224",
+  "last_seen_at": "2027-01-01T05:16:49+01:00",
+  "latest_mention_id": "2027-01-01:deepseek-v4-1-flash:51132881",
   "mention_ids": [
-    "2026-09-22:deepseek-v4-1-flash:49789224"
+    "2026-09-22:deepseek-v4-1-flash:49789224",
+    "2027-01-01:deepseek-v4-1-flash:51132881"
   ],
   "name": "DeepSeek-V4.1-Flash",
   "slug": "deepseek-v4-1-flash",
-  "summary": "A multimodal mixture-of-experts model optimized for fast, cache-efficient agentic workloads.",
+  "summary": "An open-weight mixture-of-experts model for coding and other agent workloads.",
   "thing_url": "https://www.deepseek.com/en/news/deepseek-v4-1-flash",
-  "times_seen": 1,
-  "why_included": "A Claude Code user positively described its visible reasoning during recent use."
+  "times_seen": 2,
+  "why_included": "A daily user reported doing nearly all their agent work locally, a new use case since the prior report."
 }

@@ -1,0 +1,23 @@
+{
+  "evidence": "A viewer praised the talk for connecting classic systems administration knowledge with newer AI workflows.",
+  "evidence_sources": [
+    {
+      "author": "gmmachine",
+      "comment_id": "51138909",
+      "comment_url": "https://news.ycombinator.com/item?id=51138909",
+      "context": "evaluated",
+      "excerpt": "This is a good video, one which integrates essential concepts of our shared pre-AI classic systems administration knowledge, then applies those concepts quite neatly into our new AI workflow.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51131787",
+  "id": "2027-01-01:performance-prompts:51131787",
+  "is_repeat": false,
+  "issue_id": "2027-01-01",
+  "item_id": "performance-prompts",
+  "rank": 9,
+  "seen_at": "2027-01-01T05:16:49+01:00",
+  "source_story_id": "51131787",
+  "source_story_title": "Performance Prompts"
+}

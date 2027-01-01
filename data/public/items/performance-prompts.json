@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2027-01-01T05:16:49+01:00",
+  "id": "performance-prompts",
+  "last_seen_at": "2027-01-01T05:16:49+01:00",
+  "latest_mention_id": "2027-01-01:performance-prompts:51131787",
+  "mention_ids": [
+    "2027-01-01:performance-prompts:51131787"
+  ],
+  "name": "Performance Prompts",
+  "slug": "performance-prompts",
+  "summary": "Brendan Gregg's talk on using profiling data to guide AI-assisted performance engineering.",
+  "thing_url": "https://www.usenix.org/conference/srecon26emea/presentation/plenary-gregg",
+  "times_seen": 1,
+  "why_included": "A viewer liked how Gregg carried established systems administration techniques into an AI workflow."
+}

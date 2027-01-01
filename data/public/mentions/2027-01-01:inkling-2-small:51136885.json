@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter praised Thinking Machines' results on limited compute and pointed readers to Inkling 2 Small.",
+  "evidence_sources": [
+    {
+      "author": "conradkay",
+      "comment_id": "51139559",
+      "comment_url": "https://news.ycombinator.com/item?id=51139559",
+      "excerpt": "There's also Thinking Machines (Dune) which has had very impressive results on limited compute:",
+      "kind": "recommendation",
+      "parent_comment_id": "51139114"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51136885",
+  "id": "2027-01-01:inkling-2-small:51136885",
+  "is_repeat": false,
+  "issue_id": "2027-01-01",
+  "item_id": "inkling-2-small",
+  "rank": 5,
+  "seen_at": "2027-01-01T05:16:49+01:00",
+  "source_story_id": "51136885",
+  "source_story_title": "River-1-Base: 2.66T-parameter open-weight model"
+}

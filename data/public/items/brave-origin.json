@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2027-01-01T05:16:49+01:00",
+  "id": "brave-origin",
+  "last_seen_at": "2027-01-01T05:16:49+01:00",
+  "latest_mention_id": "2027-01-01:brave-origin:51129807",
+  "mention_ids": [
+    "2027-01-01:brave-origin:51129807"
+  ],
+  "name": "Brave Origin",
+  "slug": "brave-origin",
+  "summary": "A stripped-down Brave browser that keeps ad blocking and drops extras such as the crypto wallet.",
+  "thing_url": "https://brave.com/origin",
+  "times_seen": 1,
+  "why_included": "A Linux user singled out the free Origin build for dropping the crypto features."
+}

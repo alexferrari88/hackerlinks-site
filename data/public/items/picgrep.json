@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2027-01-01T05:16:49+01:00",
+  "id": "picgrep",
+  "last_seen_at": "2027-01-01T05:16:49+01:00",
+  "latest_mention_id": "2027-01-01:picgrep:51129845",
+  "mention_ids": [
+    "2027-01-01:picgrep:51129845"
+  ],
+  "name": "Picgrep",
+  "slug": "picgrep",
+  "summary": "A command-line tool that searches image folders by visual content and recognized text.",
+  "thing_url": "https://github.com/sunmodza/picgrep",
+  "times_seen": 1,
+  "why_included": "An independent reader tried it on their own folders and reported good results."
+}

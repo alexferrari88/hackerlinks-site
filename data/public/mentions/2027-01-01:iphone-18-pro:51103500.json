@@ -1,0 +1,23 @@
+{
+  "evidence": "An iNaturalist observer reports that the new camera made sub-millimeter insects identifiable and helped them record around 30 species that were previously too hard to photograph.",
+  "evidence_sources": [
+    {
+      "author": "nemo",
+      "comment_id": "51135047",
+      "comment_url": "https://news.ycombinator.com/item?id=51135047",
+      "context": "first_hand_use",
+      "excerpt": "with the 18 Pro I can now get readily identifiable macro photos of insects that are less than 1mm long. I picked up around 30 new species with the new camera that were previously too difficult to get a decent photo of with the 15 Pro, mostly micro-moths, but various tiny insects.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51103500",
+  "id": "2027-01-01:iphone-18-pro:51103500",
+  "is_repeat": false,
+  "issue_id": "2027-01-01",
+  "item_id": "iphone-18-pro",
+  "rank": 8,
+  "seen_at": "2027-01-01T05:16:49+01:00",
+  "source_story_id": "51103500",
+  "source_story_title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record"
+}

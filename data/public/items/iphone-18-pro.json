@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2027-01-01T05:16:49+01:00",
+  "id": "iphone-18-pro",
+  "last_seen_at": "2027-01-01T05:16:49+01:00",
+  "latest_mention_id": "2027-01-01:iphone-18-pro:51103500",
+  "mention_ids": [
+    "2027-01-01:iphone-18-pro:51103500"
+  ],
+  "name": "iPhone 18 Pro",
+  "slug": "iphone-18-pro",
+  "summary": "Apple's smartphone with a 48-megapixel ultrawide camera that doubles as a macro lens.",
+  "thing_url": "https://www.apple.com/iphone-18-pro/",
+  "times_seen": 1,
+  "why_included": "A pollinator observer reported a tangible macro photography upgrade over the iPhone 15 Pro."
+}

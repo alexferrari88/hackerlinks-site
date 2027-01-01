@@ -1,0 +1,32 @@
+{
+  "evidence": "One user preferred how low it holds the board and how quickly it rotates; another found that boards slipped under pressure.",
+  "evidence_sources": [
+    {
+      "author": "tuetuopay",
+      "comment_id": "51130465",
+      "comment_url": "https://news.ycombinator.com/item?id=51130465",
+      "context": "first_hand_use",
+      "excerpt": "I've found the Stickvise works best: the board is clamped from its sides, it's ~1cm from the table, and it's very quick to move or rotate around.",
+      "kind": "recommendation",
+      "parent_comment_id": "51130137"
+    },
+    {
+      "author": "jrmg",
+      "comment_id": "51133005",
+      "comment_url": "https://news.ycombinator.com/item?id=51133005",
+      "context": "first_hand_use",
+      "excerpt": "It also doesn\u2019t have very much clamping force for a \u2018vise\u2019 - boards just pop or slide out under any sort of pressure.",
+      "kind": "caveat",
+      "parent_comment_id": "51130498"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51103003",
+  "id": "2027-01-01:stickvise:51103003",
+  "is_repeat": false,
+  "issue_id": "2027-01-01",
+  "item_id": "stickvise",
+  "rank": 7,
+  "seen_at": "2027-01-01T05:16:49+01:00",
+  "source_story_id": "51103003",
+  "source_story_title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering"
+}

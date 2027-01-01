@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2027-01-01T05:16:49+01:00",
+  "id": "inkling-2-small",
+  "last_seen_at": "2027-01-01T05:16:49+01:00",
+  "latest_mention_id": "2027-01-01:inkling-2-small:51136885",
+  "mention_ids": [
+    "2027-01-01:inkling-2-small:51136885"
+  ],
+  "name": "Inkling 2 Small",
+  "slug": "inkling-2-small",
+  "summary": "An open-weight mixture-of-experts model with image inputs and adjustable reasoning effort.",
+  "thing_url": "https://thinkingmachines.ai/news/inkling-2-small/",
+  "times_seen": 1,
+  "why_included": "A commenter specifically linked the second-generation model as an example of strong results with limited compute."
+}

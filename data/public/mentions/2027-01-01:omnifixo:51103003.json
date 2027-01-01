@@ -1,0 +1,32 @@
+{
+  "evidence": "One owner bought several for work, their toolkit and gifts; another found stacking the clamps useful for extra height or awkward angles.",
+  "evidence_sources": [
+    {
+      "author": "jpatten",
+      "comment_id": "51131773",
+      "comment_url": "https://news.ycombinator.com/item?id=51131773",
+      "context": "first_hand_use",
+      "excerpt": "I've bought at least half a dozen of these, for use at work, in my tool kit, as gifts and so on. They are amazing.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "dawnerd",
+      "comment_id": "51128982",
+      "comment_url": "https://news.ycombinator.com/item?id=51128982",
+      "context": "first_hand_use",
+      "excerpt": "The base of the clamps fits perfectly on top of each other, so if you need a little more height or a creative angle it works great for that.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51103003",
+  "id": "2027-01-01:omnifixo:51103003",
+  "is_repeat": false,
+  "issue_id": "2027-01-01",
+  "item_id": "omnifixo",
+  "rank": 6,
+  "seen_at": "2027-01-01T05:16:49+01:00",
+  "source_story_id": "51103003",
+  "source_story_title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering"
+}

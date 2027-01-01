@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T05:16:49+01:00",
+  "headline": "10 interesting things surfaced from HN on 2027-01-01",
+  "id": "2027-01-01",
+  "mention_ids": [
+    "2027-01-01:picgrep:51129845",
+    "2027-01-01:niri:51133629",
+    "2027-01-01:brave-origin:51129807",
+    "2027-01-01:deepseek-v4-1-flash:51132881",
+    "2027-01-01:inkling-2-small:51136885",
+    "2027-01-01:omnifixo:51103003",
+    "2027-01-01:stickvise:51103003",
+    "2027-01-01:iphone-18-pro:51103500",
+    "2027-01-01:performance-prompts:51131787",
+    "2027-01-01:blood-ouroboros:51132740"
+  ],
+  "summary": {
+    "items_surfaced": 10,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

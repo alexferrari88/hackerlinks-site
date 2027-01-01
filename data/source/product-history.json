@@ -6797,8 +6797,8 @@
     {
       "name": "Niri",
       "first_reported_at": "2026-04-25T21:08:06Z",
-      "last_reported_at": "2026-04-25T21:08:06Z",
-      "times_reported": 1
+      "last_reported_at": "2027-01-01T05:16:49+01:00",
+      "times_reported": 2
     },
     {
       "name": "Nitter",
@@ -11045,8 +11045,8 @@
     {
       "name": "DeepSeek-V4.1-Flash",
       "first_reported_at": "2026-09-22T05:18:06+02:00",
-      "last_reported_at": "2026-09-22T05:18:06+02:00",
-      "times_reported": 1
+      "last_reported_at": "2027-01-01T05:16:49+01:00",
+      "times_reported": 2
     },
     {
       "name": "The Illustrated Transformer",
@@ -15030,6 +15030,54 @@
       "name": "What Is ChatGPT Doing … and Why Does It Work?",
       "first_reported_at": "2026-12-31T05:15:56+01:00",
       "last_reported_at": "2026-12-31T05:15:56+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Picgrep",
+      "first_reported_at": "2027-01-01T05:16:49+01:00",
+      "last_reported_at": "2027-01-01T05:16:49+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Brave Origin",
+      "first_reported_at": "2027-01-01T05:16:49+01:00",
+      "last_reported_at": "2027-01-01T05:16:49+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Inkling 2 Small",
+      "first_reported_at": "2027-01-01T05:16:49+01:00",
+      "last_reported_at": "2027-01-01T05:16:49+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Omnifixo",
+      "first_reported_at": "2027-01-01T05:16:49+01:00",
+      "last_reported_at": "2027-01-01T05:16:49+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Stickvise",
+      "first_reported_at": "2027-01-01T05:16:49+01:00",
+      "last_reported_at": "2027-01-01T05:16:49+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "iPhone 18 Pro",
+      "first_reported_at": "2027-01-01T05:16:49+01:00",
+      "last_reported_at": "2027-01-01T05:16:49+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Performance Prompts",
+      "first_reported_at": "2027-01-01T05:16:49+01:00",
+      "last_reported_at": "2027-01-01T05:16:49+01:00",
+      "times_reported": 1
+    },
+    {
+      "name": "Blood Ouroboros",
+      "first_reported_at": "2027-01-01T05:16:49+01:00",
+      "last_reported_at": "2027-01-01T05:16:49+01:00",
       "times_reported": 1
     }
   ]

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2027-01-01T05:16:49+01:00",
+  "id": "omnifixo",
+  "last_seen_at": "2027-01-01T05:16:49+01:00",
+  "latest_mention_id": "2027-01-01:omnifixo:51103003",
+  "mention_ids": [
+    "2027-01-01:omnifixo:51103003"
+  ],
+  "name": "Omnifixo",
+  "slug": "omnifixo",
+  "summary": "A soldering fixture with stackable magnetic clamps for holding parts at awkward angles.",
+  "thing_url": "https://omnifixo.com/",
+  "times_seen": 1,
+  "why_included": "Owners praised both the practical clamp geometry and the fixture's everyday usefulness."
+}

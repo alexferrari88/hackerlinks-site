@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter who built a polyglot conference website found the relay impressive and pointed the creator toward their call for speakers.",
+  "evidence_sources": [
+    {
+      "author": "brightball",
+      "comment_id": "51137922",
+      "comment_url": "https://news.ycombinator.com/item?id=51137922",
+      "excerpt": "That is really impressive. I love this kinda thing. I was proud when I built the Carolina Code Conference Polyglot Website out of 27 languages (including COBOL)! If you ever feel like giving a talk about this, our call for speakers will open in the next 2 weeks and remain open until the end of March.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51132740",
+  "id": "2027-01-01:blood-ouroboros:51132740",
+  "is_repeat": false,
+  "issue_id": "2027-01-01",
+  "item_id": "blood-ouroboros",
+  "rank": 10,
+  "seen_at": "2027-01-01T05:16:49+01:00",
+  "source_story_id": "51132740",
+  "source_story_title": "9,502 programming languages in one self-reproducing loop"
+}
