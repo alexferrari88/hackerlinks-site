@@ -1,0 +1,31 @@
+{
+  "evidence": "One reader found the book captivating; another thought parts had aged but still praised its central premise.",
+  "evidence_sources": [
+    {
+      "author": "faxmeyourcode",
+      "comment_id": "51149805",
+      "comment_url": "https://news.ycombinator.com/item?id=51149805",
+      "context": "first_hand_use",
+      "excerpt": "I don't really know what I was trying to say with this comment, but I highly recommend reading it. It has completely captivated me for these last few months, and this article obviously reminded me of it.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "operatingthetan",
+      "comment_id": "51149836",
+      "comment_url": "https://news.ycombinator.com/item?id=51149836",
+      "excerpt": "What a great book. It was written in the early 90s and dated in some weird ways, but the core premise is great.",
+      "kind": "caveat",
+      "parent_comment_id": "51149805"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51147543",
+  "id": "2027-01-02:techgnosis:51147543",
+  "is_repeat": false,
+  "issue_id": "2027-01-02",
+  "item_id": "techgnosis",
+  "rank": 6,
+  "seen_at": "2027-01-02T05:17:40+01:00",
+  "source_story_id": "51147543",
+  "source_story_title": "Silicon Valley's obsession with AI looks a lot like religion (2024)"
+}

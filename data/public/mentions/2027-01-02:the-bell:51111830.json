@@ -1,0 +1,22 @@
+{
+  "evidence": "A commenter who had worked on the MuLan experiment liked the idea of bringing muon detection to a desktop or Christmas tree.",
+  "evidence_sources": [
+    {
+      "author": "physTheta",
+      "comment_id": "51153442",
+      "comment_url": "https://news.ycombinator.com/item?id=51153442",
+      "excerpt": "Wow, this is so cool. Just to think, I can now detect muons on my desktop (or on my Christmas tree)! Back in the early aughts I got to spend some time as an undergraduate working on the MuLan experiment at the Paul Scherrer Institute's particle accelerator facility in Switzerland.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51111830",
+  "id": "2027-01-02:the-bell:51111830",
+  "is_repeat": false,
+  "issue_id": "2027-01-02",
+  "item_id": "the-bell",
+  "rank": 10,
+  "seen_at": "2027-01-02T05:17:40+01:00",
+  "source_story_id": "51111830",
+  "source_story_title": "The Bell: A Muon Detecting Christmas Ornament"
+}

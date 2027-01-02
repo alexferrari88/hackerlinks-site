@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter who self-hosts it suggested tracking use of interactive features through events and using heatmaps to see hotspots.",
+  "evidence_sources": [
+    {
+      "author": "gediz",
+      "comment_id": "51155733",
+      "comment_url": "https://news.ycombinator.com/item?id=51155733",
+      "context": "first_hand_use",
+      "excerpt": "I do not know much about mobile, but for websites I use self hosted umami. Add events for tracking the usage of interactive functions, and also error tracking. Heatmap, if you want to have a visual idea of \"hotspots\" of the site.",
+      "kind": "recommendation",
+      "parent_comment_id": "51153032"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51148557",
+  "id": "2027-01-02:umami:51148557",
+  "is_repeat": false,
+  "issue_id": "2027-01-02",
+  "item_id": "umami",
+  "rank": 4,
+  "seen_at": "2027-01-02T05:17:40+01:00",
+  "source_story_id": "51148557",
+  "source_story_title": "Newer Claude seems more willing to implement user tracking"
+}

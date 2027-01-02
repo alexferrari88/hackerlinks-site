@@ -1,0 +1,24 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T05:17:40+01:00",
+  "headline": "11 interesting things surfaced from HN on 2027-01-02",
+  "id": "2027-01-02",
+  "mention_ids": [
+    "2027-01-02:ooopsie:51146566",
+    "2027-01-02:rotz:51147014",
+    "2027-01-02:jetbrains-air:51139409",
+    "2027-01-02:umami:51148557",
+    "2027-01-02:trellis-2:51148915",
+    "2027-01-02:techgnosis:51147543",
+    "2027-01-02:water-the-geography-of-hope:51143406",
+    "2027-01-02:this-is-water:51136895",
+    "2027-01-02:chongqing-punk:51148479",
+    "2027-01-02:the-bell:51111830",
+    "2027-01-02:solania-san-marzano-tomatoes:51146328"
+  ],
+  "summary": {
+    "items_surfaced": 11,
+    "stories_attempted": null,
+    "stories_processed": null
+  }
+}

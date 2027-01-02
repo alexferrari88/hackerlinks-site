@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter uses them commercially and likes how their acidity balances the mozzarella.",
+  "evidence_sources": [
+    {
+      "author": "wlll",
+      "comment_id": "51146846",
+      "comment_url": "https://news.ycombinator.com/item?id=51146846",
+      "context": "production_use",
+      "excerpt": "For the business though I use Solania San Marzano, I really like the clean \"flinty\" flavour and the acidity, it really offsets the milkiness of the mozzarella (I use good quality moz) in a way that non-San-Marzano don't quite manage.",
+      "kind": "recommendation",
+      "parent_comment_id": "51146806"
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51146328",
+  "id": "2027-01-02:solania-san-marzano-tomatoes:51146328",
+  "is_repeat": false,
+  "issue_id": "2027-01-02",
+  "item_id": "solania-san-marzano-tomatoes",
+  "rank": 11,
+  "seen_at": "2027-01-02T05:17:40+01:00",
+  "source_story_id": "51146328",
+  "source_story_title": "Ask HN: What career will you switch to when AI replaces developers?"
+}

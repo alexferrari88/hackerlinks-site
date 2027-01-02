@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2027-01-02T05:17:40+01:00",
+  "id": "rotz",
+  "last_seen_at": "2027-01-02T05:17:40+01:00",
+  "latest_mention_id": "2027-01-02:rotz:51147014",
+  "mention_ids": [
+    "2027-01-02:rotz:51147014"
+  ],
+  "name": "Rotz",
+  "slug": "rotz",
+  "summary": "A cross-platform dotfile manager that symlinks configuration and installs development tools.",
+  "thing_url": "https://github.com/volllly/rotz",
+  "times_seen": 1,
+  "why_included": "It makes recreating a familiar setup on a fresh machine less manual."
+}

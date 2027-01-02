@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2027-01-02T05:17:40+01:00",
+  "id": "ooopsie",
+  "last_seen_at": "2027-01-02T05:17:40+01:00",
+  "latest_mention_id": "2027-01-02:ooopsie:51146566",
+  "mention_ids": [
+    "2027-01-02:ooopsie:51146566"
+  ],
+  "name": "OoOpsie",
+  "slug": "ooopsie",
+  "summary": "An interactive CPU simulator that shows instructions executing out of order.",
+  "thing_url": "https://ooopsie.dev/",
+  "times_seen": 1,
+  "why_included": "It turns a hard-to-picture CPU concept into something you can step through."
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2027-01-02T05:17:40+01:00",
+  "id": "jetbrains-air",
+  "last_seen_at": "2027-01-02T05:17:40+01:00",
+  "latest_mention_id": "2027-01-02:jetbrains-air:51139409",
+  "mention_ids": [
+    "2027-01-02:jetbrains-air:51139409"
+  ],
+  "name": "JetBrains Air",
+  "slug": "jetbrains-air",
+  "summary": "A JetBrains interface for running coding agents and reviewing their changes inside the IDE.",
+  "thing_url": "https://www.jetbrains.com/air/ides/",
+  "times_seen": 1,
+  "why_included": "It offers a way to use OpenCode without leaving PyCharm to review its edits."
+}

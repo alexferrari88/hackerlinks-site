@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2027-01-02T05:17:40+01:00",
+  "id": "this-is-water",
+  "last_seen_at": "2027-01-02T05:17:40+01:00",
+  "latest_mention_id": "2027-01-02:this-is-water:51136895",
+  "mention_ids": [
+    "2027-01-02:this-is-water:51136895"
+  ],
+  "name": "This Is Water",
+  "slug": "this-is-water",
+  "summary": "David Foster Wallace\u2019s commencement address, published as a short book about attention and compassion.",
+  "thing_url": "https://www.hachettebookgroup.com/titles/david-foster-wallace/this-is-water/9780316068222",
+  "times_seen": 1,
+  "why_included": "It treats paying attention in ordinary situations as something you can practice."
+}

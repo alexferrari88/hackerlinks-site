@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2027-01-02T05:17:40+01:00",
+  "id": "the-bell",
+  "last_seen_at": "2027-01-02T05:17:40+01:00",
+  "latest_mention_id": "2027-01-02:the-bell:51111830",
+  "mention_ids": [
+    "2027-01-02:the-bell:51111830"
+  ],
+  "name": "The Bell",
+  "slug": "the-bell",
+  "summary": "A DIY Christmas ornament that rings when it detects a cosmic-ray muon.",
+  "thing_url": "https://github.com/idlehandsdev/the-bell",
+  "times_seen": 1,
+  "why_included": "It turns an invisible natural phenomenon into something you can hear at home."
+}

@@ -1,6 +1,12 @@
 {
   "issues": [
     {
+      "date": "2027-01-02",
+      "headline": "11 interesting things surfaced from HN on 2027-01-02",
+      "id": "2027-01-02",
+      "item_count": 11
+    },
+    {
       "date": "2027-01-01",
       "headline": "10 interesting things surfaced from HN on 2027-01-01",
       "id": "2027-01-01",

@@ -1,0 +1,23 @@
+{
+  "evidence": "A game developer uses it to generate skins and combines it with separate animation videos and bone mapping to handle nonhumanoid characters.",
+  "evidence_sources": [
+    {
+      "author": "jjcm",
+      "comment_id": "51151152",
+      "comment_url": "https://news.ycombinator.com/item?id=51151152",
+      "context": "first_hand_use",
+      "excerpt": "It's a bit of a production workflow (image -> trellis 2 -> 45 separate videos of the skin doing different animations -> bone mapping based on the videos), but the cool thing is it actually works for animating any body structure, not just a fixed humanoid structure.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51148915",
+  "id": "2027-01-02:trellis-2:51148915",
+  "is_repeat": false,
+  "issue_id": "2027-01-02",
+  "item_id": "trellis-2",
+  "rank": 5,
+  "seen_at": "2027-01-02T05:17:40+01:00",
+  "source_story_id": "51148915",
+  "source_story_title": "TRELLIS.3"
+}

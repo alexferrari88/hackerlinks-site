@@ -1,0 +1,32 @@
+{
+  "evidence": "One reader said they had already learned from exploring it; another saw teaching value but found the display dense on a phone.",
+  "evidence_sources": [
+    {
+      "author": "jr00",
+      "comment_id": "51154606",
+      "comment_url": "https://news.ycombinator.com/item?id=51154606",
+      "context": "first_hand_use",
+      "excerpt": "I've always wanted a tool to help me improve my mental model of what's going on inside a modern CPU, this is fantastic and I've learned a few things already.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    },
+    {
+      "author": "MayeulC",
+      "comment_id": "51152543",
+      "comment_url": "https://news.ycombinator.com/item?id=51152543",
+      "context": "evaluated",
+      "excerpt": "However, a bit information dense for my smartphone screen, so I'll play more with it once I get to a computer. It's going to be a handy teaching tool, thank you for building and sharing this.",
+      "kind": "caveat",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51146566",
+  "id": "2027-01-02:ooopsie:51146566",
+  "is_repeat": false,
+  "issue_id": "2027-01-02",
+  "item_id": "ooopsie",
+  "rank": 1,
+  "seen_at": "2027-01-02T05:17:40+01:00",
+  "source_story_id": "51146566",
+  "source_story_title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer"
+}

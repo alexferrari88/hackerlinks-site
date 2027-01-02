@@ -1,0 +1,23 @@
+{
+  "evidence": "An OpenCode user in PyCharm singled out session management and the code review flow.",
+  "evidence_sources": [
+    {
+      "author": "FistfulOfHaws",
+      "comment_id": "51141209",
+      "comment_url": "https://news.ycombinator.com/item?id=51141209",
+      "context": "first_hand_use",
+      "excerpt": "Also for anyone using Jetbrains a big plug for Air. I use that as my client for opencode inside PyCharm and it is great. Really nice session management UI and the best code review flow I have seen for working with agents.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51139409",
+  "id": "2027-01-02:jetbrains-air:51139409",
+  "is_repeat": false,
+  "issue_id": "2027-01-02",
+  "item_id": "jetbrains-air",
+  "rank": 3,
+  "seen_at": "2027-01-02T05:17:40+01:00",
+  "source_story_id": "51139409",
+  "source_story_title": "Ask HN: Good alternatives to Claude?"
+}

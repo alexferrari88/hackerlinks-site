@@ -1,0 +1,23 @@
+{
+  "evidence": "A viewer praised the city photography and likened the show\u2019s offbeat philosophy to early-2010s Adult Swim.",
+  "evidence_sources": [
+    {
+      "author": "paczki",
+      "comment_id": "51151140",
+      "comment_url": "https://news.ycombinator.com/item?id=51151140",
+      "context": "first_hand_use",
+      "excerpt": "Completely random but there's a small show on youtube called Chongqing Punk that has very quirky philosophy quips and sometimes very pretty shots of Chongqing. Reminds me a lot of something that would be on Adult Swim in 2013.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51148479",
+  "id": "2027-01-02:chongqing-punk:51148479",
+  "is_repeat": false,
+  "issue_id": "2027-01-02",
+  "item_id": "chongqing-punk",
+  "rank": 9,
+  "seen_at": "2027-01-02T05:17:40+01:00",
+  "source_story_id": "51148479",
+  "source_story_title": "Chongqing on Cyberpunk 35mm"
+}

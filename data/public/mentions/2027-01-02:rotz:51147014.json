@@ -1,0 +1,23 @@
+{
+  "evidence": "A commenter uses it for their dotfiles and finds it useful for recreating the same setup across machines and agent runners.",
+  "evidence_sources": [
+    {
+      "author": "campfireshuffle",
+      "comment_id": "51153671",
+      "comment_url": "https://news.ycombinator.com/item?id=51153671",
+      "context": "first_hand_use",
+      "excerpt": "My dotfiles repo. I use Rotz for this. This repo is my whole life! Really useful to replicate my setup across machines, or harnesses with symlinks.",
+      "kind": "recommendation",
+      "parent_comment_id": null
+    }
+  ],
+  "hn_url": "https://news.ycombinator.com/item?id=51147014",
+  "id": "2027-01-02:rotz:51147014",
+  "is_repeat": false,
+  "issue_id": "2027-01-02",
+  "item_id": "rotz",
+  "rank": 2,
+  "seen_at": "2027-01-02T05:17:40+01:00",
+  "source_story_id": "51147014",
+  "source_story_title": "Ask HN: What tools are you using to avoid AI lock in?"
+}

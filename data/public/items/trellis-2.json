@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2027-01-02T05:17:40+01:00",
+  "id": "trellis-2",
+  "last_seen_at": "2027-01-02T05:17:40+01:00",
+  "latest_mention_id": "2027-01-02:trellis-2:51148915",
+  "mention_ids": [
+    "2027-01-02:trellis-2:51148915"
+  ],
+  "name": "TRELLIS.2",
+  "slug": "trellis-2",
+  "summary": "Microsoft\u2019s image-to-3D model for generating textured assets from a single image.",
+  "thing_url": "https://github.com/microsoft/TRELLIS.2",
+  "times_seen": 1,
+  "why_included": "A working game pipeline shows where the model fits between image generation and character animation."
+}

@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2027-01-02T05:17:40+01:00",
+  "id": "umami",
+  "last_seen_at": "2027-01-02T05:17:40+01:00",
+  "latest_mention_id": "2027-01-02:umami:51148557",
+  "mention_ids": [
+    "2027-01-02:umami:51148557"
+  ],
+  "name": "Umami",
+  "slug": "umami",
+  "summary": "A self-hostable web analytics platform with custom events, heatmaps and session replay.",
+  "thing_url": "https://umami.is/",
+  "times_seen": 1,
+  "why_included": "It lets site operators keep their analytics infrastructure under their own control."
+}

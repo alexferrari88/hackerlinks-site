@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2027-01-02T05:17:40+01:00",
+  "id": "solania-san-marzano-tomatoes",
+  "last_seen_at": "2027-01-02T05:17:40+01:00",
+  "latest_mention_id": "2027-01-02:solania-san-marzano-tomatoes:51146328",
+  "mention_ids": [
+    "2027-01-02:solania-san-marzano-tomatoes:51146328"
+  ],
+  "name": "Solania San Marzano Tomatoes",
+  "slug": "solania-san-marzano-tomatoes",
+  "summary": "Whole peeled San Marzano tomatoes from Italy\u2019s Sarno-Nocera valley, suited to Neapolitan pizza.",
+  "thing_url": "https://www.solaniasrl.it/products/pomodoro-san-marzano-d-o-p-en/",
+  "times_seen": 1,
+  "why_included": "It is a specific ingredient recommendation with a clear reason to try it on pizza."
+}

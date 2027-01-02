@@ -1,0 +1,96 @@
+{
+  "version": 2,
+  "run_date": "2027-01-02",
+  "generated_at": "2027-01-02T05:17:40+01:00",
+  "summary": "Eleven HN recommendations, from a CPU pipeline visualizer and a muon-sensing ornament to Neapolitan pizza tomatoes.",
+  "stories_scraped": 30,
+  "stories_total": 30,
+  "telegram_footer": "11 items surfaced | 30/30 current front-page stories processed | history + run artifact updated",
+  "intake_status": {"state": "complete"},
+  "comment_packet": {"frontpage_url": "https://news.ycombinator.com/front", "path": "/home/alex/.hermes/hn-scout/comment-packets/2027-01-02.json", "sha256": "dcca7e15350e2ac89fa7dbd03e8c61269e8aa0e36f13777edc418135f1a1bc74", "bytes": 4155793, "crawl_complete": true, "story_count": 30, "comment_count": 6557, "fetched_item_count": 6587, "fetch_error_count": 0},
+  "items": [
+    {
+      "name": "OoOpsie", "category": "Dev Tools & Workflows", "thing_url": "https://ooopsie.dev/", "hn_url": "https://news.ycombinator.com/item?id=51146566", "source_story_title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "summary": "An interactive CPU simulator that shows instructions executing out of order.",
+      "why_included": "It turns a hard-to-picture CPU concept into something you can step through.",
+      "evidence": "One reader said they had already learned from exploring it; another saw teaching value but found the display dense on a phone.",
+      "evidence_sources": [
+        {"comment_id":"51154606","comment_url":"https://news.ycombinator.com/item?id=51154606","author":"jr00","excerpt":"I've always wanted a tool to help me improve my mental model of what's going on inside a modern CPU, this is fantastic and I've learned a few things already.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null},
+        {"comment_id":"51152543","comment_url":"https://news.ycombinator.com/item?id=51152543","author":"MayeulC","excerpt":"However, a bit information dense for my smartphone screen, so I'll play more with it once I get to a computer. It's going to be a handy teaching tool, thank you for building and sharing this.","kind":"caveat","context":"evaluated","parent_comment_id":null}
+      ]
+    },
+    {
+      "name": "Rotz", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/volllly/rotz", "hn_url": "https://news.ycombinator.com/item?id=51147014", "source_story_title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "summary": "A cross-platform dotfile manager that symlinks configuration and installs development tools.",
+      "why_included": "It makes recreating a familiar setup on a fresh machine less manual.",
+      "evidence": "A commenter uses it for their dotfiles and finds it useful for recreating the same setup across machines and agent runners.",
+      "evidence_sources": [{"comment_id":"51153671","comment_url":"https://news.ycombinator.com/item?id=51153671","author":"campfireshuffle","excerpt":"My dotfiles repo. I use Rotz for this. This repo is my whole life! Really useful to replicate my setup across machines, or harnesses with symlinks.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "JetBrains Air", "category": "Dev Tools & Workflows", "thing_url": "https://www.jetbrains.com/air/ides/", "hn_url": "https://news.ycombinator.com/item?id=51139409", "source_story_title": "Ask HN: Good alternatives to Claude?",
+      "summary": "A JetBrains interface for running coding agents and reviewing their changes inside the IDE.",
+      "why_included": "It offers a way to use OpenCode without leaving PyCharm to review its edits.",
+      "evidence": "An OpenCode user in PyCharm singled out session management and the code review flow.",
+      "evidence_sources": [{"comment_id":"51141209","comment_url":"https://news.ycombinator.com/item?id=51141209","author":"FistfulOfHaws","excerpt":"Also for anyone using Jetbrains a big plug for Air. I use that as my client for opencode inside PyCharm and it is great. Really nice session management UI and the best code review flow I have seen for working with agents.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Umami", "category": "Dev Tools & Workflows", "thing_url": "https://umami.is/", "hn_url": "https://news.ycombinator.com/item?id=51148557", "source_story_title": "Newer Claude seems more willing to implement user tracking",
+      "summary": "A self-hostable web analytics platform with custom events, heatmaps and session replay.",
+      "why_included": "It lets site operators keep their analytics infrastructure under their own control.",
+      "evidence": "A commenter who self-hosts it suggested tracking use of interactive features through events and using heatmaps to see hotspots.",
+      "evidence_sources": [{"comment_id":"51155733","comment_url":"https://news.ycombinator.com/item?id=51155733","author":"gediz","excerpt":"I do not know much about mobile, but for websites I use self hosted umami. Add events for tracking the usage of interactive functions, and also error tracking. Heatmap, if you want to have a visual idea of \"hotspots\" of the site.","kind":"recommendation","context":"first_hand_use","parent_comment_id":"51153032"}]
+    },
+    {
+      "name": "TRELLIS.2", "category": "Dev Tools & Workflows", "thing_url": "https://github.com/microsoft/TRELLIS.2", "hn_url": "https://news.ycombinator.com/item?id=51148915", "source_story_title": "TRELLIS.3",
+      "summary": "Microsoft’s image-to-3D model for generating textured assets from a single image.",
+      "why_included": "A working game pipeline shows where the model fits between image generation and character animation.",
+      "evidence": "A game developer uses it to generate skins and combines it with separate animation videos and bone mapping to handle nonhumanoid characters.",
+      "evidence_sources": [{"comment_id":"51151152","comment_url":"https://news.ycombinator.com/item?id=51151152","author":"jjcm","excerpt":"It's a bit of a production workflow (image -> trellis 2 -> 45 separate videos of the skin doing different animations -> bone mapping based on the videos), but the cool thing is it actually works for animating any body structure, not just a fixed humanoid structure.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "TechGnosis", "category": "Books, Talks & Media", "thing_url": "https://techgnosis.com/techgnosis-book/", "hn_url": "https://news.ycombinator.com/item?id=51147543", "source_story_title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "summary": "Erik Davis’s book on how mystical ideas have shaped the way people imagine technology.",
+      "why_included": "It places today’s AI preoccupations in a longer history of technological mysticism.",
+      "evidence": "One reader found the book captivating; another thought parts had aged but still praised its central premise.",
+      "evidence_sources": [
+        {"comment_id":"51149805","comment_url":"https://news.ycombinator.com/item?id=51149805","author":"faxmeyourcode","excerpt":"I don't really know what I was trying to say with this comment, but I highly recommend reading it. It has completely captivated me for these last few months, and this article obviously reminded me of it.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null},
+        {"comment_id":"51149836","comment_url":"https://news.ycombinator.com/item?id=51149836","author":"operatingthetan","excerpt":"What a great book. It was written in the early 90s and dated in some weird ways, but the core premise is great.","kind":"caveat","parent_comment_id":"51149805"}
+      ]
+    },
+    {
+      "name": "Water: The Geography of Hope", "category": "Books, Talks & Media", "thing_url": "https://www.bbc.com/audio/play/m0035gwh", "hn_url": "https://news.ycombinator.com/item?id=51143406", "source_story_title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "summary": "Robert Macfarlane’s BBC Reith Lecture on what it would mean for rivers to have rights.",
+      "why_included": "It offers a concrete entry point into the rights-of-nature argument.",
+      "evidence": "A commenter recommended it as an explanation of why rivers should have a legally enforceable right to flow unpolluted.",
+      "evidence_sources": [{"comment_id":"51144282","comment_url":"https://news.ycombinator.com/item?id=51144282","author":"deepnet","excerpt":"Legally enforceable rights to stop this sort of thing. As argued by Robert Macfarlane in this years Reith Lectures, a river should have the right to flow unpolluted. Well worth a listen to understand why and how this makes sense.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "This Is Water", "category": "Books, Talks & Media", "thing_url": "https://www.hachettebookgroup.com/titles/david-foster-wallace/this-is-water/9780316068222", "hn_url": "https://news.ycombinator.com/item?id=51136895", "source_story_title": "Bliss lies on the other side of boredom",
+      "summary": "David Foster Wallace’s commencement address, published as a short book about attention and compassion.",
+      "why_included": "It treats paying attention in ordinary situations as something you can practice.",
+      "evidence": "A reader described it as transformative and tried to put its approach to attention into practice.",
+      "evidence_sources": [{"comment_id":"51146089","comment_url":"https://news.ycombinator.com/item?id=51146089","author":"FacelessJim","excerpt":"When I read This is Water when I was younger it was transformative. I tried to practice that sort of attention and to a certain degree I can say that I learned.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "Chongqing Punk", "category": "Books, Talks & Media", "thing_url": "https://www.youtube.com/@ChongqingPunk2027", "hn_url": "https://news.ycombinator.com/item?id=51148479", "source_story_title": "Chongqing on Cyberpunk 35mm",
+      "summary": "A surreal sci-fi comedy series filmed in the streets of Chongqing.",
+      "why_included": "It is a way to see the city through a show that treats its streets as a sci-fi set.",
+      "evidence": "A viewer praised the city photography and likened the show’s offbeat philosophy to early-2010s Adult Swim.",
+      "evidence_sources": [{"comment_id":"51151140","comment_url":"https://news.ycombinator.com/item?id=51151140","author":"paczki","excerpt":"Completely random but there's a small show on youtube called Chongqing Punk that has very quirky philosophy quips and sometimes very pretty shots of Chongqing. Reminds me a lot of something that would be on Adult Swim in 2013.","kind":"recommendation","context":"first_hand_use","parent_comment_id":null}]
+    },
+    {
+      "name": "The Bell", "category": "Hands-On Finds", "thing_url": "https://github.com/idlehandsdev/the-bell", "hn_url": "https://news.ycombinator.com/item?id=51111830", "source_story_title": "The Bell: A Muon Detecting Christmas Ornament",
+      "summary": "A DIY Christmas ornament that rings when it detects a cosmic-ray muon.",
+      "why_included": "It turns an invisible natural phenomenon into something you can hear at home.",
+      "evidence": "A commenter who had worked on the MuLan experiment liked the idea of bringing muon detection to a desktop or Christmas tree.",
+      "evidence_sources": [{"comment_id":"51153442","comment_url":"https://news.ycombinator.com/item?id=51153442","author":"physTheta","excerpt":"Wow, this is so cool. Just to think, I can now detect muons on my desktop (or on my Christmas tree)! Back in the early aughts I got to spend some time as an undergraduate working on the MuLan experiment at the Paul Scherrer Institute's particle accelerator facility in Switzerland.","kind":"recommendation","parent_comment_id":null}]
+    },
+    {
+      "name": "Solania San Marzano Tomatoes", "category": "Hands-On Finds", "thing_url": "https://www.solaniasrl.it/products/pomodoro-san-marzano-d-o-p-en/", "hn_url": "https://news.ycombinator.com/item?id=51146328", "source_story_title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "summary": "Whole peeled San Marzano tomatoes from Italy’s Sarno-Nocera valley, suited to Neapolitan pizza.",
+      "why_included": "It is a specific ingredient recommendation with a clear reason to try it on pizza.",
+      "evidence": "A commenter uses them commercially and likes how their acidity balances the mozzarella.",
+      "evidence_sources": [{"comment_id":"51146846","comment_url":"https://news.ycombinator.com/item?id=51146846","author":"wlll","excerpt":"For the business though I use Solania San Marzano, I really like the clean \"flinty\" flavour and the acidity, it really offsets the milkiness of the mozzarella (I use good quality moz) in a way that non-San-Marzano don't quite manage.","kind":"recommendation","context":"production_use","parent_comment_id":"51146806"}]
+    }
+  ]
+}

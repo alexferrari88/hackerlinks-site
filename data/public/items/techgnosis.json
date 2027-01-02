@@ -1,0 +1,15 @@
+{
+  "first_seen_at": "2027-01-02T05:17:40+01:00",
+  "id": "techgnosis",
+  "last_seen_at": "2027-01-02T05:17:40+01:00",
+  "latest_mention_id": "2027-01-02:techgnosis:51147543",
+  "mention_ids": [
+    "2027-01-02:techgnosis:51147543"
+  ],
+  "name": "TechGnosis",
+  "slug": "techgnosis",
+  "summary": "Erik Davis\u2019s book on how mystical ideas have shaped the way people imagine technology.",
+  "thing_url": "https://techgnosis.com/techgnosis-book/",
+  "times_seen": 1,
+  "why_included": "It places today\u2019s AI preoccupations in a longer history of technological mysticism."
+}
